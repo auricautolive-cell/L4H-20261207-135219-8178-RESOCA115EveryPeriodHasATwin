@@ -9,5 +9,34 @@
   "harness_revision": "66556b0dfdcccd410e160362aab8b2c16217be07",
   "repository": "lean4human/L4H-20261207-135219-8178-RESOCA115EveryPeriodHasATwin",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every period p of RESOCA 115, is there a period q with q = p + 3 or p = q + 3?",
+          "title": "Does every period of reversible elementary second order cellular automaton 115 belong to a twin pair?",
+          "value": "Determine whether the periods have any element with no period at distance three."
+        },
+        "zh": {
+          "statement": "对 RESOCA 115 的每个周期 p，是否存在另一个周期 q，使 q = p + 3 或 p = q + 3？",
+          "title": "可逆初等二阶元胞自动机 115的每个周期都属于一个孪生周期对吗？",
+          "value": "判定周期集合中是否存在与其他各周期之差均不为 3 的孤立项。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Enrico Formenti",
+          "Supreeti Kamilya"
+        ],
+        "locator": "Unnumbered question in §3, p. 98, immediately preceding Conjecture 1.",
+        "path": "README.md",
+        "prior_credit": "The authors give 3,6 and 12,15 as twin examples and explicitly say they do not know whether all periods are twins.",
+        "revision": "1746952d9e9c97dd5427c792dbb2df27c95f6281",
+        "sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567"
+      },
+      "state": "preparing",
+      "target_digest": "9b700554ee25807fd3511c7147cdbf1391ee644e5d4625e9421ccce45c619cb0"
+    }
+  }
 }
