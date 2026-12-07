@@ -24,6 +24,30 @@
           "value": "判定周期集合中是否存在与其他各周期之差均不为 3 的孤立项。"
         }
       },
+      "review": {
+        "boundary_cases": "p = 3 cannot have a smaller positive partner, whereas a larger period such as 6 can use 3 as its partner. The target allows the pair in either order.",
+        "correspondence": {
+          "conclusion": "The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+          "correspondence": "The period predicate requires a positive return of both layers of one initial pair, with every strictly smaller positive return ruled out. Different period values may be realized by different configurations. The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+          "definitions": "The pair of functions on ℤ stores past and current bits. Taking XOR with the old past bit implements (1), and ¬center ∨ (left ∧ ¬right) has outputs 0,1,1,1,0,0,1,1 on neighborhoods 111 through 000 as in Table 1.",
+          "hypotheses": "Both initial layers are finite: a lattice site belongs to the support exactly when its past or its current bit is true. The union being finite is equivalent to finiteness of each layer; later layers need not have finite support.",
+          "reviewer": "site-review-pLsjBfccrooLRo4edoHX5t4iHbOBJAdgk4zJjaJ3TQo",
+          "scope": "The authors give 3,6 and 12,15 as twin examples and explicitly say they do not know whether all periods are twins.",
+          "source_statement": "The operative sentence is taken from the specified clause of §3 on page 98; its model terms refer to equation (1), Table 1 and the definition of a period at the start of §3."
+        },
+        "dependencies": "The frozen target uses Mathlib function iteration, Boolean XOR, finite sets of lattice sites and natural-number arithmetic. No theorem establishing a period or a conjecture appears as a premise.",
+        "domains": "The lattice coordinate is an integer, cell values are Boolean, and periods are positive naturals realized by a pair with finite initial support. The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+        "evidence": {
+          "audit_sha256": "1791a528fbb53ee5f00da7756f019d7b374775011ee3a8e0c864ae6bae645e80",
+          "owner_pull_request": 1,
+          "proposal_sha256": "af9b02f92a26f35a086bff4251b2fa0858e03fe209263c49e94e3e9e0e52d17e"
+        },
+        "nonvacuity": "The authors list the actual twin pairs (3,6) and (12,15), so the hypothesis that p is a period has concrete witnesses. These examples test both orders without deciding the universal claim.",
+        "preparer": "site-publication-1746952d9e9c97dd5427c792dbb2df27c95f6281",
+        "reviewer": "site-review-pLsjBfccrooLRo4edoHX5t4iHbOBJAdgk4zJjaJ3TQo",
+        "source_sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567",
+        "target_digest": "9b700554ee25807fd3511c7147cdbf1391ee644e5d4625e9421ccce45c619cb0"
+      },
       "source": {
         "authors": [
           "Enrico Formenti",
@@ -35,7 +59,7 @@
         "revision": "1746952d9e9c97dd5427c792dbb2df27c95f6281",
         "sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9b700554ee25807fd3511c7147cdbf1391ee644e5d4625e9421ccce45c619cb0"
     }
   }
