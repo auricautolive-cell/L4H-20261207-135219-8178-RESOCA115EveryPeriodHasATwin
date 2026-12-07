@@ -1,0 +1,82 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Start with two Boolean layers on the integer line, each zero off a finite set. The new past layer is the current layer. At each site the new current bit is the old past bit XOR the rule-115 output on its current three-cell neighborhood (Table 1). A period is a least positive return time of the entire pair for at least one such initial configuration.",
+      "id": "finite-period",
+      "lean_fragment": "let C := (ℤ → Bool) × (ℤ → Bool)\nlet step : C → C := fun s =>\n  (s.2, fun i => Bool.xor (s.1 i) (!(s.2 i) || (s.2 (i - 1) && !(s.2 (i + 1)))))\nlet period : ℕ → Prop := fun p =>\n  0 < p ∧ ∃ s : C, Set.Finite {i : ℤ | s.1 i = true ∨ s.2 i = true} ∧\n    step^[p] s = s ∧ ∀ j : ℕ, 0 < j → j < p → step^[j] s ≠ s",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For every period p of RESOCA 115, is there a period q with q = p + 3 or p = q + 3?",
+      "id": "question",
+      "lean_fragment": "∀ p : ℕ, period p → ∃ q : ℕ, period q ∧ (q = p + 3 ∨ p = q + 3)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-1746952d9e9c97dd5427c792dbb2df27c95f6281",
+  "reading": {
+    "en": {
+      "contribution": "For every period p of RESOCA 115, is there a period q with q = p + 3 or p = q + 3?",
+      "credit": "The authors give 3,6 and 12,15 as twin examples and explicitly say they do not know whether all periods are twins.",
+      "motivation": "Determine whether the periods have any element with no period at distance three.",
+      "statement": "For every period p of RESOCA 115, is there a period q with q = p + 3 or p = q + 3?",
+      "title": "Does every period of reversible elementary second order cellular automaton 115 belong to a twin pair?"
+    },
+    "zh": {
+      "contribution": "对 RESOCA 115 的每个周期 p，是否存在另一个周期 q，使 q = p + 3 或 p = q + 3？",
+      "credit": "作者以 3 和 6、12 和 15 为孪生对，并明确说明尚不知所有周期是否皆有孪生伙伴。",
+      "motivation": "判定周期集合中是否存在与其他各周期之差均不为 3 的孤立项。",
+      "statement": "对 RESOCA 115 的每个周期 p，是否存在另一个周期 q，使 q = p + 3 或 p = q + 3？",
+      "title": "可逆初等二阶元胞自动机 115的每个周期都属于一个孪生周期对吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261207-135219-8178-RESOCA115EveryPeriodHasATwin",
+  "review_scope": {
+    "boundary_cases": "p = 3 cannot have a smaller positive partner, whereas a larger period such as 6 can use 3 as its partner. The target allows the pair in either order.",
+    "correspondence": {
+      "conclusion": "The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+      "correspondence": "The period predicate requires a positive return of both layers of one initial pair, with every strictly smaller positive return ruled out. Different period values may be realized by different configurations. The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+      "definitions": "The pair of functions on ℤ stores past and current bits. Taking XOR with the old past bit implements (1), and ¬center ∨ (left ∧ ¬right) has outputs 0,1,1,1,0,0,1,1 on neighborhoods 111 through 000 as in Table 1.",
+      "hypotheses": "Both initial layers are finite: a lattice site belongs to the support exactly when its past or its current bit is true. The union being finite is equivalent to finiteness of each layer; later layers need not have finite support.",
+      "reviewer": "site-review-pLsjBfccrooLRo4edoHX5t4iHbOBJAdgk4zJjaJ3TQo",
+      "scope": "The authors give 3,6 and 12,15 as twin examples and explicitly say they do not know whether all periods are twins.",
+      "source_statement": "The operative sentence is taken from the specified clause of §3 on page 98; its model terms refer to equation (1), Table 1 and the definition of a period at the start of §3."
+    },
+    "dependencies": "The frozen target uses Mathlib function iteration, Boolean XOR, finite sets of lattice sites and natural-number arithmetic. No theorem establishing a period or a conjecture appears as a premise.",
+    "domains": "The lattice coordinate is an integer, cell values are Boolean, and periods are positive naturals realized by a pair with finite initial support. The pair is unordered for membership: an arbitrary exact period p can be the smaller or the larger member of a pair. An existential period q must differ by three in either direction.",
+    "nonvacuity": "The authors list the actual twin pairs (3,6) and (12,15), so the hypothesis that p is a period has concrete witnesses. These examples test both orders without deciding the universal claim.",
+    "preparer": "site-publication-1746952d9e9c97dd5427c792dbb2df27c95f6281",
+    "reviewer": "site-review-pLsjBfccrooLRo4edoHX5t4iHbOBJAdgk4zJjaJ3TQo",
+    "source_sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567",
+    "target_digest": "9b700554ee25807fd3511c7147cdbf1391ee644e5d4625e9421ccce45c619cb0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Enrico Formenti",
+      "Supreeti Kamilya"
+    ],
+    "locator": "Unnumbered question in §3, p. 98, immediately preceding Conjecture 1.",
+    "path": "README.md",
+    "prior_credit": "The authors give 3,6 and 12,15 as twin examples and explicitly say they do not know whether all periods are twins.",
+    "revision": "1746952d9e9c97dd5427c792dbb2df27c95f6281",
+    "sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567"
+  },
+  "source_digest": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567",
+  "sources": {
+    "README.md": {
+      "sha256": "22bc46b218777a01ee2e314c46b0b94a18726ac482d59aca9f322cac86487567"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\nlet C := (ℤ → Bool) × (ℤ → Bool)\nlet step : C → C := fun s =>\n  (s.2, fun i => Bool.xor (s.1 i) (!(s.2 i) || (s.2 (i - 1) && !(s.2 (i + 1)))))\nlet period : ℕ → Prop := fun p =>\n  0 < p ∧ ∃ s : C, Set.Finite {i : ℤ | s.1 i = true ∨ s.2 i = true} ∧\n    step^[p] s = s ∧ ∀ j : ℕ, 0 < j → j < p → step^[j] s ≠ s\n∀ p : ℕ, period p → ∃ q : ℕ, period q ∧ (q = p + 3 ∨ p = q + 3)\n)\n",
+    "state": "preparing",
+    "target_digest": "9b700554ee25807fd3511c7147cdbf1391ee644e5d4625e9421ccce45c619cb0"
+  },
+  "target_id": "proposition"
+}
