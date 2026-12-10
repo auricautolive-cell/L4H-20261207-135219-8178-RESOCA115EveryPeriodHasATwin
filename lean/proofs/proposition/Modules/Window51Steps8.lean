@@ -18,7 +18,7 @@ theorem derive51_3535 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3522
   have unit225 : (z 225 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3521
-  simpa only [unit173, unit174, unit225, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1031
+  simpa [unit173, unit174, unit225, negated] using c1031
 
 theorem derive51_3536 (z : ℕ → Bool)
     (c3530 : (z 240 = true))
@@ -34,7 +34,7 @@ theorem derive51_3536 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3526
   have unit190 : ¬ (z 190 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3518
-  simpa only [unit190, unit189, unit240, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1782
+  simpa [unit190, unit189, unit240, negated] using c1782
 
 theorem derive51_3537 (z : ℕ → Bool)
     (c3531 : (z 290 = true))
@@ -50,7 +50,7 @@ theorem derive51_3537 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3525
   have unit239 : ¬ (z 239 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3532
-  simpa only [unit239, unit291, unit290, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1745
+  simpa [unit239, unit291, unit290, negated] using c1745
 
 theorem derive51_3538 (z : ℕ → Bool)
     (c3532 : ¬ (z 239 = true))
@@ -63,7 +63,7 @@ theorem derive51_3538 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3532
   have unit240 : (z 240 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3530
-  simpa only [unit239, negated, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1734
+  simpa [unit239, negated, unit240] using c1734
 
 theorem derive51_3539 (z : ℕ → Bool)
     (c3535 : ¬ (z 175 = true))
@@ -78,7 +78,7 @@ theorem derive51_3539 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3521
   have unit226 : (z 226 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3534
-  simpa only [unit175, negated, unit226, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1087
+  simpa [unit175, negated, unit226, unit225] using c1087
 
 theorem derive51_3540 (z : ℕ → Bool)
     (c3535 : ¬ (z 175 = true))
@@ -91,7 +91,7 @@ theorem derive51_3540 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3535
   have unit174 : (z 174 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3529
-  simpa only [unit175, unit174, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1076
+  simpa [unit175, unit174, negated] using c1076
 
 theorem derive51_3541 (z : ℕ → Bool)
     (c3536 : ¬ (z 188 = true))
@@ -104,7 +104,7 @@ theorem derive51_3541 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3536
   have unit190 : ¬ (z 190 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3518
-  simpa only [unit188, negated, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3028
+  simpa [unit188, negated, unit190] using c3028
 
 theorem derive51_3542 (z : ℕ → Bool)
     (c3536 : ¬ (z 188 = true))
@@ -116,7 +116,7 @@ theorem derive51_3542 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3536
   have unit187 : ¬ (z 187 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3541
-  simpa only [unit187, negated, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1675
+  simpa [unit187, negated, unit188] using c1675
 
 theorem derive51_3543 (z : ℕ → Bool)
     (c3537 : ¬ (z 289 = true))
@@ -129,7 +129,7 @@ theorem derive51_3543 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3537
   have unit290 : (z 290 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3531
-  simpa only [unit289, negated, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1692
+  simpa [unit289, negated, unit290] using c1692
 
 theorem derive51_3544 (z : ℕ → Bool)
     (c3538 : ¬ (z 238 = true))
@@ -141,7 +141,7 @@ theorem derive51_3544 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3538
   have unit239 : ¬ (z 239 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3532
-  simpa only [unit238, negated, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1683
+  simpa [unit238, negated, unit239] using c1683
 
 theorem derive51_3545 (z : ℕ → Bool)
     (c3539 : (z 227 = true))
@@ -156,7 +156,7 @@ theorem derive51_3545 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3352
   have unit277 : ¬ (z 277 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3528
-  simpa only [unit308, unit277, negated, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1143
+  simpa [unit308, unit277, negated, unit227] using c1143
 
 theorem derive51_3546 (z : ℕ → Bool)
     (c3539 : (z 227 = true))
@@ -171,7 +171,7 @@ theorem derive51_3546 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3534
   have unit278 : (z 278 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3533
-  simpa only [negated, unit227, unit278, unit226, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1140
+  simpa [negated, unit227, unit278, unit226] using c1140
 
 theorem derive51_3547 (z : ℕ → Bool)
     (c3540 : ¬ (z 176 = true))
@@ -183,7 +183,7 @@ theorem derive51_3547 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3540
   have unit175 : ¬ (z 175 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3535
-  simpa only [unit176, unit175, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1125
+  simpa [unit176, unit175, negated] using c1125
 
 theorem derive51_3549 (z : ℕ → Bool)
     (c3542 : (z 186 = true))
@@ -198,7 +198,7 @@ theorem derive51_3549 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3538
   have unit288 : ¬ (z 288 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3543
-  simpa only [unit288, negated, unit238, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1635
+  simpa [unit288, negated, unit238, unit186] using c1635
 
 theorem derive51_3550 (z : ℕ → Bool)
     (c3543 : ¬ (z 288 = true))
@@ -210,7 +210,7 @@ theorem derive51_3550 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3543
   have unit289 : ¬ (z 289 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3537
-  simpa only [unit288, negated, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1641
+  simpa [unit288, negated, unit289] using c1641
 
 theorem derive51_3552 (z : ℕ → Bool)
     (c3546 : (z 228 = true))
@@ -225,7 +225,7 @@ theorem derive51_3552 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3545
   have unit227 : (z 227 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3539
-  simpa only [negated, unit228, unit279, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1190
+  simpa [negated, unit228, unit279, unit227] using c1190
 
 theorem derive51_3553 (z : ℕ → Bool)
     (c3547 : (z 177 = true))
@@ -241,7 +241,7 @@ theorem derive51_3553 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3540
   have unit228 : (z 228 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3546
-  simpa only [unit176, unit177, unit228, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1181
+  simpa [unit176, unit177, unit228, negated] using c1181
 
 theorem derive51_3555 (z : ℕ → Bool)
     (c3549 : (z 236 = true))
@@ -256,7 +256,7 @@ theorem derive51_3555 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3352
   have unit288 : ¬ (z 288 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3543
-  simpa only [unit308, negated, unit288, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1593
+  simpa [unit308, negated, unit288, unit236] using c1593
 
 theorem derive51_3556 (z : ℕ → Bool)
     (c3549 : (z 236 = true))
@@ -271,7 +271,7 @@ theorem derive51_3556 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3544
   have unit287 : (z 287 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3550
-  simpa only [negated, unit236, unit287, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1589
+  simpa [negated, unit236, unit287, unit237] using c1589
 
 theorem derive51_3558 (z : ℕ → Bool)
     (c3553 : ¬ (z 178 = true))
@@ -286,7 +286,7 @@ theorem derive51_3558 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3552
   have unit228 : (z 228 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3546
-  simpa only [unit178, negated, unit229, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1237
+  simpa [unit178, negated, unit229, unit228] using c1237
 
 theorem derive51_3563 (z : ℕ → Bool)
     (c3555 : (z 286 = true))
@@ -313,7 +313,7 @@ theorem derive51_3563 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3352
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
-  simpa only [unit287, unit237, unit286, unit236, negated, unit309, unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2822
+  simpa [unit287, unit237, unit286, unit236, negated, unit309, unit308, unit307] using c2822
 
 theorem derive51_3564 (z : ℕ → Bool)
     (c3555 : (z 286 = true))
@@ -328,7 +328,7 @@ theorem derive51_3564 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3556
   have unit236 : (z 236 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3549
-  simpa only [negated, unit235, unit286, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1539
+  simpa [negated, unit235, unit286, unit236] using c1539
 
 theorem derive51_3567 (z : ℕ → Bool)
     (c3563 : (z 282 = true))
@@ -358,7 +358,7 @@ theorem derive51_3567 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3546
   have unit309 : ¬ (z 309 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3353
-  simpa only [unit230, unit279, negated, unit228, unit282, unit278, unit277, unit224, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2942
+  simpa [unit230, unit279, negated, unit228, unit282, unit278, unit277, unit224, unit309] using c2942
 
 theorem derive51_3568 (z : ℕ → Bool)
     (c3564 : (z 234 = true))
@@ -374,7 +374,7 @@ theorem derive51_3568 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3555
   have unit309 : ¬ (z 309 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3353
-  simpa only [unit309, unit234, negated, unit286, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1496
+  simpa [unit309, unit234, negated, unit286] using c1496
 
 theorem derive51_3572 (z : ℕ → Bool)
     (c3568 : ¬ (z 284 = true))
@@ -391,4 +391,4 @@ theorem derive51_3572 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit282 : (z 282 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3563
-  simpa only [unit284, unit283, unit307, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1398
+  simpa [unit284, unit283, unit307, unit282] using c1398

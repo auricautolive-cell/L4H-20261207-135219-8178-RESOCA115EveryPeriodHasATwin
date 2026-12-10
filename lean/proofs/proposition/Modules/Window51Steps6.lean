@@ -38,60 +38,60 @@ theorem derive51_3221 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11, neg12, neg13, neg14, neg15, neg16⟩
   have unit144 : ¬ (z 144 = true) := by
-    simpa only [neg7, neg14, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2118
+    simpa [neg7, neg14] using c2118
   have unit143 : (z 143 = true) := by
-    simpa only [unit144, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2067
+    simpa [unit144, neg7] using c2067
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [neg6, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1876
+    simpa [neg6, neg0] using c1876
   have unit141 : (z 141 = true) := by
-    simpa only [neg6, neg0, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1928
+    simpa [neg6, neg0, neg8] using c1928
   have unit142 : (z 142 = true) := by
-    simpa only [neg11, neg8, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1979
+    simpa [neg11, neg8, neg0] using c1979
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [neg9, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3028
+    simpa [neg9, unit190] using c3028
   have unit138 : ¬ (z 138 = true) := by
-    simpa only [neg5, neg9, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1777
+    simpa [neg5, neg9, unit190] using c1777
   have unit140 : (z 140 = true) := by
-    simpa only [unit141, neg0, unit142, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1923
+    simpa [unit141, neg0, unit142] using c1923
   have unit92 : (z 92 = true) := by
-    simpa only [unit144, unit143, unit142, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2021
+    simpa [unit144, unit143, unit142] using c2021
   have unit186 : (z 186 = true) := by
-    simpa only [unit187, neg9, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1675
+    simpa [unit187, neg9] using c1675
   have unit93 : (z 93 = true) := by
-    simpa only [neg14, unit92, neg15, neg7, neg16, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2931
+    simpa [neg14, unit92, neg15, neg7, neg16] using c2931
   have unit91 : (z 91 = true) := by
-    simpa only [unit92, unit143, unit93, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2015
+    simpa [unit92, unit143, unit93] using c2015
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [unit138, unit92, unit140, unit141, unit142, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2930
+    simpa [unit138, unit92, unit140, unit141, unit142, neg6] using c2930
   have unit90 : (z 90 = true) := by
-    simpa only [unit91, unit142, unit92, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1965
+    simpa [unit91, unit142, unit92] using c1965
   have unit89 : (z 89 = true) := by
-    simpa only [unit139, unit140, unit141, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1870
+    simpa [unit139, unit140, unit141] using c1870
   have unit137 : (z 137 = true) := by
-    simpa only [unit138, unit139, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1767
+    simpa [unit138, unit139] using c1767
   have unit88 : (z 88 = true) := by
-    simpa only [unit89, unit140, unit90, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1865
+    simpa [unit89, unit140, unit90] using c1865
   have unit135 : ¬ (z 135 = true) := by
-    simpa only [unit88, unit137, unit138, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3219
+    simpa [unit88, unit137, unit138, unit187] using c3219
   have unit185 : ¬ (z 185 = true) := by
-    simpa only [unit135, unit187, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1629
+    simpa [unit135, unit187, unit186] using c1629
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [unit185, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1576
+    simpa [unit185, unit186] using c1576
   have unit235 : ¬ (z 235 = true) := by
-    simpa only [unit185, neg4, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1587
+    simpa [unit185, neg4, neg3] using c1587
   have unit183 : (z 183 = true) := by
-    simpa only [unit184, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1525
+    simpa [unit184, unit185] using c1525
   have unit233 : (z 233 = true) := by
-    simpa only [neg1, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1483
+    simpa [neg1, unit235] using c1483
   have unit231 : (z 231 = true) := by
-    simpa only [unit184, unit186, unit187, neg1, neg2, neg3, neg4, neg10, neg12, neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3220
+    simpa [unit184, unit186, unit187, neg1, neg2, neg3, neg4, neg10, neg12, neg13] using c3220
   have unit232 : (z 232 = true) := by
-    simpa only [unit231, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [unit231, unit233] using c1384
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [neg10, unit231, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1388
+    simpa [neg10, unit231, unit233] using c1388
   have unit182 : (z 182 = true) := by
-    simpa only [neg1, unit233, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
-  simpa only [unit181, unit182, unit233, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1431
+    simpa [neg1, unit233, unit232] using c1437
+  simpa [unit181, unit182, unit233, unit183] using c1431
 
 theorem derive51_3222 (z : ℕ → Bool)
     (c1587 : (z 185 = true) ∨ (z 237 = true) ∨ ¬ (z 236 = true) ∨ ¬ (z 235 = true))
@@ -109,24 +109,24 @@ theorem derive51_3222 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9⟩
   have unit235 : ¬ (z 235 = true) := by
-    simpa only [neg1, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1587
+    simpa [neg1, neg5, neg4] using c1587
   have unit233 : (z 233 = true) := by
-    simpa only [neg2, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1483
+    simpa [neg2, unit235] using c1483
   have unit186 : (z 186 = true) := by
-    simpa only [neg0, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1675
+    simpa [neg0, neg6] using c1675
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [neg1, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1576
+    simpa [neg1, unit186] using c1576
   have unit231 : (z 231 = true) := by
-    simpa only [unit184, unit186, neg0, neg2, neg3, neg4, neg5, neg7, neg8, neg9, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3220
+    simpa [unit184, unit186, neg0, neg2, neg3, neg4, neg5, neg7, neg8, neg9] using c3220
   have unit183 : (z 183 = true) := by
-    simpa only [unit184, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1525
+    simpa [unit184, neg1] using c1525
   have unit232 : (z 232 = true) := by
-    simpa only [unit231, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [unit231, unit233] using c1384
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [neg7, unit231, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1388
+    simpa [neg7, unit231, unit233] using c1388
   have unit182 : (z 182 = true) := by
-    simpa only [neg2, unit233, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
-  simpa only [unit181, unit182, unit233, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1431
+    simpa [neg2, unit233, unit232] using c1437
+  simpa [unit181, unit182, unit233, unit183] using c1431
 
 theorem derive51_3223 (z : ℕ → Bool)
     (c1384 : (z 232 = true) ∨ ¬ (z 231 = true) ∨ ¬ (z 233 = true))
@@ -139,14 +139,14 @@ theorem derive51_3223 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit232 : (z 232 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [neg0, neg2] using c1384
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [neg4, neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1388
+    simpa [neg4, neg0, neg2] using c1388
   have unit182 : (z 182 = true) := by
-    simpa only [neg3, neg2, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
+    simpa [neg3, neg2, unit232] using c1437
   have unit183 : (z 183 = true) := by
-    simpa only [unit182, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1476
-  simpa only [unit181, unit182, neg2, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1431
+    simpa [unit182, neg1] using c1476
+  simpa [unit181, unit182, neg2, unit183] using c1431
 
 theorem derive51_3224 (z : ℕ → Bool)
     (c1476 : (z 183 = true) ∨ ¬ (z 182 = true) ∨ ¬ (z 184 = true))
@@ -158,12 +158,12 @@ theorem derive51_3224 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit183 : (z 183 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1476
+    simpa [neg0, neg2] using c1476
   have unit132 : ¬ (z 132 = true) := by
-    simpa only [neg4, neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1480
+    simpa [neg4, neg0, neg2] using c1480
   have unit133 : (z 133 = true) := by
-    simpa only [neg3, neg2, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1529
-  simpa only [unit132, unit133, neg2, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1523
+    simpa [neg3, neg2, unit183] using c1529
+  simpa [unit132, unit133, neg2, neg1] using c1523
 
 theorem derive51_3225 (z : ℕ → Bool)
     (c1391 : (z 283 = true) ∨ (z 282 = true) ∨ (z 284 = true))
@@ -194,50 +194,50 @@ theorem derive51_3225 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10⟩
   have unit282 : (z 282 = true) := by
-    simpa only [neg8, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1391
+    simpa [neg8, neg5] using c1391
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [neg0, neg3, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1628
+    simpa [neg0, neg3, neg1] using c1628
   have unit136 : ¬ (z 136 = true) := by
-    simpa only [neg6, unit186, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1677
+    simpa [neg6, unit186, neg7] using c1677
   have unit184 : (z 184 = true) := by
-    simpa only [neg3, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1575
+    simpa [neg3, unit186] using c1575
   have unit134 : (z 134 = true) := by
-    simpa only [neg0, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1617
+    simpa [neg0, unit136] using c1617
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit184, neg2, neg4, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3223
+    simpa [unit184, neg2, neg4, neg8] using c3223
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit231, neg8, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [unit231, neg8, unit282] using c1345
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, unit282] using c1292
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [neg9, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [neg9, unit279] using c1142
   have unit226 : (z 226 = true) := by
-    simpa only [neg10, neg9, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1094
+    simpa [neg10, neg9, unit278] using c1094
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1134
+    simpa [unit226, unit228] using c1134
   have unit229 : (z 229 = true) := by
-    simpa only [unit228, unit279, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1190
+    simpa [unit228, unit279, unit227] using c1190
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [unit134, unit184, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3224
+    simpa [unit134, unit184, neg3, neg4] using c3224
   have unit232 : ¬ (z 232 = true) := by
-    simpa only [unit182, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
+    simpa [unit182, neg4, neg2] using c1437
   have unit230 : (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1333
+    simpa [unit231, unit232] using c1333
   have unit183 : ¬ (z 183 = true) := by
-    simpa only [unit232, unit229, unit228, unit231, unit280, neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3217
+    simpa [unit232, unit229, unit228, unit231, unit280, neg4, neg5] using c3217
   have unit178 : ¬ (z 178 = true) := by
-    simpa only [unit280, unit228, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1238
+    simpa [unit280, unit228, unit230] using c1238
   have unit179 : (z 179 = true) := by
-    simpa only [unit231, unit230, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1287
+    simpa [unit231, unit230, unit229] using c1287
   have unit181 : (z 181 = true) := by
-    simpa only [unit182, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1425
+    simpa [unit182, unit183] using c1425
   have unit180 : (z 180 = true) := by
-    simpa only [unit179, unit181, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1326
-  simpa only [unit178, unit179, unit230, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1281
+    simpa [unit179, unit181] using c1326
+  simpa [unit178, unit179, unit230, unit180] using c1281
 
 theorem derive51_3226 (z : ℕ → Bool)
     (c1391 : (z 283 = true) ∨ (z 282 = true) ∨ (z 284 = true))
@@ -256,26 +256,26 @@ theorem derive51_3226 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit282 : (z 282 = true) := by
-    simpa only [neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1391
+    simpa [neg5, neg4] using c1391
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [neg0, neg2] using c1384
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit231, neg5, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [unit231, neg5, unit282] using c1345
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, unit282] using c1292
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [neg6, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [neg6, unit279] using c1142
   have unit226 : (z 226 = true) := by
-    simpa only [neg7, neg6, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1094
+    simpa [neg7, neg6, unit278] using c1094
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1134
+    simpa [unit226, unit228] using c1134
   have unit229 : (z 229 = true) := by
-    simpa only [unit228, unit279, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1190
-  simpa only [neg0, neg1, unit229, unit228, unit231, unit280, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3217
+    simpa [unit228, unit279, unit227] using c1190
+  simpa [neg0, neg1, unit229, unit228, unit231, unit280, neg3, neg4] using c3217
 
 theorem derive51_3227 (z : ℕ → Bool)
     (c1633 : (z 237 = true) ∨ (z 236 = true) ∨ (z 238 = true))
@@ -307,52 +307,52 @@ theorem derive51_3227 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11⟩
   have unit236 : (z 236 = true) := by
-    simpa only [neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1633
+    simpa [neg4, neg5] using c1633
   have unit235 : ¬ (z 235 = true) := by
-    simpa only [neg0, neg4, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1587
+    simpa [neg0, neg4, unit236] using c1587
   have unit233 : (z 233 = true) := by
-    simpa only [neg2, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1483
+    simpa [neg2, unit235] using c1483
   have unit187 : (z 187 = true) := by
-    simpa only [neg0, neg2, neg3, unit236, neg4, neg8, neg9, neg10, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3222
+    simpa [neg0, neg2, neg3, unit236, neg4, neg8, neg9, neg10, neg11] using c3222
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [neg8, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1726
+    simpa [neg8, unit187] using c1726
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [neg6, unit189, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1827
+    simpa [neg6, unit189, neg7] using c1827
   have unit138 : ¬ (z 138 = true) := by
-    simpa only [unit139, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1818
+    simpa [unit139, neg1] using c1818
   have unit137 : (z 137 = true) := by
-    simpa only [unit138, unit139, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1767
+    simpa [unit138, unit139] using c1767
   have unit135 : (z 135 = true) := by
-    simpa only [unit187, unit233, neg0, neg2, neg3, neg5, neg8, neg9, neg10, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3225
+    simpa [unit187, unit233, neg0, neg2, neg3, neg5, neg8, neg9, neg10, neg11] using c3225
   have unit136 : (z 136 = true) := by
-    simpa only [unit135, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3013
+    simpa [unit135, unit138] using c3013
   have unit186 : (z 186 = true) := by
-    simpa only [neg5, neg8, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1677
+    simpa [neg5, neg8, unit136] using c1677
   have unit134 : (z 134 = true) := by
-    simpa only [unit135, unit186, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1623
+    simpa [unit135, unit186, unit136] using c1623
   have unit86 : (z 86 = true) := by
-    simpa only [unit138, unit137, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1721
+    simpa [unit138, unit137, unit136] using c1721
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [neg0, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1576
+    simpa [neg0, unit186] using c1576
   have unit183 : (z 183 = true) := by
-    simpa only [unit184, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1525
+    simpa [unit184, neg0] using c1525
   have unit232 : (z 232 = true) := by
-    simpa only [unit183, unit233, neg2, neg3, neg9, neg10, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3226
+    simpa [unit183, unit233, neg2, neg3, neg9, neg10, neg11] using c3226
   have unit182 : (z 182 = true) := by
-    simpa only [neg2, unit233, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
+    simpa [neg2, unit233, unit232] using c1437
   have unit132 : (z 132 = true) := by
-    simpa only [unit184, unit183, unit182, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1479
+    simpa [unit184, unit183, unit182] using c1479
   have unit82 : ¬ (z 82 = true) := by
-    simpa only [unit184, unit132, unit134, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1522
+    simpa [unit184, unit132, unit134] using c1522
   have unit133 : (z 133 = true) := by
-    simpa only [unit132, unit134, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1518
+    simpa [unit132, unit134] using c1518
   have unit83 : ¬ (z 83 = true) := by
-    simpa only [neg0, unit133, unit135, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1572
+    simpa [neg0, unit133, unit135] using c1572
   have unit84 : (z 84 = true) := by
-    simpa only [unit83, unit82, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1559
+    simpa [unit83, unit82] using c1559
   have unit85 : ¬ (z 85 = true) := by
-    simpa only [unit83, unit84, unit135, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1615
-  simpa only [unit85, unit84, unit86, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1660
+    simpa [unit83, unit84, unit135] using c1615
+  simpa [unit85, unit84, unit86] using c1660
 
 theorem derive51_3229 (z : ℕ → Bool)
     (c1629 : (z 135 = true) ∨ (z 187 = true) ∨ ¬ (z 186 = true) ∨ ¬ (z 185 = true))
@@ -367,18 +367,18 @@ theorem derive51_3229 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit187 : (z 187 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1629
+    simpa [neg0, neg1, neg2] using c1629
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [neg6, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1726
+    simpa [neg6, unit187] using c1726
   have unit136 : (z 136 = true) := by
-    simpa only [neg6, unit187, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1679
+    simpa [neg6, unit187, neg1] using c1679
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [neg4, unit189, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1827
+    simpa [neg4, unit189, neg5] using c1827
   have unit137 : ¬ (z 137 = true) := by
-    simpa only [neg0, unit136, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1673
+    simpa [neg0, unit136, unit187] using c1673
   have unit138 : ¬ (z 138 = true) := by
-    simpa only [unit139, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1818
-  simpa only [unit138, unit137, unit139, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1767
+    simpa [unit139, neg3] using c1818
+  simpa [unit138, unit137, unit139] using c1767
 
 theorem derive51_3230 (z : ℕ → Bool)
     (c1934 : (z 243 = true) ∨ ¬ (z 242 = true) ∨ ¬ (z 244 = true))
@@ -429,90 +429,90 @@ theorem derive51_3230 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11, neg12, neg13, neg14, neg15⟩
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [neg7, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [neg7, neg8] using c1934
   have unit308 : (z 308 = true) := by
-    simpa only [neg15, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg15] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg15, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg15, unit308] using c46
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [neg6, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2026
+    simpa [neg6, neg0] using c2026
   have unit145 : ¬ (z 145 = true) := by
-    simpa only [neg13, unit195, neg14, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2127
+    simpa [neg13, unit195, neg14] using c2127
   have unit144 : ¬ (z 144 = true) := by
-    simpa only [unit145, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2118
+    simpa [unit145, neg11] using c2118
   have unit143 : (z 143 = true) := by
-    simpa only [unit144, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2067
+    simpa [unit144, unit145] using c2067
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [neg0, neg6, neg7, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2763
+    simpa [neg0, neg6, neg7, unit145] using c2763
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, neg7, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, neg7, neg8] using c1887
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, neg8] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, neg8] using c2762
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, neg5, neg4] using c1795
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [neg1, unit240, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1737
+    simpa [neg1, unit240, unit239] using c1737
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, neg4] using c1742
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1684
+    simpa [unit238, unit239] using c1684
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit236 : (z 236 = true) := by
-    simpa only [unit237, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1633
+    simpa [unit237, unit238] using c1633
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit237, unit289, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1645
+    simpa [unit237, unit289, unit288] using c1645
   have unit285 : (z 285 = true) := by
-    simpa only [neg2, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [neg2, unit287] using c1541
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [neg3, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [neg3, unit308, unit285] using c1447
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit309, unit284, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, unit284, neg2] using c1493
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit234, unit284, unit236, unit237, unit240, unit191, unit145, neg0, neg1, neg3, neg6, neg9, neg10, neg11, neg12, neg14, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3221
+    simpa [unit234, unit284, unit236, unit237, unit240, unit191, unit145, neg0, neg1, neg3, neg6, neg9, neg10, neg11, neg12, neg14] using c3221
   have unit190 : (z 190 = true) := by
-    simpa only [unit191, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1875
+    simpa [unit191, unit192] using c1875
   have unit142 : ¬ (z 142 = true) := by
-    simpa only [unit244, unit192, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1977
+    simpa [unit244, unit192, neg6] using c1977
   have unit141 : ¬ (z 141 = true) := by
-    simpa only [unit142, unit143, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1968
+    simpa [unit142, unit143] using c1968
   have unit140 : (z 140 = true) := by
-    simpa only [unit141, unit142, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1917
+    simpa [unit141, unit142] using c1917
   have unit185 : (z 185 = true) := by
-    simpa only [unit140, unit234, unit284, unit237, unit238, unit241, unit191, neg1, neg3, neg9, neg10, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3227
+    simpa [unit140, unit234, unit284, unit237, unit238, unit241, unit191, neg1, neg3, neg9, neg10] using c3227
   have unit235 : (z 235 = true) := by
-    simpa only [unit287, unit237, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1585
+    simpa [unit287, unit237, unit185] using c1585
   have unit184 : (z 184 = true) := by
-    simpa only [unit234, unit235, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1536
+    simpa [unit234, unit235, unit236] using c1536
   have unit186 : (z 186 = true) := by
-    simpa only [unit185, unit236, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1582
+    simpa [unit185, unit236, unit184] using c1582
   have unit135 : (z 135 = true) := by
-    simpa only [unit186, unit185, unit140, unit241, unit191, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3229
+    simpa [unit186, unit185, unit140, unit241, unit191, neg1] using c3229
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit237, unit135, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1630
+    simpa [unit237, unit135, unit185] using c1630
   have unit189 : (z 189 = true) := by
-    simpa only [neg1, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1725
+    simpa [neg1, unit187] using c1725
   have unit138 : (z 138 = true) := by
-    simpa only [neg1, unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1778
+    simpa [neg1, unit189, unit190] using c1778
   have unit139 : (z 139 = true) := by
-    simpa only [unit191, unit190, unit189, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1829
+    simpa [unit191, unit190, unit189] using c1829
   have unit137 : (z 137 = true) := by
-    simpa only [unit138, unit141, unit189, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2978
+    simpa [unit138, unit141, unit189] using c2978
   have unit89 : (z 89 = true) := by
-    simpa only [unit141, unit140, unit139, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1871
+    simpa [unit141, unit140, unit139] using c1871
   have unit136 : (z 136 = true) := by
-    simpa only [unit135, unit137, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1668
+    simpa [unit135, unit137] using c1668
   have unit85 : ¬ (z 85 = true) := by
-    simpa only [unit187, unit135, unit137, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1672
+    simpa [unit187, unit135, unit137] using c1672
   have unit86 : ¬ (z 86 = true) := by
-    simpa only [neg1, unit136, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1722
+    simpa [neg1, unit136, unit138] using c1722
   have unit87 : (z 87 = true) := by
-    simpa only [unit86, unit85, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1709
+    simpa [unit86, unit85] using c1709
   have unit88 : (z 88 = true) := by
-    simpa only [unit87, unit89, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1810
-  simpa only [unit86, unit87, unit138, unit88, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1765
+    simpa [unit87, unit89] using c1810
+  simpa [unit86, unit87, unit138, unit88] using c1765
 
 theorem derive51_3231 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -712,388 +712,388 @@ theorem derive51_3231 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg2, neg3] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3177
+    simpa [neg1, neg2, neg3] using c3177
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit206, unit257, neg1, neg2, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3173
+    simpa [unit206, unit257, neg1, neg2, unit309] using c3173
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit206] using c30
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit304, neg1, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg1, unit254] using c2438
   have unit251 : (z 251 = true) := by
-    simpa only [neg2, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [neg2, unit252] using c2333
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg2, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg2, unit251] using c2284
   have unit303 : (z 303 = true) := by
-    simpa only [unit304, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2441
+    simpa [unit304, unit305] using c2441
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit304, unit303] using c2395
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg2, unit302, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg2, unit302, unit300] using c2295
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, neg2] using c2233
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg2, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg2, unit252] using c2335
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit257, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3175
+    simpa [unit257, neg1, neg2, neg3] using c3175
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg3] using c3149
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit151, unit203, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2429
+    simpa [unit151, unit203, neg1] using c2429
   have unit199 : (z 199 = true) := by
-    simpa only [unit200, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit201] using c2325
   have unit150 : (z 150 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3178
+    simpa [neg1, neg2, neg3] using c3178
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit150, unit249, unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2796
+    simpa [unit150, unit249, unit199, unit200] using c2796
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit197, unit249, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2187
+    simpa [unit197, unit249, unit248] using c2187
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, neg1] using c2476
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [unit204, unit203] using c2525
   have unit103 : (z 103 = true) := by
-    simpa only [unit204, unit154, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c24
+    simpa [unit204, unit154, unit155] using c24
   have unit153 : (z 153 = true) := by
-    simpa only [unit103, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2735
+    simpa [unit103, unit151] using c2735
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit151, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2418
+    simpa [unit151, unit150] using c2418
   have unit102 : (z 102 = true) := by
-    simpa only [unit152, unit153, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2520
+    simpa [unit152, unit153, unit103] using c2520
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg3, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg3, unit208, unit258] using c196
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, unit259] using c2745
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit104 : (z 104 = true) := by
-    simpa only [unit103, unit154, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c20
+    simpa [unit103, unit154, unit153] using c20
   have unit105 : (z 105 = true) := by
-    simpa only [unit104, unit155, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c72
+    simpa [unit104, unit155, unit103] using c72
   have unit106 : (z 106 = true) := by
-    simpa only [unit105, unit156, unit104, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c124
+    simpa [unit105, unit156, unit104] using c124
   have unit107 : (z 107 = true) := by
-    simpa only [unit106, unit157, unit105, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c174
+    simpa [unit106, unit157, unit105] using c174
   have unit108 : (z 108 = true) := by
-    simpa only [unit107, unit158, unit106, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c224
+    simpa [unit107, unit158, unit106] using c224
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit210, unit108, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c280
+    simpa [unit210, unit108, unit158] using c280
   have unit162 : (z 162 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit159] using c2859
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
+    simpa [unit214, unit264, unit265] using c494
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, unit259, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, unit259, unit211, unit214] using c3096
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit160, unit159] using c326
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit161, unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [unit161, unit211, unit212] using c386
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [unit217, unit267, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c644
+    simpa [unit217, unit267, unit268] using c644
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit269, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c692
+    simpa [unit269, unit268] using c692
   have unit271 : (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c741
+    simpa [unit270, unit269] using c741
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit266, unit214, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c535
+    simpa [unit266, unit214, unit216] using c535
   have unit109 : (z 109 = true) := by
-    simpa only [unit108, unit159, unit107, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c274
+    simpa [unit108, unit159, unit107] using c274
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit99 : (z 99 = true) := by
-    simpa only [unit151, unit150, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2371
+    simpa [unit151, unit150, neg0] using c2371
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3179
+    simpa [neg0, neg1, neg2, neg3] using c3179
   have unit148 : ¬ (z 148 = true) := by
-    simpa only [neg2, unit198, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2277
+    simpa [neg2, unit198, unit200] using c2277
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit147 : ¬ (z 147 = true) := by
-    simpa only [unit148, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2268
+    simpa [unit148, neg0] using c2268
   have unit98 : (z 98 = true) := by
-    simpa only [unit148, neg0, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2320
+    simpa [unit148, neg0, unit150] using c2320
   have unit146 : (z 146 = true) := by
-    simpa only [unit147, unit148, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2217
+    simpa [unit147, unit148] using c2217
   have unit97 : (z 97 = true) := by
-    simpa only [unit98, neg0, unit99, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2315
+    simpa [unit98, neg0, unit99] using c2315
   have unit100 : (z 100 = true) := by
-    simpa only [unit99, unit150, unit98, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2366
+    simpa [unit99, unit150, unit98] using c2366
   have unit101 : (z 101 = true) := by
-    simpa only [unit100, unit102, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2460
+    simpa [unit100, unit102] using c2460
   have unit52 : (z 52 = true) := by
-    simpa only [unit102, unit153, unit101, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2516
+    simpa [unit102, unit153, unit101] using c2516
   have unit53 : (z 53 = true) := by
-    simpa only [unit52, unit103, unit102, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c12
+    simpa [unit52, unit103, unit102] using c12
   have unit59 : (z 59 = true) := by
-    simpa only [unit52, unit102, unit103, unit104, unit105, unit106, unit107, unit108, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2847
+    simpa [unit52, unit102, unit103, unit104, unit105, unit106, unit107, unit108, unit109] using c2847
   have unit54 : (z 54 = true) := by
-    simpa only [unit53, unit104, unit52, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c64
+    simpa [unit53, unit104, unit52] using c64
   have unit111 : ¬ (z 111 = true) := by
-    simpa only [unit161, unit59, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c372
+    simpa [unit161, unit59, unit109] using c372
   have unit55 : (z 55 = true) := by
-    simpa only [unit54, unit105, unit53, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c116
+    simpa [unit54, unit105, unit53] using c116
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit111, unit161, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c428
+    simpa [unit111, unit161, unit162] using c428
   have unit56 : (z 56 = true) := by
-    simpa only [unit55, unit106, unit54, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c166
+    simpa [unit55, unit106, unit54] using c166
   have unit165 : (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c525
+    simpa [unit164, unit163] using c525
   have unit57 : (z 57 = true) := by
-    simpa only [unit56, unit107, unit55, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c216
+    simpa [unit56, unit107, unit55] using c216
   have unit58 : (z 58 = true) := by
-    simpa only [unit57, unit108, unit56, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c266
+    simpa [unit57, unit108, unit56] using c266
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [unit160, unit58, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c322
+    simpa [unit160, unit58, unit108] using c322
   have unit112 : (z 112 = true) := by
-    simpa only [unit111, unit110, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c417
+    simpa [unit111, unit110] using c417
   have unit114 : ¬ (z 114 = true) := by
-    simpa only [unit59, unit164, unit112, unit111, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3001
+    simpa [unit59, unit164, unit112, unit111] using c3001
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit114, unit164, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c578
+    simpa [unit114, unit164, unit165] using c578
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c626
+    simpa [unit166, unit165] using c626
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit167, unit217, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c686
+    simpa [unit167, unit217, unit218] using c686
   have unit168 : (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c675
+    simpa [unit167, unit166] using c675
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [unit220, unit270, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c794
+    simpa [unit220, unit270, unit271] using c794
   have unit273 : ¬ (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c842
+    simpa [unit272, unit271] using c842
   have unit274 : (z 274 = true) := by
-    simpa only [unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c891
+    simpa [unit273, unit272] using c891
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit273, unit221, unit220, unit168, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2976
+    simpa [unit273, unit221, unit220, unit168] using c2976
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [unit223, unit273, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c944
+    simpa [unit223, unit273, unit274] using c944
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit275, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c992
+    simpa [unit275, unit274] using c992
   have unit277 : (z 277 = true) := by
-    simpa only [unit276, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1041
+    simpa [unit276, unit275] using c1041
   have unit242 : (z 242 = true) := by
-    simpa only [unit146, unit196, unit294, unit295, unit245, unit246, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3180
+    simpa [unit146, unit196, unit294, unit295, unit245, unit246, unit197] using c3180
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit196, unit295, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3202
+    simpa [unit196, unit295, unit245, unit246] using c3202
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [unit243, unit242] using c1934
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit296, unit244, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit244, unit246] using c2035
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3210
+    simpa [neg0, neg1, neg2, neg3] using c3210
   have unit286 : ¬ (z 286 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3211
+    simpa [neg0, neg1, neg2, neg3] using c3211
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit286, unit291, unit292, unit194, unit243, unit242, unit97, unit146, unit147, unit196, unit247, unit197, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3215
+    simpa [unit286, unit291, unit292, unit194, unit243, unit242, unit97, unit146, unit147, unit196, unit247, unit197, neg3] using c3215
   have unit193 : ¬ (z 193 = true) := by
-    simpa only [unit188, unit286, unit283, unit291, unit292, unit194, unit243, unit242, unit277, unit276, unit146, unit148, unit247, unit197, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3230
+    simpa [unit188, unit286, unit283, unit291, unit292, unit194, unit243, unit242, unit277, unit276, unit146, unit148, unit247, unit197, neg3] using c3230
   have unit195 : (z 195 = true) := by
-    simpa only [unit194, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [unit194, unit193] using c2025
   have unit192 : (z 192 = true) := by
-    simpa only [unit193, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1975
+    simpa [unit193, unit194] using c1975
   have unit145 : (z 145 = true) := by
-    simpa only [unit197, unit196, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2129
+    simpa [unit197, unit196, unit195] using c2129
   have unit144 : (z 144 = true) := by
-    simpa only [unit194, unit195, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2078
+    simpa [unit194, unit195, unit196] using c2078
   have unit95 : (z 95 = true) := by
-    simpa only [unit147, unit146, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2171
+    simpa [unit147, unit146, unit145] using c2171
   have unit143 : (z 143 = true) := by
-    simpa only [unit144, unit195, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2073
+    simpa [unit144, unit195, unit145] using c2073
   have unit96 : (z 96 = true) := by
-    simpa only [unit95, unit97, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2210
+    simpa [unit95, unit97] using c2210
   have unit94 : (z 94 = true) := by
-    simpa only [unit95, unit146, unit96, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2165
+    simpa [unit95, unit146, unit96] using c2165
   have unit93 : (z 93 = true) := by
-    simpa only [unit94, unit145, unit95, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2115
+    simpa [unit94, unit145, unit95] using c2115
   have unit92 : (z 92 = true) := by
-    simpa only [unit93, unit144, unit94, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2065
+    simpa [unit93, unit144, unit94] using c2065
   have unit142 : ¬ (z 142 = true) := by
-    simpa only [unit194, unit92, unit144, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2022
+    simpa [unit194, unit92, unit144] using c2022
   have unit141 : ¬ (z 141 = true) := by
-    simpa only [unit142, unit143, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1968
+    simpa [unit142, unit143] using c1968
   have unit140 : (z 140 = true) := by
-    simpa only [unit141, unit142, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1917
+    simpa [unit141, unit142] using c1917
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit141, unit193, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1929
+    simpa [unit141, unit193, unit192] using c1929
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, unit243, unit242] using c1887
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit191, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1876
+    simpa [unit191, unit192] using c1876
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit188, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3028
+    simpa [unit188, unit190] using c3028
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [unit190, neg3, unit188, unit242, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3193
+    simpa [unit190, neg3, unit188, unit242, unit295] using c3193
   have unit138 : ¬ (z 138 = true) := by
-    simpa only [unit240, unit188, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1777
+    simpa [unit240, unit188, unit190] using c1777
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, unit292, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, unit292, unit291] using c1795
   have unit186 : (z 186 = true) := by
-    simpa only [unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1675
+    simpa [unit187, unit188] using c1675
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1684
+    simpa [unit238, unit239] using c1684
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit236 : (z 236 = true) := by
-    simpa only [unit237, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1633
+    simpa [unit237, unit238] using c1633
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit286, unit236, unit237, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2770
+    simpa [unit286, unit236, unit237, unit186] using c2770
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit286, unit308, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1597
+    simpa [unit286, unit308, unit288] using c1597
   have unit285 : (z 285 = true) := by
-    simpa only [unit286, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [unit286, unit287] using c1541
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit283, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [unit283, unit308, unit285] using c1447
   have unit282 : (z 282 = true) := by
-    simpa only [unit283, unit284, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1391
+    simpa [unit283, unit284] using c1391
   have unit185 : (z 185 = true) := by
-    simpa only [unit140, unit234, unit284, unit237, unit238, unit241, unit191, unit188, unit283, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3227
+    simpa [unit140, unit234, unit284, unit237, unit238, unit241, unit191, unit188, unit283, unit277, unit276] using c3227
   have unit235 : (z 235 = true) := by
-    simpa only [unit287, unit237, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1585
+    simpa [unit287, unit237, unit185] using c1585
   have unit135 : (z 135 = true) := by
-    simpa only [unit187, unit186, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1629
+    simpa [unit187, unit186, unit185] using c1629
   have unit184 : (z 184 = true) := by
-    simpa only [unit185, unit236, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1581
+    simpa [unit185, unit236, unit186] using c1581
   have unit233 : ¬ (z 233 = true) := by
-    simpa only [unit234, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1484
+    simpa [unit234, unit235] using c1484
   have unit136 : (z 136 = true) := by
-    simpa only [unit135, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3013
+    simpa [unit135, unit138] using c3013
   have unit183 : (z 183 = true) := by
-    simpa only [unit184, unit235, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1531
+    simpa [unit184, unit235, unit185] using c1531
   have unit232 : (z 232 = true) := by
-    simpa only [unit233, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1433
+    simpa [unit233, unit234] using c1433
   have unit134 : (z 134 = true) := by
-    simpa only [unit135, unit186, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1623
+    simpa [unit135, unit186, unit136] using c1623
   have unit133 : (z 133 = true) := by
-    simpa only [unit134, unit185, unit135, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1573
+    simpa [unit134, unit185, unit135] using c1573
   have unit132 : (z 132 = true) := by
-    simpa only [unit133, unit184, unit134, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1523
+    simpa [unit133, unit184, unit134] using c1523
   have unit131 : (z 131 = true) := by
-    simpa only [unit132, unit183, unit133, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1473
+    simpa [unit132, unit183, unit133] using c1473
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [unit234, unit132, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1480
+    simpa [unit234, unit132, unit184] using c1480
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [unit233, unit131, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1430
+    simpa [unit233, unit131, unit183] using c1430
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit181, unit233, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1387
+    simpa [unit181, unit233, unit232] using c1387
   have unit180 : (z 180 = true) := by
-    simpa only [unit181, unit182, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1375
+    simpa [unit181, unit182] using c1375
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit231, unit283, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [unit231, unit283, unit282] using c1345
   have unit230 : ¬ (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1334
+    simpa [unit231, unit232] using c1334
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, unit282] using c1292
   have unit229 : (z 229 = true) := by
-    simpa only [unit230, unit231, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1283
+    simpa [unit230, unit231] using c1283
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [unit277, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [unit277, unit279] using c1142
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit178 : (z 178 = true) := by
-    simpa only [unit230, unit229, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1237
+    simpa [unit230, unit229, unit228] using c1237
   have unit179 : (z 179 = true) := by
-    simpa only [unit178, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1276
+    simpa [unit178, unit180] using c1276
   have unit128 : ¬ (z 128 = true) := by
-    simpa only [unit230, unit178, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1280
+    simpa [unit230, unit178, unit180] using c1280
   have unit129 : (z 129 = true) := by
-    simpa only [unit181, unit180, unit179, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1329
+    simpa [unit181, unit180, unit179] using c1329
   have unit130 : ¬ (z 130 = true) := by
-    simpa only [unit128, unit129, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1323
-  simpa only [unit130, unit129, unit131, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1368
+    simpa [unit128, unit129, unit180] using c1323
+  simpa [unit130, unit129, unit131] using c1368
 
 theorem derive51_3232 (z : ℕ → Bool)
     (c1480 : (z 234 = true) ∨ ¬ (z 132 = true) ∨ ¬ (z 182 = true) ∨ ¬ (z 184 = true))
@@ -1122,46 +1122,46 @@ theorem derive51_3232 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8⟩
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [neg7, neg1, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1480
+    simpa [neg7, neg1, neg4] using c1480
   have unit233 : ¬ (z 233 = true) := by
-    simpa only [neg7, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1484
+    simpa [neg7, neg0] using c1484
   have unit183 : (z 183 = true) := by
-    simpa only [neg4, neg0, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1531
+    simpa [neg4, neg0, neg8] using c1531
   have unit232 : (z 232 = true) := by
-    simpa only [unit233, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1433
+    simpa [unit233, neg7] using c1433
   have unit131 : (z 131 = true) := by
-    simpa only [neg1, unit183, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1473
+    simpa [neg1, unit183, neg2] using c1473
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [unit182, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1426
+    simpa [unit182, unit183] using c1426
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit181, unit233, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1387
+    simpa [unit181, unit233, unit232] using c1387
   have unit180 : (z 180 = true) := by
-    simpa only [unit181, unit182, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1375
+    simpa [unit181, unit182] using c1375
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit231, neg6, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [unit231, neg6, neg5] using c1345
   have unit230 : ¬ (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1334
+    simpa [unit231, unit232] using c1334
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, neg5] using c1292
   have unit229 : (z 229 = true) := by
-    simpa only [unit230, unit231, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1283
+    simpa [unit230, unit231] using c1283
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [neg3, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [neg3, unit279] using c1142
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit178 : (z 178 = true) := by
-    simpa only [unit230, unit229, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1237
+    simpa [unit230, unit229, unit228] using c1237
   have unit179 : (z 179 = true) := by
-    simpa only [unit178, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1276
+    simpa [unit178, unit180] using c1276
   have unit128 : ¬ (z 128 = true) := by
-    simpa only [unit230, unit178, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1280
+    simpa [unit230, unit178, unit180] using c1280
   have unit129 : (z 129 = true) := by
-    simpa only [unit181, unit180, unit179, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1329
+    simpa [unit181, unit180, unit179] using c1329
   have unit130 : ¬ (z 130 = true) := by
-    simpa only [unit128, unit129, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1323
-  simpa only [unit130, unit129, unit131, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1368
+    simpa [unit128, unit129, unit180] using c1323
+  simpa [unit130, unit129, unit131] using c1368
 
 theorem derive51_3233 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -1175,16 +1175,16 @@ theorem derive51_3233 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg5] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg5, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg5, unit308] using c46
   have unit289 : (z 289 = true) := by
-    simpa only [unit309, neg3, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1643
+    simpa [unit309, neg3, neg0] using c1643
   have unit238 : (z 238 = true) := by
-    simpa only [neg0, neg2, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1640
+    simpa [neg0, neg2, neg1] using c1640
   have unit290 : (z 290 = true) := by
-    simpa only [unit289, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
-  simpa only [neg5, unit238, neg2, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1696
+    simpa [unit289, neg4] using c1742
+  simpa [neg5, unit238, neg2, unit290] using c1696
 
 theorem derive51_3234 (z : ℕ → Bool)
     (c3013 : (z 136 = true) ∨ ¬ (z 135 = true) ∨ (z 138 = true))
@@ -1197,14 +1197,14 @@ theorem derive51_3234 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit138 : (z 138 = true) := by
-    simpa only [neg0, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3013
+    simpa [neg0, neg3] using c3013
   have unit137 : ¬ (z 137 = true) := by
-    simpa only [neg0, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1668
+    simpa [neg0, neg3] using c1668
   have unit190 : (z 190 = true) := by
-    simpa only [neg5, neg2, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1777
+    simpa [neg5, neg2, unit138] using c1777
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [unit137, unit138, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1773
-  simpa only [unit139, neg4, unit190, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1829
+    simpa [unit137, unit138, neg1] using c1773
+  simpa [unit139, neg4, unit190, neg1] using c1829
 
 theorem derive51_3235 (z : ℕ → Bool)
     (c1630 : (z 237 = true) ∨ ¬ (z 135 = true) ∨ ¬ (z 185 = true) ∨ ¬ (z 187 = true))
@@ -1220,20 +1220,20 @@ theorem derive51_3235 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11⟩
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [neg5, neg0, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1630
+    simpa [neg5, neg0, neg11] using c1630
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit187, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1676
+    simpa [unit187, neg6] using c1676
   have unit189 : (z 189 = true) := by
-    simpa only [unit188, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1725
+    simpa [unit188, unit187] using c1725
   have unit136 : (z 136 = true) := by
-    simpa only [unit189, unit188, neg0, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3234
+    simpa [unit189, unit188, neg0, neg2, neg3] using c3234
   have unit134 : (z 134 = true) := by
-    simpa only [neg0, neg6, unit136, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1623
+    simpa [neg0, neg6, unit136] using c1623
   have unit133 : (z 133 = true) := by
-    simpa only [unit134, neg11, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1573
+    simpa [unit134, neg11, neg0] using c1573
   have unit132 : (z 132 = true) := by
-    simpa only [unit133, neg7, unit134, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1523
-  simpa only [neg4, unit132, unit133, neg1, neg7, neg8, neg9, neg10, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3232
+    simpa [unit133, neg7, unit134] using c1523
+  simpa [neg4, unit132, unit133, neg1, neg7, neg8, neg9, neg10, neg11] using c3232
 
 theorem derive51_3236 (z : ℕ → Bool)
     (c1629 : (z 135 = true) ∨ (z 187 = true) ∨ ¬ (z 186 = true) ∨ ¬ (z 185 = true))
@@ -1249,20 +1249,20 @@ theorem derive51_3236 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit187 : (z 187 = true) := by
-    simpa only [neg0, neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1629
+    simpa [neg0, neg4, neg5] using c1629
   have unit140 : ¬ (z 140 = true) := by
-    simpa only [neg0, neg4, neg5, neg3, neg2, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3229
+    simpa [neg0, neg4, neg5, neg3, neg2, neg1] using c3229
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [neg1, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1726
+    simpa [neg1, unit187] using c1726
   have unit136 : (z 136 = true) := by
-    simpa only [neg1, unit187, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1679
+    simpa [neg1, unit187, neg4] using c1679
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [neg3, unit189, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1827
+    simpa [neg3, unit189, neg2] using c1827
   have unit137 : ¬ (z 137 = true) := by
-    simpa only [neg0, unit136, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1673
+    simpa [neg0, unit136, unit187] using c1673
   have unit138 : (z 138 = true) := by
-    simpa only [unit139, unit140, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1817
-  simpa only [unit137, unit136, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1718
+    simpa [unit139, unit140] using c1817
+  simpa [unit137, unit136, unit138] using c1718
 
 theorem derive51_3237 (z : ℕ → Bool)
     (c1491 : (z 285 = true) ∨ (z 284 = true) ∨ (z 286 = true))
@@ -1409,282 +1409,282 @@ theorem derive51_3237 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit285 : (z 285 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1491
+    simpa [neg1, neg2] using c1491
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [neg2, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1542
+    simpa [neg2, unit285] using c1542
   have unit288 : (z 288 = true) := by
-    simpa only [unit287, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1591
+    simpa [unit287, neg2] using c1591
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [neg1, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1442
+    simpa [neg1, unit285] using c1442
   have unit282 : (z 282 = true) := by
-    simpa only [unit283, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1391
+    simpa [unit283, neg1] using c1391
   have unit308 : (z 308 = true) := by
-    simpa only [neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg6] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg6, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg6, unit308] using c46
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit309, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, neg1, neg2] using c1493
   have unit300 : (z 300 = true) := by
-    simpa only [neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg5, neg6] using c3147
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg4, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3177
+    simpa [neg4, neg5, neg6] using c3177
   have unit208 : (z 208 = true) := by
-    simpa only [neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg6] using c3165
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit206, unit257, neg4, neg5, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3173
+    simpa [unit206, unit257, neg4, neg5, unit309] using c3173
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit206] using c30
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit304, neg4, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg4, unit254] using c2438
   have unit251 : (z 251 = true) := by
-    simpa only [neg5, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [neg5, unit252] using c2333
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg5, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg5, unit251] using c2284
   have unit303 : (z 303 = true) := by
-    simpa only [unit304, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2441
+    simpa [unit304, unit305] using c2441
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit304, unit303] using c2395
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg5, unit302, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg5, unit302, unit300] using c2295
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, neg5] using c2233
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg5, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg5, unit252] using c2335
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit257, neg4, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3175
+    simpa [unit257, neg4, neg5, neg6] using c3175
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg6] using c3149
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit151, unit203, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2429
+    simpa [unit151, unit203, neg4] using c2429
   have unit199 : (z 199 = true) := by
-    simpa only [unit200, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit201] using c2325
   have unit150 : (z 150 = true) := by
-    simpa only [neg4, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3178
+    simpa [neg4, neg5, neg6] using c3178
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit150, unit249, unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2796
+    simpa [unit150, unit249, unit199, unit200] using c2796
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit197, unit249, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2187
+    simpa [unit197, unit249, unit248] using c2187
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit149 : ¬ (z 149 = true) := by
-    simpa only [neg4, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3231
+    simpa [neg4, neg5, neg6] using c3231
   have unit148 : ¬ (z 148 = true) := by
-    simpa only [unit149, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2318
+    simpa [unit149, unit150] using c2318
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit148, unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2279
+    simpa [unit148, unit200, unit199] using c2279
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit196, unit295, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3202
+    simpa [unit196, unit295, unit245, unit246] using c3202
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, neg4] using c2476
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [unit204, unit203] using c2525
   have unit103 : (z 103 = true) := by
-    simpa only [unit204, unit154, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c24
+    simpa [unit204, unit154, unit155] using c24
   have unit153 : (z 153 = true) := by
-    simpa only [unit103, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2735
+    simpa [unit103, unit151] using c2735
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit151, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2418
+    simpa [unit151, unit150] using c2418
   have unit102 : (z 102 = true) := by
-    simpa only [unit152, unit153, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2520
+    simpa [unit152, unit153, unit103] using c2520
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg6, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg6, unit208, unit258] using c196
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, unit259] using c2745
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit104 : (z 104 = true) := by
-    simpa only [unit103, unit154, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c20
+    simpa [unit103, unit154, unit153] using c20
   have unit105 : (z 105 = true) := by
-    simpa only [unit104, unit155, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c72
+    simpa [unit104, unit155, unit103] using c72
   have unit106 : (z 106 = true) := by
-    simpa only [unit105, unit156, unit104, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c124
+    simpa [unit105, unit156, unit104] using c124
   have unit107 : (z 107 = true) := by
-    simpa only [unit106, unit157, unit105, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c174
+    simpa [unit106, unit157, unit105] using c174
   have unit108 : (z 108 = true) := by
-    simpa only [unit107, unit158, unit106, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c224
+    simpa [unit107, unit158, unit106] using c224
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit210, unit108, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c280
+    simpa [unit210, unit108, unit158] using c280
   have unit162 : (z 162 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit159] using c2859
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
+    simpa [unit214, unit264, unit265] using c494
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, unit259, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, unit259, unit211, unit214] using c3096
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit160, unit159] using c326
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit161, unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [unit161, unit211, unit212] using c386
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [unit217, unit267, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c644
+    simpa [unit217, unit267, unit268] using c644
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit269, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c692
+    simpa [unit269, unit268] using c692
   have unit271 : (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c741
+    simpa [unit270, unit269] using c741
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit266, unit214, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c535
+    simpa [unit266, unit214, unit216] using c535
   have unit109 : (z 109 = true) := by
-    simpa only [unit108, unit159, unit107, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c274
+    simpa [unit108, unit159, unit107] using c274
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit236 : (z 236 = true) := by
-    simpa only [neg2, unit234, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1535
+    simpa [neg2, unit234, neg0] using c1535
   have unit186 : (z 186 = true) := by
-    simpa only [neg3, unit236, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1582
+    simpa [neg3, unit236, neg0] using c1582
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit236, unit288, unit287, unit291, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3233
+    simpa [unit236, unit288, unit287, unit291, neg6] using c3233
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [unit237, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1634
+    simpa [unit237, unit236] using c1634
   have unit239 : (z 239 = true) := by
-    simpa only [unit238, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1683
+    simpa [unit238, unit237] using c1683
   have unit235 : (z 235 = true) := by
-    simpa only [unit287, unit237, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1585
+    simpa [unit287, unit237, neg3] using c1585
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit237, unit287, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1644
+    simpa [unit237, unit287, unit288] using c1644
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit289, unit308, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1747
+    simpa [unit289, unit308, unit291] using c1747
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit309, unit290, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1793
+    simpa [unit309, unit290, unit292] using c1793
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit240, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1784
+    simpa [unit240, unit239] using c1784
   have unit242 : (z 242 = true) := by
-    simpa only [unit241, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1833
+    simpa [unit241, unit240] using c1833
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit293, unit241, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1885
+    simpa [unit293, unit241, unit243] using c1885
   have unit59 : (z 59 = true) := by
-    simpa only [unit245, unit242, unit246, unit296, unit295, unit299, unit249, neg5, unit200, unit253, unit203, unit204, unit153, unit103, unit104, unit105, unit106, unit107, unit108, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2848
+    simpa [unit245, unit242, unit246, unit296, unit295, unit299, unit249, neg5, unit200, unit253, unit203, unit204, unit153, unit103, unit104, unit105, unit106, unit107, unit108, unit109] using c2848
   have unit111 : ¬ (z 111 = true) := by
-    simpa only [unit161, unit59, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c372
+    simpa [unit161, unit59, unit109] using c372
   have unit52 : (z 52 = true) := by
-    simpa only [unit102, unit59, unit105, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2791
+    simpa [unit102, unit59, unit105, unit108] using c2791
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit111, unit161, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c428
+    simpa [unit111, unit161, unit162] using c428
   have unit53 : (z 53 = true) := by
-    simpa only [unit52, unit103, unit102, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c12
+    simpa [unit52, unit103, unit102] using c12
   have unit165 : (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c525
+    simpa [unit164, unit163] using c525
   have unit54 : (z 54 = true) := by
-    simpa only [unit53, unit104, unit52, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c64
+    simpa [unit53, unit104, unit52] using c64
   have unit55 : (z 55 = true) := by
-    simpa only [unit54, unit105, unit53, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c116
+    simpa [unit54, unit105, unit53] using c116
   have unit56 : (z 56 = true) := by
-    simpa only [unit55, unit106, unit54, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c166
+    simpa [unit55, unit106, unit54] using c166
   have unit57 : (z 57 = true) := by
-    simpa only [unit56, unit107, unit55, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c216
+    simpa [unit56, unit107, unit55] using c216
   have unit58 : (z 58 = true) := by
-    simpa only [unit57, unit108, unit56, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c266
+    simpa [unit57, unit108, unit56] using c266
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [unit160, unit58, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c322
+    simpa [unit160, unit58, unit108] using c322
   have unit112 : (z 112 = true) := by
-    simpa only [unit111, unit110, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c417
+    simpa [unit111, unit110] using c417
   have unit114 : ¬ (z 114 = true) := by
-    simpa only [unit59, unit164, unit112, unit111, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3001
+    simpa [unit59, unit164, unit112, unit111] using c3001
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit114, unit164, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c578
+    simpa [unit114, unit164, unit165] using c578
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c626
+    simpa [unit166, unit165] using c626
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit167, unit217, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c686
+    simpa [unit167, unit217, unit218] using c686
   have unit168 : (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c675
+    simpa [unit167, unit166] using c675
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [unit220, unit270, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c794
+    simpa [unit220, unit270, unit271] using c794
   have unit273 : ¬ (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c842
+    simpa [unit272, unit271] using c842
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit273, unit221, unit220, unit168, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2976
+    simpa [unit273, unit221, unit220, unit168] using c2976
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit290, unit238, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1735
+    simpa [unit290, unit238, unit240] using c1735
   have unit135 : (z 135 = true) := by
-    simpa only [unit188, unit191, unit241, unit186, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3236
+    simpa [unit188, unit191, unit241, unit186, neg3] using c3236
   have unit274 : (z 274 = true) := by
-    simpa only [unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c891
+    simpa [unit273, unit272] using c891
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [unit223, unit273, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c944
+    simpa [unit223, unit273, unit274] using c944
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit135, unit191, unit240, unit235, unit237, unit186, neg0, unit282, unit283, unit234, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3235
+    simpa [unit135, unit191, unit240, unit235, unit237, unit186, neg0, unit282, unit283, unit234, neg3] using c3235
   have unit276 : (z 276 = true) := by
-    simpa only [unit275, unit277, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1041
-  simpa only [unit275, unit274, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c992
+    simpa [unit275, unit277] using c1041
+  simpa [unit275, unit274, unit276] using c992
 
 theorem derive51_3238 (z : ℕ → Bool)
     (c2793 : (z 195 = true) ∨ ¬ (z 196 = true) ∨ (z 295 = true) ∨ ¬ (z 245 = true) ∨ (z 246 = true) ∨ (z 242 = true))
@@ -1696,12 +1696,12 @@ theorem derive51_3238 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit195 : (z 195 = true) := by
-    simpa only [neg1, neg4, neg5, neg6, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2793
+    simpa [neg1, neg4, neg5, neg6, neg0] using c2793
   have unit146 : ¬ (z 146 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg5, neg6, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3180
+    simpa [neg0, neg1, neg3, neg4, neg5, neg6, neg7] using c3180
   have unit145 : (z 145 = true) := by
-    simpa only [neg7, neg1, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2129
-  simpa only [unit146, unit145, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2168
+    simpa [neg7, neg1, unit195] using c2129
+  simpa [unit146, unit145, neg2] using c2168
 
 theorem derive51_3239 (z : ℕ → Bool)
     (c2761 : ¬ (z 145 = true) ∨ (z 197 = true) ∨ ¬ (z 147 = true) ∨ (z 148 = true) ∨ ¬ (z 98 = true))
@@ -1712,10 +1712,10 @@ theorem derive51_3239 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit98 : ¬ (z 98 = true) := by
-    simpa only [neg0, neg4, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2761
+    simpa [neg0, neg4, neg1, neg2] using c2761
   have unit97 : ¬ (z 97 = true) := by
-    simpa only [neg0, neg1, neg2, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2798
-  simpa only [unit98, unit97, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2309
+    simpa [neg0, neg1, neg2, neg4] using c2798
+  simpa [unit98, unit97, neg3] using c2309
 
 theorem derive51_3240 (z : ℕ → Bool)
     (c1742 : (z 290 = true) ∨ ¬ (z 289 = true) ∨ ¬ (z 291 = true))
@@ -1740,38 +1740,38 @@ theorem derive51_3240 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11⟩
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [neg0, neg9, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [neg0, neg9] using c1742
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [neg11, neg0, neg10, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1793
+    simpa [neg11, neg0, neg10] using c1793
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [neg11, neg2, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1643
+    simpa [neg11, neg2, unit289] using c1643
   have unit235 : (z 235 = true) := by
-    simpa only [neg2, unit237, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1585
+    simpa [neg2, unit237, neg4] using c1585
   have unit236 : ¬ (z 236 = true) := by
-    simpa only [neg1, neg3, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1536
+    simpa [neg1, neg3, unit235] using c1536
   have unit238 : (z 238 = true) := by
-    simpa only [unit237, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1633
+    simpa [unit237, unit236] using c1633
   have unit188 : (z 188 = true) := by
-    simpa only [unit240, neg5, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1737
+    simpa [unit240, neg5, unit238] using c1737
   have unit187 : (z 187 = true) := by
-    simpa only [unit237, unit238, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1686
+    simpa [unit237, unit238, neg5] using c1686
   have unit189 : (z 189 = true) := by
-    simpa only [unit188, neg5, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1732
+    simpa [unit188, neg5, unit187] using c1732
   have unit186 : (z 186 = true) := by
-    simpa only [unit187, unit238, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1681
+    simpa [unit187, unit238, unit188] using c1681
   have unit135 : ¬ (z 135 = true) := by
-    simpa only [unit237, neg4, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1630
+    simpa [unit237, neg4, unit187] using c1630
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit189, unit240, neg6, unit188, neg7, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3212
+    simpa [unit189, unit240, neg6, unit188, neg7, neg8] using c3212
   have unit134 : (z 134 = true) := by
-    simpa only [neg1, neg4, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1578
+    simpa [neg1, neg4, unit186] using c1578
   have unit138 : (z 138 = true) := by
-    simpa only [unit190, unit189, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1779
+    simpa [unit190, unit189, unit188] using c1779
   have unit136 : ¬ (z 136 = true) := by
-    simpa only [unit135, unit134, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1618
+    simpa [unit135, unit134] using c1618
   have unit137 : ¬ (z 137 = true) := by
-    simpa only [unit136, unit188, unit138, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1723
-  simpa only [unit136, unit135, unit137, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1667
+    simpa [unit136, unit188, unit138] using c1723
+  simpa [unit136, unit135, unit137] using c1667
 
 theorem derive51_3241 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -1849,144 +1849,144 @@ theorem derive51_3241 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg3, neg4] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg4] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg4, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg4, unit308] using c46
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3177
+    simpa [neg2, neg3, neg4] using c3177
   have unit208 : (z 208 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg4] using c3165
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit206, unit257, neg2, neg3, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3173
+    simpa [unit206, unit257, neg2, neg3, unit309] using c3173
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit206] using c30
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit304, neg2, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg2, unit254] using c2438
   have unit251 : (z 251 = true) := by
-    simpa only [neg3, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [neg3, unit252] using c2333
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg3, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg3, unit251] using c2284
   have unit303 : (z 303 = true) := by
-    simpa only [unit304, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2441
+    simpa [unit304, unit305] using c2441
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit304, unit303] using c2395
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg3, unit302, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg3, unit302, unit300] using c2295
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, neg3] using c2233
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg3, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg3, unit252] using c2335
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit257, neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3175
+    simpa [unit257, neg2, neg3, neg4] using c3175
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg4] using c3149
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit151, unit203, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2429
+    simpa [unit151, unit203, neg2] using c2429
   have unit199 : (z 199 = true) := by
-    simpa only [unit200, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit201] using c2325
   have unit150 : (z 150 = true) := by
-    simpa only [neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3178
+    simpa [neg2, neg3, neg4] using c3178
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit150, unit249, unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2796
+    simpa [unit150, unit249, unit199, unit200] using c2796
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit197, unit249, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2187
+    simpa [unit197, unit249, unit248] using c2187
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit149 : ¬ (z 149 = true) := by
-    simpa only [neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3231
+    simpa [neg2, neg3, neg4] using c3231
   have unit148 : ¬ (z 148 = true) := by
-    simpa only [unit149, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2318
+    simpa [unit149, unit150] using c2318
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit148, unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2279
+    simpa [unit148, unit200, unit199] using c2279
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit196, unit295, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3202
+    simpa [unit196, unit295, unit245, unit246] using c3202
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit147 : (z 147 = true) := by
-    simpa only [unit148, unit149, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2267
+    simpa [unit148, unit149] using c2267
   have unit242 : (z 242 = true) := by
-    simpa only [unit196, unit147, unit294, unit295, unit245, unit246, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3238
+    simpa [unit196, unit147, unit294, unit295, unit245, unit246, unit197] using c3238
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [unit243, unit242] using c1934
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit296, unit244, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit244, unit246] using c2035
   have unit99 : ¬ (z 99 = true) := by
-    simpa only [unit201, unit149, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2369
+    simpa [unit201, unit149, unit151] using c2369
   have unit145 : ¬ (z 145 = true) := by
-    simpa only [unit147, unit148, unit99, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3239
+    simpa [unit147, unit148, unit99, unit197] using c3239
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit145, unit197, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2129
+    simpa [unit145, unit197, unit196] using c2129
   have unit193 : (z 193 = true) := by
-    simpa only [unit194, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [unit194, unit195] using c2025
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit193, unit194, unit243, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2763
+    simpa [unit193, unit194, unit243, unit145] using c2763
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, unit243, unit242] using c1887
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, unit292, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, unit292, unit291] using c1795
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [neg0, unit241, unit191, unit291, unit292, unit194, unit244, unit242, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3209
+    simpa [neg0, unit241, unit191, unit291, unit292, unit194, unit244, unit242, neg4] using c3209
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [neg0, unit308, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1597
+    simpa [neg0, unit308, unit288] using c1597
   have unit285 : (z 285 = true) := by
-    simpa only [neg0, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [neg0, unit287] using c1541
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit283, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [unit283, unit308, unit285] using c1447
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit309, unit284, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, unit284, neg0] using c1493
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [unit284, neg0, neg1, neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3237
-  simpa only [unit290, unit184, unit287, unit234, neg1, unit239, unit191, unit194, unit244, unit291, unit292, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3240
+    simpa [unit284, neg0, neg1, neg2, neg3, neg4] using c3237
+  simpa [unit290, unit184, unit287, unit234, neg1, unit239, unit191, unit194, unit244, unit291, unit292, unit309] using c3240
 
 theorem derive51_3242 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -2062,140 +2062,140 @@ theorem derive51_3242 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg2, neg3] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3177
+    simpa [neg1, neg2, neg3] using c3177
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit206, unit257, neg1, neg2, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3173
+    simpa [unit206, unit257, neg1, neg2, unit309] using c3173
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit206] using c30
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit304, neg1, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg1, unit254] using c2438
   have unit251 : (z 251 = true) := by
-    simpa only [neg2, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [neg2, unit252] using c2333
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg2, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg2, unit251] using c2284
   have unit303 : (z 303 = true) := by
-    simpa only [unit304, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2441
+    simpa [unit304, unit305] using c2441
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit304, unit303] using c2395
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg2, unit302, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg2, unit302, unit300] using c2295
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, neg2] using c2233
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg2, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg2, unit252] using c2335
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit257, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3175
+    simpa [unit257, neg1, neg2, neg3] using c3175
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg3] using c3149
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit151, unit203, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2429
+    simpa [unit151, unit203, neg1] using c2429
   have unit199 : (z 199 = true) := by
-    simpa only [unit200, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit201] using c2325
   have unit150 : (z 150 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3178
+    simpa [neg1, neg2, neg3] using c3178
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit150, unit249, unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2796
+    simpa [unit150, unit249, unit199, unit200] using c2796
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit197, unit249, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2187
+    simpa [unit197, unit249, unit248] using c2187
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit149 : ¬ (z 149 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3231
+    simpa [neg1, neg2, neg3] using c3231
   have unit148 : ¬ (z 148 = true) := by
-    simpa only [unit149, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2318
+    simpa [unit149, unit150] using c2318
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit148, unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2279
+    simpa [unit148, unit200, unit199] using c2279
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit196, unit295, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3202
+    simpa [unit196, unit295, unit245, unit246] using c3202
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit147 : (z 147 = true) := by
-    simpa only [unit148, unit149, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2267
+    simpa [unit148, unit149] using c2267
   have unit242 : (z 242 = true) := by
-    simpa only [unit196, unit147, unit294, unit295, unit245, unit246, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3238
+    simpa [unit196, unit147, unit294, unit295, unit245, unit246, unit197] using c3238
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [unit243, unit242] using c1934
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit296, unit244, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit244, unit246] using c2035
   have unit99 : ¬ (z 99 = true) := by
-    simpa only [unit201, unit149, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2369
+    simpa [unit201, unit149, unit151] using c2369
   have unit145 : ¬ (z 145 = true) := by
-    simpa only [unit147, unit148, unit99, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3239
+    simpa [unit147, unit148, unit99, unit197] using c3239
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit145, unit197, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2129
+    simpa [unit145, unit197, unit196] using c2129
   have unit193 : (z 193 = true) := by
-    simpa only [unit194, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [unit194, unit195] using c2025
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit193, unit194, unit243, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2763
+    simpa [unit193, unit194, unit243, unit145] using c2763
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, unit243, unit242] using c1887
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, unit292, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, unit292, unit291] using c1795
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit237 : (z 237 = true) := by
-    simpa only [unit293, unit240, neg0, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3196
+    simpa [unit293, unit240, neg0, unit294] using c3196
   have unit188 : (z 188 = true) := by
-    simpa only [neg0, unit242, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3199
+    simpa [neg0, unit242, neg1, neg2, neg3] using c3199
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit289, unit237, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1688
+    simpa [unit289, unit237, unit239] using c1688
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit187, unit188, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1731
+    simpa [unit187, unit188, unit239] using c1731
   have unit190 : (z 190 = true) := by
-    simpa only [unit189, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1825
-  simpa only [unit189, unit188, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1776
+    simpa [unit189, unit191] using c1825
+  simpa [unit189, unit188, unit190] using c1776
 
 theorem derive51_3243 (z : ℕ → Bool)
     (c2763 : ¬ (z 191 = true) ∨ ¬ (z 193 = true) ∨ (z 194 = true) ∨ (z 243 = true) ∨ (z 145 = true))
@@ -2225,48 +2225,48 @@ theorem derive51_3243 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11⟩
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [neg2, neg4, neg8, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2763
+    simpa [neg2, neg4, neg8, neg3] using c2763
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, neg8, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, neg8, neg5] using c1887
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, neg5] using c1834
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, neg7, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, neg7, neg6] using c1795
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, neg6] using c1742
   have unit308 : (z 308 = true) := by
-    simpa only [neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg11] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg11, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg11, unit308] using c46
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [neg1, unit308, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1597
+    simpa [neg1, unit308, unit288] using c1597
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit309, unit287, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1643
+    simpa [unit309, unit287, unit289] using c1643
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, neg5] using c2762
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [neg8, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [neg8, neg5] using c1934
   have unit238 : (z 238 = true) := by
-    simpa only [unit290, unit240, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1735
+    simpa [unit290, unit240, neg0] using c1735
   have unit144 : (z 144 = true) := by
-    simpa only [unit191, neg2, neg0, neg1, neg6, neg7, neg4, neg8, neg5, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3214
+    simpa [unit191, neg2, neg0, neg1, neg6, neg7, neg4, neg8, neg5, neg11] using c3214
   have unit187 : (z 187 = true) := by
-    simpa only [unit237, unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1686
+    simpa [unit237, unit238, unit239] using c1686
   have unit189 : (z 189 = true) := by
-    simpa only [neg0, unit239, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1732
+    simpa [neg0, unit239, unit187] using c1732
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit189, unit240, unit191, neg0, neg4, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3212
+    simpa [unit189, unit240, unit191, neg0, neg4, unit244] using c3212
   have unit192 : (z 192 = true) := by
-    simpa only [unit191, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1875
+    simpa [unit191, unit190] using c1875
   have unit141 : (z 141 = true) := by
-    simpa only [unit191, unit192, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1928
+    simpa [unit191, unit192, neg2] using c1928
   have unit142 : (z 142 = true) := by
-    simpa only [neg4, neg2, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1979
+    simpa [neg4, neg2, unit192] using c1979
   have unit143 : (z 143 = true) := by
-    simpa only [unit142, neg2, unit141, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1974
-  simpa only [unit144, unit143, unit142, neg4, neg3, neg9, neg10, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2764
+    simpa [unit142, neg2, unit141] using c1974
+  simpa [unit144, unit143, unit142, neg4, neg3, neg9, neg10] using c2764
 
 theorem derive51_3244 (z : ℕ → Bool)
     (c1674 : (z 137 = true) ∨ ¬ (z 136 = true) ∨ ¬ (z 187 = true) ∨ ¬ (z 135 = true))
@@ -2280,16 +2280,16 @@ theorem derive51_3244 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit137 : (z 137 = true) := by
-    simpa only [neg0, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1674
+    simpa [neg0, neg5, neg4] using c1674
   have unit86 : ¬ (z 86 = true) := by
-    simpa only [neg6, neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1722
+    simpa [neg6, neg0, neg2] using c1722
   have unit87 : (z 87 = true) := by
-    simpa only [neg3, neg2, unit137, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1771
+    simpa [neg3, neg2, unit137] using c1771
   have unit88 : ¬ (z 88 = true) := by
-    simpa only [unit86, unit87, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1765
+    simpa [unit86, unit87, neg2] using c1765
   have unit89 : ¬ (z 89 = true) := by
-    simpa only [unit88, unit87, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1810
-  simpa only [unit89, unit88, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1859
+    simpa [unit88, unit87] using c1810
+  simpa [unit89, unit88, neg1] using c1859
 
 theorem derive51_3245 (z : ℕ → Bool)
     (c1391 : (z 283 = true) ∨ (z 282 = true) ∨ (z 284 = true))
@@ -2314,38 +2314,38 @@ theorem derive51_3245 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit282 : (z 282 = true) := by
-    simpa only [neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1391
+    simpa [neg5, neg4] using c1391
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [neg1, neg5, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [neg1, neg5, unit282] using c1345
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, unit282] using c1292
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [neg6, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [neg6, unit279] using c1142
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit226 : (z 226 = true) := by
-    simpa only [neg7, neg6, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1094
+    simpa [neg7, neg6, unit278] using c1094
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1134
+    simpa [unit226, unit228] using c1134
   have unit229 : (z 229 = true) := by
-    simpa only [unit228, unit279, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1190
+    simpa [unit228, unit279, unit227] using c1190
   have unit232 : ¬ (z 232 = true) := by
-    simpa only [neg0, neg3, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1437
+    simpa [neg0, neg3, neg2] using c1437
   have unit183 : ¬ (z 183 = true) := by
-    simpa only [unit232, neg2, neg3, neg4, neg5, neg6, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3226
+    simpa [unit232, neg2, neg3, neg4, neg5, neg6, neg7] using c3226
   have unit230 : (z 230 = true) := by
-    simpa only [neg1, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1333
+    simpa [neg1, unit232] using c1333
   have unit181 : (z 181 = true) := by
-    simpa only [neg0, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1425
+    simpa [neg0, unit183] using c1425
   have unit178 : ¬ (z 178 = true) := by
-    simpa only [unit280, unit228, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1238
+    simpa [unit280, unit228, unit230] using c1238
   have unit179 : (z 179 = true) := by
-    simpa only [neg1, unit230, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1287
+    simpa [neg1, unit230, unit229] using c1287
   have unit180 : (z 180 = true) := by
-    simpa only [unit179, unit181, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1326
-  simpa only [unit178, unit179, unit230, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1281
+    simpa [unit179, unit181] using c1326
+  simpa [unit178, unit179, unit230, unit180] using c1281
 
 theorem derive51_3246 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -2518,334 +2518,334 @@ theorem derive51_3246 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg1, neg2] using c3147
   have unit208 : (z 208 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg2] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3177
+    simpa [neg0, neg1, neg2] using c3177
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit257, neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3175
+    simpa [unit257, neg0, neg1, neg2] using c3175
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg2, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg2, unit208, unit258] using c196
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, unit259] using c2745
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit206, unit257, neg0, neg1, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3173
+    simpa [unit206, unit257, neg0, neg1, unit309] using c3173
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit206] using c30
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit303 : (z 303 = true) := by
-    simpa only [unit304, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2441
+    simpa [unit304, unit305] using c2441
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit304, neg0, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg0, unit254] using c2438
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit304, unit303] using c2395
   have unit251 : (z 251 = true) := by
-    simpa only [neg1, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [neg1, unit252] using c2333
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg1, unit302, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg1, unit302, unit300] using c2295
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg1, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg1, unit252] using c2335
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg1, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg1, unit251] using c2284
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg2] using c3149
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, neg1] using c2233
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, neg0] using c2476
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit151, unit203, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2429
+    simpa [unit151, unit203, neg0] using c2429
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [unit204, unit203] using c2525
   have unit199 : (z 199 = true) := by
-    simpa only [unit200, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit201] using c2325
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit103 : (z 103 = true) := by
-    simpa only [unit204, unit154, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c24
+    simpa [unit204, unit154, unit155] using c24
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit153 : (z 153 = true) := by
-    simpa only [unit103, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2735
+    simpa [unit103, unit151] using c2735
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit104 : (z 104 = true) := by
-    simpa only [unit103, unit154, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c20
+    simpa [unit103, unit154, unit153] using c20
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit105 : (z 105 = true) := by
-    simpa only [unit104, unit155, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c72
+    simpa [unit104, unit155, unit103] using c72
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit106 : (z 106 = true) := by
-    simpa only [unit105, unit156, unit104, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c124
+    simpa [unit105, unit156, unit104] using c124
   have unit107 : (z 107 = true) := by
-    simpa only [unit106, unit157, unit105, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c174
+    simpa [unit106, unit157, unit105] using c174
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit108 : (z 108 = true) := by
-    simpa only [unit107, unit158, unit106, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c224
+    simpa [unit107, unit158, unit106] using c224
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit210, unit108, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c280
+    simpa [unit210, unit108, unit158] using c280
   have unit109 : (z 109 = true) := by
-    simpa only [unit108, unit159, unit107, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c274
+    simpa [unit108, unit159, unit107] using c274
   have unit162 : (z 162 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit159] using c2859
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit160, unit159] using c326
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit161, unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [unit161, unit211, unit212] using c386
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, unit259, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, unit259, unit211, unit214] using c3096
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
+    simpa [unit214, unit264, unit265] using c494
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit266, unit214, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c535
+    simpa [unit266, unit214, unit216] using c535
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [unit217, unit267, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c644
+    simpa [unit217, unit267, unit268] using c644
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit269, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c692
+    simpa [unit269, unit268] using c692
   have unit271 : (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c741
+    simpa [unit270, unit269] using c741
   have unit150 : (z 150 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3178
+    simpa [neg0, neg1, neg2] using c3178
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit151, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2418
+    simpa [unit151, unit150] using c2418
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit150, unit249, unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2796
+    simpa [unit150, unit249, unit199, unit200] using c2796
   have unit102 : (z 102 = true) := by
-    simpa only [unit152, unit153, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2520
+    simpa [unit152, unit153, unit103] using c2520
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit197, unit249, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2187
+    simpa [unit197, unit249, unit248] using c2187
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit149 : ¬ (z 149 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3231
+    simpa [neg0, neg1, neg2] using c3231
   have unit99 : ¬ (z 99 = true) := by
-    simpa only [unit201, unit149, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2369
+    simpa [unit201, unit149, unit151] using c2369
   have unit148 : ¬ (z 148 = true) := by
-    simpa only [unit149, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2318
+    simpa [unit149, unit150] using c2318
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit148, unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2279
+    simpa [unit148, unit200, unit199] using c2279
   have unit147 : (z 147 = true) := by
-    simpa only [unit148, unit149, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2267
+    simpa [unit148, unit149] using c2267
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit196, unit295, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3202
+    simpa [unit196, unit295, unit245, unit246] using c3202
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit242 : (z 242 = true) := by
-    simpa only [unit196, unit147, unit294, unit295, unit245, unit246, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3238
+    simpa [unit196, unit147, unit294, unit295, unit245, unit246, unit197] using c3238
   have unit59 : (z 59 = true) := by
-    simpa only [unit245, unit242, unit246, unit296, unit295, unit299, unit249, neg1, unit200, unit253, unit203, unit204, unit153, unit103, unit104, unit105, unit106, unit107, unit108, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2848
+    simpa [unit245, unit242, unit246, unit296, unit295, unit299, unit249, neg1, unit200, unit253, unit203, unit204, unit153, unit103, unit104, unit105, unit106, unit107, unit108, unit109] using c2848
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [unit243, unit242] using c1934
   have unit111 : ¬ (z 111 = true) := by
-    simpa only [unit161, unit59, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c372
+    simpa [unit161, unit59, unit109] using c372
   have unit52 : (z 52 = true) := by
-    simpa only [unit102, unit59, unit105, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2791
+    simpa [unit102, unit59, unit105, unit108] using c2791
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit296, unit244, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit244, unit246] using c2035
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit111, unit161, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c428
+    simpa [unit111, unit161, unit162] using c428
   have unit53 : (z 53 = true) := by
-    simpa only [unit52, unit103, unit102, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c12
+    simpa [unit52, unit103, unit102] using c12
   have unit165 : (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c525
+    simpa [unit164, unit163] using c525
   have unit54 : (z 54 = true) := by
-    simpa only [unit53, unit104, unit52, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c64
+    simpa [unit53, unit104, unit52] using c64
   have unit55 : (z 55 = true) := by
-    simpa only [unit54, unit105, unit53, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c116
+    simpa [unit54, unit105, unit53] using c116
   have unit56 : (z 56 = true) := by
-    simpa only [unit55, unit106, unit54, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c166
+    simpa [unit55, unit106, unit54] using c166
   have unit57 : (z 57 = true) := by
-    simpa only [unit56, unit107, unit55, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c216
+    simpa [unit56, unit107, unit55] using c216
   have unit58 : (z 58 = true) := by
-    simpa only [unit57, unit108, unit56, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c266
+    simpa [unit57, unit108, unit56] using c266
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [unit160, unit58, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c322
+    simpa [unit160, unit58, unit108] using c322
   have unit112 : (z 112 = true) := by
-    simpa only [unit111, unit110, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c417
+    simpa [unit111, unit110] using c417
   have unit114 : ¬ (z 114 = true) := by
-    simpa only [unit59, unit164, unit112, unit111, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3001
+    simpa [unit59, unit164, unit112, unit111] using c3001
   have unit145 : ¬ (z 145 = true) := by
-    simpa only [unit147, unit148, unit99, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3239
+    simpa [unit147, unit148, unit99, unit197] using c3239
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit114, unit164, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c578
+    simpa [unit114, unit164, unit165] using c578
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit145, unit197, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2129
+    simpa [unit145, unit197, unit196] using c2129
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c626
+    simpa [unit166, unit165] using c626
   have unit193 : (z 193 = true) := by
-    simpa only [unit194, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [unit194, unit195] using c2025
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit167, unit217, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c686
+    simpa [unit167, unit217, unit218] using c686
   have unit168 : (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c675
+    simpa [unit167, unit166] using c675
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit193, unit194, unit243, unit145, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2763
+    simpa [unit193, unit194, unit243, unit145] using c2763
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit191, unit243, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1887
+    simpa [unit191, unit243, unit242] using c1887
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [unit220, unit270, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c794
+    simpa [unit220, unit270, unit271] using c794
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit273 : ¬ (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c842
+    simpa [unit272, unit271] using c842
   have unit274 : (z 274 = true) := by
-    simpa only [unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c891
+    simpa [unit273, unit272] using c891
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit273, unit221, unit220, unit168, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2976
+    simpa [unit273, unit221, unit220, unit168] using c2976
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [unit223, unit273, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c944
+    simpa [unit223, unit273, unit274] using c944
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit275, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c992
+    simpa [unit275, unit274] using c992
   have unit277 : (z 277 = true) := by
-    simpa only [unit276, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1041
+    simpa [unit276, unit275] using c1041
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, unit292, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, unit292, unit291] using c1795
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit286 : ¬ (z 286 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3242
+    simpa [neg0, neg1, neg2] using c3242
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [unit286, unit241, unit191, unit291, unit292, unit194, unit244, unit242, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3209
+    simpa [unit286, unit241, unit191, unit291, unit292, unit194, unit244, unit242, neg2] using c3209
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit286, unit308, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1597
+    simpa [unit286, unit308, unit288] using c1597
   have unit185 : ¬ (z 185 = true) := by
-    simpa only [unit286, neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3241
+    simpa [unit286, neg0, neg1, neg2] using c3241
   have unit285 : (z 285 = true) := by
-    simpa only [unit286, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [unit286, unit287] using c1541
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit309, unit287, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1643
+    simpa [unit309, unit287, unit289] using c1643
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit283, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [unit283, unit308, unit285] using c1447
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit309, unit284, unit286, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, unit284, unit286] using c1493
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit286, unit193, unit145, unit194, unit242, unit291, unit292, unit243, unit198, unit148, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3243
+    simpa [unit286, unit193, unit145, unit194, unit242, unit291, unit292, unit243, unit198, unit148, neg2] using c3243
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [unit188, unit240, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1737
+    simpa [unit188, unit240, unit239] using c1737
   have unit236 : (z 236 = true) := by
-    simpa only [unit237, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1633
+    simpa [unit237, unit238] using c1633
   have unit140 : ¬ (z 140 = true) := by
-    simpa only [unit185, unit234, unit284, unit237, unit238, unit241, unit191, unit188, unit283, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3227
+    simpa [unit185, unit234, unit284, unit237, unit238, unit241, unit191, unit188, unit283, unit277, unit276] using c3227
   have unit235 : ¬ (z 235 = true) := by
-    simpa only [unit185, unit237, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1587
+    simpa [unit185, unit237, unit236] using c1587
   have unit187 : (z 187 = true) := by
-    simpa only [unit185, unit234, unit284, unit236, unit237, unit188, unit283, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3222
+    simpa [unit185, unit234, unit284, unit236, unit237, unit188, unit283, unit277, unit276] using c3222
   have unit233 : (z 233 = true) := by
-    simpa only [unit234, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1483
+    simpa [unit234, unit235] using c1483
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit188, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1726
+    simpa [unit188, unit187] using c1726
   have unit190 : (z 190 = true) := by
-    simpa only [unit188, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3028
+    simpa [unit188, unit187] using c3028
   have unit135 : (z 135 = true) := by
-    simpa only [unit187, unit233, unit185, unit234, unit284, unit238, unit188, unit283, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3225
+    simpa [unit187, unit233, unit185, unit234, unit284, unit238, unit188, unit283, unit277, unit276] using c3225
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [unit241, unit189, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1827
+    simpa [unit241, unit189, unit191] using c1827
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit191, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1876
+    simpa [unit191, unit190] using c1876
   have unit138 : (z 138 = true) := by
-    simpa only [unit139, unit140, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1817
+    simpa [unit139, unit140] using c1817
   have unit142 : ¬ (z 142 = true) := by
-    simpa only [unit244, unit192, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1977
+    simpa [unit244, unit192, unit194] using c1977
   have unit90 : ¬ (z 90 = true) := by
-    simpa only [unit192, unit140, unit142, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1919
+    simpa [unit192, unit140, unit142] using c1919
   have unit136 : ¬ (z 136 = true) := by
-    simpa only [unit90, unit138, unit139, unit135, unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3244
+    simpa [unit90, unit138, unit139, unit135, unit187, unit188] using c3244
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit136, unit188, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1679
+    simpa [unit136, unit188, unit187] using c1679
   have unit184 : (z 184 = true) := by
-    simpa only [unit185, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1575
+    simpa [unit185, unit186] using c1575
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit184, unit233, unit234, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3223
+    simpa [unit184, unit233, unit234, unit283] using c3223
   have unit182 : (z 182 = true) := by
-    simpa only [unit231, unit233, unit234, unit284, unit283, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3245
+    simpa [unit231, unit233, unit234, unit284, unit283, unit277, unit276] using c3245
   have unit183 : (z 183 = true) := by
-    simpa only [unit182, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1476
+    simpa [unit182, unit184] using c1476
   have unit134 : ¬ (z 134 = true) := by
-    simpa only [unit182, unit184, unit185, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3224
+    simpa [unit182, unit184, unit185, unit234] using c3224
   have unit133 : (z 133 = true) := by
-    simpa only [unit185, unit184, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1529
-  simpa only [unit134, unit133, unit135, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1568
+    simpa [unit185, unit184, unit183] using c1529
+  simpa [unit134, unit133, unit135] using c1568
 
 theorem derive51_3248 (z : ℕ → Bool)
     (c1773 : (z 137 = true) ∨ ¬ (z 138 = true) ∨ ¬ (z 189 = true) ∨ ¬ (z 139 = true))
@@ -2859,16 +2859,16 @@ theorem derive51_3248 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit139 : ¬ (z 139 = true) := by
-    simpa only [neg0, neg1, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1773
+    simpa [neg0, neg1, neg3] using c1773
   have unit141 : (z 141 = true) := by
-    simpa only [neg1, neg0, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2978
+    simpa [neg1, neg0, neg3] using c2978
   have unit140 : ¬ (z 140 = true) := by
-    simpa only [unit139, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1818
+    simpa [unit139, neg1] using c1818
   have unit193 : (z 193 = true) := by
-    simpa only [neg4, neg6, unit141, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1927
+    simpa [neg4, neg6, unit141] using c1927
   have unit142 : ¬ (z 142 = true) := by
-    simpa only [unit140, unit141, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1923
-  simpa only [unit142, neg5, unit193, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1979
+    simpa [unit140, unit141, neg2] using c1923
+  simpa [unit142, neg5, unit193, neg2] using c1979
 
 theorem derive51_3257 (z : ℕ → Bool)
     (c1345 : (z 231 = true) ∨ (z 283 = true) ∨ ¬ (z 282 = true) ∨ ¬ (z 281 = true))
@@ -2886,24 +2886,24 @@ theorem derive51_3257 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [neg0, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [neg0, neg5, neg4] using c1345
   have unit230 : ¬ (z 230 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1334
+    simpa [neg0, neg1] using c1334
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, neg4] using c1292
   have unit229 : (z 229 = true) := by
-    simpa only [unit230, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1283
+    simpa [unit230, neg0] using c1283
   have unit279 : (z 279 = true) := by
-    simpa only [unit280, unit281, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1241
+    simpa [unit280, unit281] using c1241
   have unit278 : (z 278 = true) := by
-    simpa only [neg3, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [neg3, unit279] using c1142
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [neg6, neg2, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1096
+    simpa [neg6, neg2, unit278] using c1096
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit280, unit279, unit278] using c1195
   have unit227 : ¬ (z 227 = true) := by
-    simpa only [unit226, unit278, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1139
-  simpa only [unit227, unit228, unit279, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1189
+    simpa [unit226, unit278, unit228] using c1139
+  simpa [unit227, unit228, unit279, unit229] using c1189
 
 theorem derive51_3264 (z : ℕ → Bool)
     (c2335 : (z 302 = true) ∨ (z 250 = true) ∨ (z 252 = true) ∨ ¬ (z 200 = true))
@@ -2914,10 +2914,10 @@ theorem derive51_3264 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit252 : (z 252 = true) := by
-    simpa only [neg2, neg5, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [neg2, neg5, neg0] using c2335
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [neg4, unit252, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2382
-  simpa only [unit201, neg0, neg3, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2332
+    simpa [neg4, unit252, neg0] using c2382
+  simpa [unit201, neg0, neg3, neg1] using c2332
 
 theorem derive51_3265 (z : ℕ → Bool)
     (c3264 : ¬ (z 200 = true) ∨ ¬ (z 199 = true) ∨ (z 302 = true) ∨ ¬ (z 251 = true) ∨ (z 202 = true) ∨ (z 250 = true))
@@ -2928,10 +2928,10 @@ theorem derive51_3265 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3264
+    simpa [neg0, neg1, neg3, neg4, neg2] using c3264
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
-  simpa only [unit200, neg0, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2326
+    simpa [unit200, neg4] using c2375
+  simpa [unit200, neg0, unit201] using c2326
 
 theorem derive51_3266 (z : ℕ → Bool)
     (c2955 : (z 243 = true) ∨ (z 245 = true) ∨ ¬ (z 242 = true))
@@ -2983,92 +2983,92 @@ theorem derive51_3266 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit245 : (z 245 = true) := by
-    simpa only [neg0, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2955
+    simpa [neg0, neg4] using c2955
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [neg0, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [neg0, neg4] using c1934
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [neg0, neg3, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1944
+    simpa [neg0, neg3, neg2] using c1944
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [neg1, unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2036
+    simpa [neg1, unit244, unit245] using c2036
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit295, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1992
+    simpa [unit295, neg2] using c1992
   have unit297 : (z 297 = true) := by
-    simpa only [unit296, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2041
+    simpa [unit296, unit295] using c2041
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit246, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2084
+    simpa [unit246, unit245] using c2084
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit246, unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2094
+    simpa [unit246, unit296, unit297] using c2094
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2133
+    simpa [unit247, unit246] using c2133
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2142
+    simpa [unit298, unit297] using c2142
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg7, neg6, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
+    simpa [neg7, neg6, unit248] using c2240
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit299, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit299, neg6] using c2244
   have unit251 : (z 251 = true) := by
-    simpa only [neg7, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg7, unit249] using c2283
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit299, unit247, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2185
+    simpa [unit299, unit247, unit249] using c2185
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2292
+    simpa [unit301, neg6] using c2292
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit302, neg7, unit251, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3265
+    simpa [unit302, neg7, unit251, neg5] using c3265
   have unit198 : (z 198 = true) := by
-    simpa only [unit197, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2225
+    simpa [unit197, unit199] using c2225
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit199, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2276
+    simpa [unit199, unit198] using c2276
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit200, neg5] using c2375
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit200, neg7, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2336
+    simpa [unit200, neg7, unit251] using c2336
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [neg5, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [neg5, unit201] using c2426
   have unit150 : ¬ (z 150 = true) := by
-    simpa only [unit252, unit200, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2377
+    simpa [unit252, unit200, neg5] using c2377
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit252, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [unit252, unit302, unit303] using c2394
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, neg5] using c2475
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit203, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
+    simpa [unit203, unit253, unit254] using c2486
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c38
+    simpa [unit256, unit306] using c38
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [unit204, unit155] using c22
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit205, unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
+    simpa [unit205, unit204, unit155] using c26
   have unit153 : (z 153 = true) := by
-    simpa only [unit203, unit204, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2528
+    simpa [unit203, unit204, unit154] using c2528
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit103, unit153, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2524
+    simpa [unit103, unit153, unit204] using c2524
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit152, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2468
-  simpa only [unit151, unit150, unit152, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2417
+    simpa [unit152, unit153] using c2468
+  simpa [unit151, unit150, unit152] using c2417
 
 theorem derive51_3267 (z : ℕ → Bool)
     (c3246 : ¬ (z 202 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3093,38 +3093,38 @@ theorem derive51_3267 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg4, neg5] using c3246
   have unit300 : (z 300 = true) := by
-    simpa only [neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg4, neg5] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg5] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg5, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg5, unit308] using c46
   have unit243 : (z 243 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, unit202, unit300, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3266
+    simpa [neg0, neg1, neg2, neg3, unit202, unit300, neg4] using c3266
   have unit295 : (z 295 = true) := by
-    simpa only [unit309, neg2, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1943
+    simpa [unit309, neg2, unit243] using c1943
   have unit244 : (z 244 = true) := by
-    simpa only [unit243, neg1, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1940
+    simpa [unit243, neg1, neg3] using c1940
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [neg5, unit244, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1996
+    simpa [neg5, unit244, neg1] using c1996
   have unit245 : (z 245 = true) := by
-    simpa only [unit244, unit295, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1990
+    simpa [unit244, unit295, unit243] using c1990
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit296, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit295] using c2042
   have unit246 : (z 246 = true) := by
-    simpa only [neg0, unit245, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2037
+    simpa [neg0, unit245, unit244] using c2037
   have unit298 : (z 298 = true) := by
-    simpa only [unit297, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2091
+    simpa [unit297, unit296] using c2091
   have unit247 : (z 247 = true) := by
-    simpa only [unit297, unit296, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3148
+    simpa [unit297, unit296, unit300] using c3148
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, unit298, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2140
+    simpa [unit247, unit298, unit246] using c2140
   have unit299 : (z 299 = true) := by
-    simpa only [unit298, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit298, unit300] using c2192
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg4, unit300, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
-  simpa only [unit249, unit248, unit299, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2190
+    simpa [neg4, unit300, unit248] using c2240
+  simpa [unit249, unit248, unit299, unit247] using c2190
 
 theorem derive51_3268 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -3142,24 +3142,24 @@ theorem derive51_3268 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg6] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg6, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg6, unit308] using c46
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [neg6, neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1996
+    simpa [neg6, neg0, neg2] using c1996
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit296, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2038
+    simpa [unit296, neg1, neg0] using c2038
   have unit243 : (z 243 = true) := by
-    simpa only [neg4, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [neg4, neg0] using c1934
   have unit295 : (z 295 = true) := by
-    simpa only [unit309, neg3, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1943
+    simpa [unit309, neg3, unit243] using c1943
   have unit245 : (z 245 = true) := by
-    simpa only [neg0, unit295, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1990
+    simpa [neg0, unit295, unit243] using c1990
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit296, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit295] using c2042
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit246, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2084
-  simpa only [unit297, unit296, unit247, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3148
+    simpa [unit246, unit245] using c2084
+  simpa [unit297, unit296, unit247, neg5] using c3148
 
 theorem derive51_3269 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3183,36 +3183,36 @@ theorem derive51_3269 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg3, neg4] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg4] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg4, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg4, unit308] using c46
   have unit294 : (z 294 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1891
+    simpa [neg0, neg1] using c1891
   have unit194 : (z 194 = true) := by
-    simpa only [unit294, neg0, neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3267
+    simpa [unit294, neg0, neg2, neg3, neg4] using c3267
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit194, unit294, neg0, neg2, unit300, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3268
+    simpa [unit194, unit294, neg0, neg2, unit300, neg4] using c3268
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit244, unit294, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1940
+    simpa [unit244, unit294, neg2] using c1940
   have unit245 : (z 245 = true) := by
-    simpa only [unit243, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2955
+    simpa [unit243, neg2] using c2955
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit243, neg0, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1944
+    simpa [unit243, neg0, unit294] using c1944
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1992
+    simpa [unit295, unit294] using c1992
   have unit297 : (z 297 = true) := by
-    simpa only [unit296, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2041
+    simpa [unit296, unit295] using c2041
   have unit246 : (z 246 = true) := by
-    simpa only [unit296, unit244, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit244, unit194] using c2035
   have unit298 : (z 298 = true) := by
-    simpa only [unit309, unit296, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2093
+    simpa [unit309, unit296, unit246] using c2093
   have unit299 : (z 299 = true) := by
-    simpa only [unit298, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit298, unit300] using c2192
   have unit247 : (z 247 = true) := by
-    simpa only [unit246, unit297, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2090
-  simpa only [neg4, unit247, unit297, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2146
+    simpa [unit246, unit297, unit245] using c2090
+  simpa [neg4, unit247, unit297, unit299] using c2146
 
 theorem derive51_3270 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3230,24 +3230,24 @@ theorem derive51_3270 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg2, neg3] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit293 : (z 293 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3269
+    simpa [neg0, neg1, neg2, neg3] using c3269
   have unit294 : ¬ (z 294 = true) := by
-    simpa only [neg0, unit293, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1897
+    simpa [neg0, unit293, unit308] using c1897
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit294, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1942
+    simpa [unit294, unit293] using c1942
   have unit296 : (z 296 = true) := by
-    simpa only [unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit294] using c1991
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit295, unit296, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2047
+    simpa [unit295, unit296, unit308] using c2047
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit297, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2092
+    simpa [unit297, unit296] using c2092
   have unit299 : (z 299 = true) := by
-    simpa only [unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
-  simpa only [unit298, unit299, unit308, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2197
+    simpa [unit298, unit297] using c2141
+  simpa [unit298, unit299, unit308, unit300] using c2197
 
 theorem derive51_3272 (z : ℕ → Bool)
     (c2240 : (z 250 = true) ∨ ¬ (z 249 = true) ∨ ¬ (z 300 = true) ∨ ¬ (z 248 = true))
@@ -3257,8 +3257,8 @@ theorem derive51_3272 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg4, neg3, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
-  simpa only [unit249, neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2190
+    simpa [neg4, neg3, neg0] using c2240
+  simpa [unit249, neg0, neg1, neg2] using c2190
 
 theorem derive51_3273 (z : ℕ → Bool)
     (c3272 : ¬ (z 248 = true) ∨ ¬ (z 299 = true) ∨ ¬ (z 247 = true) ∨ ¬ (z 300 = true) ∨ (z 250 = true))
@@ -3269,10 +3269,10 @@ theorem derive51_3273 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg0, neg1, neg3, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3272
+    simpa [neg0, neg1, neg3, neg2] using c3272
   have unit249 : (z 249 = true) := by
-    simpa only [unit248, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
-  simpa only [unit248, neg1, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [unit248, neg2] using c2233
+  simpa [unit248, neg1, unit249] using c2184
 
 theorem derive51_3277 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -3287,18 +3287,18 @@ theorem derive51_3277 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg6] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg6, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg6, unit308] using c46
   have unit295 : (z 295 = true) := by
-    simpa only [neg0, unit308, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2047
+    simpa [neg0, unit308, neg1] using c2047
   have unit246 : (z 246 = true) := by
-    simpa only [neg2, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [neg2, neg1, neg0] using c2095
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit309, neg4, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1946
+    simpa [unit309, neg4, unit295] using c1946
   have unit245 : ¬ (z 245 = true) := by
-    simpa only [neg3, unit246, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2090
-  simpa only [unit243, unit245, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2955
+    simpa [neg3, unit246, neg1] using c2090
+  simpa [unit243, unit245, neg5] using c2955
 
 theorem derive51_3281 (z : ℕ → Bool)
     (c2096 : (z 309 = true) ∨ ¬ (z 246 = true) ∨ ¬ (z 296 = true) ∨ ¬ (z 298 = true))
@@ -3311,14 +3311,14 @@ theorem derive51_3281 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [neg4, neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2096
+    simpa [neg4, neg0, neg1] using c2096
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, neg2] using c2083
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit246, unit245, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2040
+    simpa [unit246, unit245, neg0] using c2040
   have unit243 : (z 243 = true) := by
-    simpa only [neg3, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1933
-  simpa only [unit244, unit243, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1984
+    simpa [neg3, unit244] using c1933
+  simpa [unit244, unit243, unit245] using c1984
 
 theorem derive51_3282 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3355,62 +3355,62 @@ theorem derive51_3282 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg3, neg4] using c3147
   have unit208 : (z 208 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg4] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg4] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg4, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg4, unit308] using c46
   have unit298 : (z 298 = true) := by
-    simpa only [neg0, unit308, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2197
+    simpa [neg0, unit308, unit300] using c2197
   have unit297 : (z 297 = true) := by
-    simpa only [neg1, unit298, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2144
+    simpa [neg1, unit298, neg0] using c2144
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit298, neg1, neg2, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3281
+    simpa [unit298, neg1, neg2, unit309] using c3281
   have unit246 : (z 246 = true) := by
-    simpa only [unit296, unit297, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2094
+    simpa [unit296, unit297, unit298] using c2094
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg1, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [neg1, unit246] using c2134
   have unit249 : (z 249 = true) := by
-    simpa only [unit248, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit248, neg3] using c2233
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg3, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg3, unit249] using c2284
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit309, unit249, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2246
+    simpa [unit309, unit249, neg0] using c2246
   have unit252 : (z 252 = true) := by
-    simpa only [unit251, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [unit251, neg3] using c2333
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2292
+    simpa [unit301, unit300] using c2292
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, unit252] using c2393
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit251, unit252, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2389
+    simpa [unit251, unit252, unit303] using c2389
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2434
+    simpa [unit253, unit252] using c2434
   have unit305 : (z 305 = true) := by
-    simpa only [unit253, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2445
+    simpa [unit253, unit304, unit303] using c2445
   have unit255 : (z 255 = true) := by
-    simpa only [unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2483
+    simpa [unit254, unit253] using c2483
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit308, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2498
+    simpa [unit305, unit308, unit304] using c2498
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit309, unit255, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2546
+    simpa [unit309, unit255, unit305] using c2546
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit254, unit255, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2539
+    simpa [unit254, unit255, unit306] using c2539
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c38
+    simpa [unit256, unit306] using c38
   have unit206 : ¬ (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit255] using c30
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
-  simpa only [unit206, unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit257, unit258, unit259] using c144
+  simpa [unit206, unit207, unit258, unit208] using c139
 
 theorem derive51_3283 (z : ℕ → Bool)
     (c2283 : (z 250 = true) ∨ (z 249 = true) ∨ (z 251 = true))
@@ -3451,70 +3451,70 @@ theorem derive51_3283 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit251 : (z 251 = true) := by
-    simpa only [neg5, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg5, neg0] using c2283
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [neg0, neg1, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [neg0, neg1, neg4] using c2244
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [neg1, neg2, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2185
+    simpa [neg1, neg2, neg0] using c2185
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2292
+    simpa [unit301, neg4] using c2292
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit302, neg5, unit251, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3265
+    simpa [unit302, neg5, unit251, neg3] using c3265
   have unit198 : (z 198 = true) := by
-    simpa only [unit197, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2225
+    simpa [unit197, unit199] using c2225
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit199, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2276
+    simpa [unit199, unit198] using c2276
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit200, neg3] using c2375
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit200, neg5, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2336
+    simpa [unit200, neg5, unit251] using c2336
   have unit150 : ¬ (z 150 = true) := by
-    simpa only [unit252, unit200, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2377
+    simpa [unit252, unit200, neg3] using c2377
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [neg3, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [neg3, unit201] using c2426
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit252, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [unit252, unit302, unit303] using c2394
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, neg3] using c2475
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit203, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
+    simpa [unit203, unit253, unit254] using c2486
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c38
+    simpa [unit256, unit306] using c38
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [unit204, unit155] using c22
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit205, unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
+    simpa [unit205, unit204, unit155] using c26
   have unit153 : (z 153 = true) := by
-    simpa only [unit203, unit204, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2528
+    simpa [unit203, unit204, unit154] using c2528
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit103, unit153, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2524
+    simpa [unit103, unit153, unit204] using c2524
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit152, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2468
-  simpa only [unit151, unit150, unit152, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2417
+    simpa [unit152, unit153] using c2468
+  simpa [unit151, unit150, unit152] using c2417
 
 theorem derive51_3284 (z : ℕ → Bool)
     (c3246 : ¬ (z 202 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3547,54 +3547,54 @@ theorem derive51_3284 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg2, neg3] using c3246
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg2, neg3] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3282
+    simpa [neg0, neg1, neg2, neg3] using c3282
   have unit249 : (z 249 = true) := by
-    simpa only [unit299, neg0, unit202, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3283
+    simpa [unit299, neg0, unit202, unit300, neg2] using c3283
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg2, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg2, unit249] using c2284
   have unit301 : (z 301 = true) := by
-    simpa only [unit309, unit299, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2243
+    simpa [unit309, unit299, unit249] using c2243
   have unit252 : (z 252 = true) := by
-    simpa only [unit251, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2333
+    simpa [unit251, neg2] using c2333
   have unit302 : (z 302 = true) := by
-    simpa only [neg2, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg2, unit301, unit300] using c2295
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit309, unit252, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2396
+    simpa [unit309, unit252, unit302] using c2396
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit308, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, unit308, unit301] using c2348
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit251, unit252, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2389
+    simpa [unit251, unit252, unit303] using c2389
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2434
+    simpa [unit253, unit252] using c2434
   have unit255 : (z 255 = true) := by
-    simpa only [unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2483
+    simpa [unit254, unit253] using c2483
   have unit256 : (z 256 = true) := by
-    simpa only [unit309, unit305, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2543
+    simpa [unit309, unit305, unit255] using c2543
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit254, unit255, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2539
+    simpa [unit254, unit255, unit306] using c2539
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit256] using c2558
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, unit308, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
+    simpa [unit257, unit308, unit256] using c96
   have unit206 : ¬ (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c30
+    simpa [unit205, unit255] using c30
   have unit207 : (z 207 = true) := by
-    simpa only [unit259, unit258, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
-  simpa only [unit257, unit207, unit206, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3152
+    simpa [unit259, unit258, unit257] using c145
+  simpa [unit257, unit207, unit206, neg3] using c3152
 
 theorem derive51_3285 (z : ℕ → Bool)
     (c2240 : (z 250 = true) ∨ ¬ (z 249 = true) ∨ ¬ (z 300 = true) ∨ ¬ (z 248 = true))
@@ -3604,8 +3604,8 @@ theorem derive51_3285 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg3, neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
-  simpa only [unit248, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [neg3, neg0, neg2] using c2240
+  simpa [unit248, neg1, neg0] using c2184
 
 theorem derive51_3286 (z : ℕ → Bool)
     (c3147 : (z 300 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3635,48 +3635,48 @@ theorem derive51_3286 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg2, neg3] using c3147
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [neg1, neg2, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3273
+    simpa [neg1, neg2, unit300] using c3273
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg1, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3285
+    simpa [neg1, unit300, neg2] using c3285
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit299, unit300] using c2244
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2292
+    simpa [unit301, unit300] using c2292
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit251 : (z 251 = true) := by
-    simpa only [neg2, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg2, unit249] using c2283
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg2, neg3] using c3246
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, neg0] using c2393
   have unit253 : (z 253 = true) := by
-    simpa only [neg0, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [neg0, unit303, unit251] using c2390
   have unit200 : (z 200 = true) := by
-    simpa only [neg2, unit251, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2336
+    simpa [neg2, unit251, neg0] using c2336
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit304, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2440
+    simpa [unit253, unit304, neg0] using c2440
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg3, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg3, unit253, unit303] using c2446
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit202, neg0, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2382
+    simpa [unit202, neg0, unit200] using c2382
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit304] using c2492
   have unit256 : (z 256 = true) := by
-    simpa only [unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2541
+    simpa [unit306, unit305] using c2541
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2425
+    simpa [unit202, unit201] using c2425
   have unit205 : (z 205 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3107
+    simpa [unit256, unit306] using c3107
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit305, unit203, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2488
-  simpa only [unit255, unit254, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit305, unit203, unit253] using c2488
+  simpa [unit255, unit254, unit205] using c2534
 
 theorem derive51_3287 (z : ℕ → Bool)
     (c3246 : ¬ (z 202 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3710,56 +3710,56 @@ theorem derive51_3287 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg1, neg2] using c3246
   have unit300 : (z 300 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg1, neg2] using c3147
   have unit208 : (z 208 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg2] using c3165
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [neg0, neg1, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3273
+    simpa [neg0, neg1, unit300] using c3273
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg0, unit300, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3285
+    simpa [neg0, unit300, neg1] using c3285
   have unit251 : (z 251 = true) := by
-    simpa only [neg1, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg1, unit249] using c2283
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit299, unit300] using c2244
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2292
+    simpa [unit301, unit300] using c2292
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3286
+    simpa [neg0, neg1, neg2] using c3286
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, neg1, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2335
+    simpa [unit302, neg1, unit252] using c2335
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit150 : ¬ (z 150 = true) := by
-    simpa only [unit252, unit200, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2377
+    simpa [unit252, unit200, unit202] using c2377
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg2] using c3149
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, unit202] using c2475
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit203, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
+    simpa [unit203, unit253, unit254] using c2486
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit207 : (z 207 = true) := by
-    simpa only [unit206, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit206, unit208] using c134
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [unit204, unit155] using c22
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit205, unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
+    simpa [unit205, unit204, unit155] using c26
   have unit153 : (z 153 = true) := by
-    simpa only [unit203, unit204, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2528
+    simpa [unit203, unit204, unit154] using c2528
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit103, unit153, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2524
+    simpa [unit103, unit153, unit204] using c2524
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [unit152, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2468
-  simpa only [unit151, unit150, unit152, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2417
+    simpa [unit152, unit153] using c2468
+  simpa [unit151, unit150, unit152] using c2417
 
 theorem derive51_3288 (z : ℕ → Bool)
     (c2284 : (z 250 = true) ∨ ¬ (z 249 = true) ∨ ¬ (z 251 = true))
@@ -3787,44 +3787,44 @@ theorem derive51_3288 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5⟩
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg4, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [neg4, neg0] using c2284
   have unit299 : (z 299 = true) := by
-    simpa only [unit249, neg1, neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3283
+    simpa [unit249, neg1, neg2, neg3, neg4] using c3283
   have unit301 : (z 301 = true) := by
-    simpa only [unit249, neg3, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, neg3, unit299] using c2245
   have unit302 : (z 302 = true) := by
-    simpa only [neg4, unit301, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2295
+    simpa [neg4, unit301, neg3] using c2295
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, neg5, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, neg5, unit301] using c2348
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg4, neg0, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2339
+    simpa [neg4, neg0, unit302] using c2339
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, neg0] using c2384
   have unit304 : (z 304 = true) := by
-    simpa only [unit252, unit303, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2395
+    simpa [unit252, unit303, unit302] using c2395
   have unit305 : (z 305 = true) := by
-    simpa only [unit253, unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2445
+    simpa [unit253, unit304, unit303] using c2445
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, neg5, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2498
+    simpa [unit305, neg5, unit304] using c2498
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit253, unit254, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2489
+    simpa [unit253, unit254, unit305] using c2489
   have unit256 : (z 256 = true) := by
-    simpa only [unit255, unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit306, unit305] using c2545
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit256] using c2558
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, neg5, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
+    simpa [unit257, neg5, unit256] using c96
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit207 : (z 207 = true) := by
-    simpa only [unit259, unit258, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
-  simpa only [unit205, unit206, unit257, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [unit259, unit258, unit257] using c145
+  simpa [unit205, unit206, unit257, unit207] using c87
 
 theorem derive51_3289 (z : ℕ → Bool)
     (c3287 : ¬ (z 247 = true) ∨ (z 250 = true) ∨ (z 307 = true))
@@ -3852,44 +3852,44 @@ theorem derive51_3289 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3287
+    simpa [neg1, neg2] using c3287
   have unit300 : (z 300 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg1, neg2] using c3147
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg1, neg2] using c3246
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [unit247, unit202, unit300, neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3288
+    simpa [unit247, unit202, unit300, neg1, unit308] using c3288
   have unit249 : (z 249 = true) := by
-    simpa only [neg1, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg1, unit251] using c2283
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg1, unit249, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
+    simpa [neg1, unit249, unit300] using c2240
   have unit246 : (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2133
+    simpa [unit247, unit248] using c2133
   have unit242 : (z 242 = true) := by
-    simpa only [unit247, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3284
+    simpa [unit247, neg1, neg2] using c3284
   have unit292 : (z 292 = true) := by
-    simpa only [unit242, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3270
+    simpa [unit242, neg1, neg2] using c3270
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [neg0, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [neg0, unit300] using c2192
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, neg0] using c2141
   have unit296 : (z 296 = true) := by
-    simpa only [unit309, unit298, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2093
+    simpa [unit309, unit298, unit246] using c2093
   have unit245 : ¬ (z 245 = true) := by
-    simpa only [unit247, unit246, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2090
+    simpa [unit247, unit246, unit297] using c2090
   have unit295 : (z 295 = true) := by
-    simpa only [unit296, unit308, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2047
+    simpa [unit296, unit308, unit297] using c2047
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit296, unit297, unit298, unit247, unit242, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3277
+    simpa [unit296, unit297, unit298, unit247, unit242, neg2] using c3277
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2034
+    simpa [unit245, unit246] using c2034
   have unit294 : ¬ (z 294 = true) := by
-    simpa only [unit293, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
-  simpa only [unit244, unit294, unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1994
+    simpa [unit293, unit292] using c1892
+  simpa [unit244, unit294, unit295, unit296] using c1994
 
 theorem derive51_3290 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -3917,44 +3917,44 @@ theorem derive51_3290 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit300 : (z 300 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3147
+    simpa [neg0, neg1] using c3147
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3246
+    simpa [neg0, neg1] using c3246
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3287
+    simpa [neg0, neg1] using c3287
   have unit242 : (z 242 = true) := by
-    simpa only [unit247, neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3284
+    simpa [unit247, neg0, neg1] using c3284
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [unit247, unit202, unit300, neg0, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3288
+    simpa [unit247, unit202, unit300, neg0, unit308] using c3288
   have unit249 : (z 249 = true) := by
-    simpa only [neg0, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2283
+    simpa [neg0, unit251] using c2283
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg0, unit249, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2240
+    simpa [neg0, unit249, unit300] using c2240
   have unit246 : (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2133
+    simpa [unit247, unit248] using c2133
   have unit299 : (z 299 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3289
+    simpa [neg0, neg1] using c3289
   have unit298 : (z 298 = true) := by
-    simpa only [unit299, unit308, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2197
+    simpa [unit299, unit308, unit300] using c2197
   have unit297 : (z 297 = true) := by
-    simpa only [unit247, unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2144
+    simpa [unit247, unit298, unit299] using c2144
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit309, unit246, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2096
+    simpa [unit309, unit246, unit298] using c2096
   have unit245 : ¬ (z 245 = true) := by
-    simpa only [unit247, unit246, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2090
+    simpa [unit247, unit246, unit297] using c2090
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2034
+    simpa [unit245, unit246] using c2034
   have unit243 : (z 243 = true) := by
-    simpa only [unit245, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2955
+    simpa [unit245, unit242] using c2955
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
-  simpa only [unit244, unit243, unit294, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1940
+    simpa [unit295, unit296] using c1991
+  simpa [unit244, unit243, unit294, unit242] using c1940
 
 theorem derive51_3291 (z : ℕ → Bool)
     (c2375 : (z 201 = true) ∨ (z 200 = true) ∨ (z 202 = true))
@@ -3966,12 +3966,12 @@ theorem derive51_3291 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit201 : (z 201 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [neg0, neg1] using c2375
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [neg0, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2326
+    simpa [neg0, unit201] using c2326
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit199, neg3, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2232
-  simpa only [unit199, unit198, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2275
+    simpa [unit199, neg3, neg2] using c2232
+  simpa [unit199, unit198, neg0] using c2275
 
 theorem derive51_3292 (z : ℕ → Bool)
     (c2126 : (z 196 = true) ∨ ¬ (z 195 = true) ∨ ¬ (z 197 = true))
@@ -3981,8 +3981,8 @@ theorem derive51_3292 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2126
-  simpa only [unit195, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2075
+    simpa [neg0, neg2] using c2126
+  simpa [unit195, neg1, neg0] using c2075
 
 theorem derive51_3293 (z : ℕ → Bool)
     (c2391 : (z 303 = true) ∨ (z 302 = true) ∨ (z 304 = true))
@@ -4003,30 +4003,30 @@ theorem derive51_3293 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit304 : (z 304 = true) := by
-    simpa only [neg3, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2391
+    simpa [neg3, neg6] using c2391
   have unit199 : (z 199 = true) := by
-    simpa only [neg0, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2232
+    simpa [neg0, neg5, neg4] using c2232
   have unit200 : (z 200 = true) := by
-    simpa only [unit199, neg7, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
+    simpa [unit199, neg7, neg0] using c2282
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, neg2, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2332
+    simpa [unit200, neg2, unit199] using c2332
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg6, unit200, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [neg6, unit200, neg7] using c2338
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [neg3, unit201, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2388
+    simpa [neg3, unit201, neg2] using c2388
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit253, neg3, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2444
+    simpa [unit253, neg3, unit304] using c2444
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit304] using c2492
   have unit255 : (z 255 = true) := by
-    simpa only [unit254, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit254, neg1] using c2534
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit306, unit254, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2538
+    simpa [unit306, unit254, neg1] using c2538
   have unit203 : (z 203 = true) := by
-    simpa only [unit253, unit254, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
-  simpa only [unit203, unit204, unit201, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2732
+    simpa [unit253, unit254, unit255] using c2486
+  simpa [unit203, unit204, unit201, unit254] using c2732
 
 theorem derive51_3294 (z : ℕ → Bool)
     (c3290 : (z 250 = true) ∨ (z 307 = true))
@@ -4175,286 +4175,286 @@ theorem derive51_3294 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit250 : (z 250 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg3] using c3290
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [neg3, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg3, unit250, neg1] using c2296
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit248 : (z 248 = true) := by
-    simpa only [neg0, neg1, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2239
+    simpa [neg0, neg1, unit250] using c2239
   have unit197 : (z 197 = true) := by
-    simpa only [neg2, unit248, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2186
+    simpa [neg2, unit248, neg0] using c2186
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [neg2, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [neg2, unit248] using c2134
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [neg2, unit248, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2189
+    simpa [neg2, unit248, neg0] using c2189
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, neg2] using c2083
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, neg1] using c2192
   have unit301 : (z 301 = true) := by
-    simpa only [unit309, unit299, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2243
+    simpa [unit309, unit299, neg0] using c2243
   have unit297 : (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2141
+    simpa [unit298, unit299] using c2141
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit246, unit298, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2095
+    simpa [unit246, unit298, unit297] using c2095
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2342
+    simpa [unit302, unit301] using c2342
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit301, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2290
+    simpa [unit250, unit301, neg0] using c2290
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit304 : (z 304 = true) := by
-    simpa only [unit303, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2391
+    simpa [unit303, unit302] using c2391
   have unit294 : (z 294 = true) := by
-    simpa only [unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1991
+    simpa [unit295, unit296] using c1991
   have unit205 : (z 205 = true) := by
-    simpa only [unit304, unit303, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3110
+    simpa [unit304, unit303, neg3] using c3110
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit205, unit251, unit303, unit197, neg0, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3293
+    simpa [unit205, unit251, unit303, unit197, neg0, unit302, unit250] using c3293
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit198, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2226
+    simpa [unit198, unit197] using c2226
   have unit196 : ¬ (z 196 = true) := by
-    simpa only [unit198, unit197, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2182
+    simpa [unit198, unit197, unit248] using c2182
   have unit200 : (z 200 = true) := by
-    simpa only [unit199, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2275
+    simpa [unit199, unit198] using c2275
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2126
+    simpa [unit196, unit197] using c2126
   have unit194 : (z 194 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3292
+    simpa [unit196, unit197] using c3292
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [unit302, unit200, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [unit302, unit200, unit250] using c2338
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit199, unit200, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2331
+    simpa [unit199, unit200, unit251] using c2331
   have unit193 : ¬ (z 193 = true) := by
-    simpa only [unit195, unit194, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2032
+    simpa [unit195, unit194, unit245] using c2032
   have unit244 : (z 244 = true) := by
-    simpa only [unit296, unit246, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit246, unit194] using c2035
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit201, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2376
+    simpa [unit201, unit200] using c2376
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit193, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1976
+    simpa [unit193, unit194] using c1976
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit253, unit303, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2444
+    simpa [unit253, unit303, unit304] using c2444
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2425
+    simpa [unit202, unit201] using c2425
   have unit191 : (z 191 = true) := by
-    simpa only [unit192, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1925
+    simpa [unit192, unit193] using c1925
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit304] using c2492
   have unit256 : (z 256 = true) := by
-    simpa only [unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2541
+    simpa [unit306, unit305] using c2541
   have unit255 : (z 255 = true) := by
-    simpa only [unit254, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit254, unit205] using c2534
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit202, unit203, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2481
+    simpa [unit202, unit203, unit254] using c2481
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit306, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2561
+    simpa [unit306, unit308] using c2561
   have unit257 : (z 257 = true) := by
-    simpa only [neg3, unit306, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c39
+    simpa [neg3, unit306, unit205] using c39
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, unit308, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
+    simpa [unit257, unit308, unit256] using c96
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit256, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c36
+    simpa [unit205, unit256, unit255] using c36
   have unit154 : ¬ (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2526
+    simpa [unit204, unit203] using c2526
   have unit207 : (z 207 = true) := by
-    simpa only [unit259, unit258, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
+    simpa [unit259, unit258, unit257] using c145
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg3, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg3, unit208, unit258] using c196
   have unit155 : (z 155 = true) := by
-    simpa only [unit154, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c21
+    simpa [unit154, unit204] using c21
   have unit261 : (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c241
+    simpa [unit260, unit259] using c241
   have unit156 : ¬ (z 156 = true) := by
-    simpa only [unit154, unit155, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c79
+    simpa [unit154, unit155, unit206] using c79
   have unit157 : ¬ (z 157 = true) := by
-    simpa only [unit156, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c126
+    simpa [unit156, unit155] using c126
   have unit209 : (z 209 = true) := by
-    simpa only [unit157, unit208, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c187
+    simpa [unit157, unit208, unit207] using c187
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c175
+    simpa [unit157, unit156] using c175
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit157, unit158, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c231
+    simpa [unit157, unit158, unit209] using c231
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit161 : (z 161 = true) := by
-    simpa only [unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2737
+    simpa [unit159, unit158] using c2737
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c276
+    simpa [unit159, unit158] using c276
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [unit210, unit260, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c294
+    simpa [unit210, unit260, unit261] using c294
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c284
+    simpa [unit210, unit209] using c284
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c342
+    simpa [unit262, unit261] using c342
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit264 : (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c391
+    simpa [unit263, unit262] using c391
   have unit213 : (z 213 = true) := by
-    simpa only [unit263, unit211, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c385
+    simpa [unit263, unit211, unit161] using c385
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit160, unit161, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c381
+    simpa [unit160, unit161, unit212] using c381
   have unit214 : (z 214 = true) := by
-    simpa only [unit213, unit264, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c440
+    simpa [unit213, unit264, unit212] using c440
   have unit265 : (z 265 = true) := by
-    simpa only [unit309, unit263, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c443
+    simpa [unit309, unit263, unit213] using c443
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit162, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c426
+    simpa [unit162, unit161] using c426
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit265, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c490
+    simpa [unit214, unit265, unit213] using c490
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [neg3, unit214, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c496
+    simpa [neg3, unit214, unit264] using c496
   have unit164 : (z 164 = true) := by
-    simpa only [unit163, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c475
+    simpa [unit163, unit162] using c475
   have unit165 : ¬ (z 165 = true) := by
-    simpa only [unit163, unit164, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c531
+    simpa [unit163, unit164, unit215] using c531
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit266, unit164, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c538
+    simpa [unit266, unit164, unit214] using c538
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit165, unit164, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c576
+    simpa [unit165, unit164] using c576
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit167 : (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c625
+    simpa [unit166, unit165] using c625
   have unit218 : (z 218 = true) := by
-    simpa only [unit217, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c633
+    simpa [unit217, unit216] using c633
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [unit217, unit267, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c644
+    simpa [unit217, unit267, unit268] using c644
   have unit219 : (z 219 = true) := by
-    simpa only [unit269, unit217, unit167, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c685
+    simpa [unit269, unit217, unit167] using c685
   have unit168 : ¬ (z 168 = true) := by
-    simpa only [unit166, unit167, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c681
+    simpa [unit166, unit167, unit218] using c681
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit269, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c692
+    simpa [unit269, unit268] using c692
   have unit271 : (z 271 = true) := by
-    simpa only [unit309, unit269, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c743
+    simpa [unit309, unit269, unit219] using c743
   have unit220 : (z 220 = true) := by
-    simpa only [unit168, unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c737
+    simpa [unit168, unit219, unit218] using c737
   have unit169 : ¬ (z 169 = true) := by
-    simpa only [unit168, unit167, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c726
+    simpa [unit168, unit167] using c726
   have unit272 : (z 272 = true) := by
-    simpa only [neg3, unit270, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c793
+    simpa [neg3, unit270, unit220] using c793
   have unit243 : (z 243 = true) := by
-    simpa only [unit193, unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1986
+    simpa [unit193, unit244, unit245] using c1986
   have unit170 : (z 170 = true) := by
-    simpa only [unit169, unit168, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c775
+    simpa [unit169, unit168] using c775
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit271, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c790
+    simpa [unit220, unit271, unit219] using c790
   have unit273 : (z 273 = true) := by
-    simpa only [unit272, unit308, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c848
+    simpa [unit272, unit308, unit271] using c848
   have unit222 : (z 222 = true) := by
-    simpa only [unit221, unit272, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c840
+    simpa [unit221, unit272, unit220] using c840
   have unit242 : (z 242 = true) := by
-    simpa only [unit243, unit294, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2897
+    simpa [unit243, unit294, unit245] using c2897
   have unit293 : (z 293 = true) := by
-    simpa only [unit309, unit295, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1943
+    simpa [unit309, unit295, unit243] using c1943
   have unit241 : (z 241 = true) := by
-    simpa only [unit242, unit293, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1889
+    simpa [unit242, unit293, unit243] using c1889
   have unit171 : ¬ (z 171 = true) := by
-    simpa only [unit169, unit170, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c831
+    simpa [unit169, unit170, unit221] using c831
   have unit223 : (z 223 = true) := by
-    simpa only [unit222, unit273, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c890
+    simpa [unit222, unit273, unit221] using c890
   have unit274 : ¬ (z 274 = true) := by
-    simpa only [unit309, unit222, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c896
+    simpa [unit309, unit222, unit272] using c896
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit192, unit191, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1882
+    simpa [unit192, unit191, unit242] using c1882
   have unit292 : (z 292 = true) := by
-    simpa only [unit293, unit308, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1897
+    simpa [unit293, unit308, unit294] using c1897
   have unit291 : ¬ (z 291 = true) := by
-    simpa only [neg3, unit241, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1846
+    simpa [neg3, unit241, unit293] using c1846
   have unit240 : (z 240 = true) := by
-    simpa only [unit241, unit292, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1839
+    simpa [unit241, unit292, unit242] using c1839
   have unit172 : ¬ (z 172 = true) := by
-    simpa only [unit171, unit170, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c876
+    simpa [unit171, unit170] using c876
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [neg3, unit223, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c946
+    simpa [neg3, unit223, unit273] using c946
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit190, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1826
+    simpa [unit190, unit191] using c1826
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit291, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1792
+    simpa [unit291, unit292] using c1792
   have unit224 : (z 224 = true) := by
-    simpa only [unit172, unit223, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c937
+    simpa [unit172, unit223, unit222] using c937
   have unit173 : (z 173 = true) := by
-    simpa only [unit172, unit171, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c925
+    simpa [unit172, unit171] using c925
   have unit276 : (z 276 = true) := by
-    simpa only [unit275, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c991
+    simpa [unit275, unit274] using c991
   have unit239 : (z 239 = true) := by
-    simpa only [unit189, unit240, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1786
+    simpa [unit189, unit240, unit241] using c1786
   have unit188 : (z 188 = true) := by
-    simpa only [unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1775
+    simpa [unit189, unit190] using c1775
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit189, unit188, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1732
+    simpa [unit189, unit188, unit239] using c1732
   have unit289 : (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1741
+    simpa [unit290, unit291] using c1741
   have unit225 : ¬ (z 225 = true) := by
-    simpa only [unit275, unit173, unit223, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c988
+    simpa [unit275, unit173, unit223] using c988
   have unit174 : ¬ (z 174 = true) := by
-    simpa only [unit172, unit173, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c981
+    simpa [unit172, unit173, unit224] using c981
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [unit290, unit188, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1738
+    simpa [unit290, unit188, unit240] using c1738
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1676
+    simpa [unit187, unit188] using c1676
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [unit225, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1034
+    simpa [unit225, unit224] using c1034
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1083
+    simpa [unit226, unit225] using c1083
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit225, unit275, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1044
+    simpa [unit225, unit275, unit276] using c1044
   have unit175 : ¬ (z 175 = true) := by
-    simpa only [unit174, unit173, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1026
+    simpa [unit174, unit173] using c1026
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1684
+    simpa [unit238, unit239] using c1684
   have unit288 : ¬ (z 288 = true) := by
-    simpa only [unit238, unit290, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1695
+    simpa [unit238, unit290, unit289] using c1695
   have unit236 : (z 236 = true) := by
-    simpa only [unit186, unit239, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2819
+    simpa [unit186, unit239, unit187] using c2819
   have unit185 : (z 185 = true) := by
-    simpa only [unit186, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1625
+    simpa [unit186, unit187] using c1625
   have unit278 : ¬ (z 278 = true) := by
-    simpa only [unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1092
+    simpa [unit277, unit276] using c1092
   have unit176 : (z 176 = true) := by
-    simpa only [unit175, unit174, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1075
+    simpa [unit175, unit174] using c1075
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit288, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1642
+    simpa [unit288, unit289] using c1642
   have unit235 : (z 235 = true) := by
-    simpa only [unit287, unit237, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1585
+    simpa [unit287, unit237, unit185] using c1585
   have unit279 : (z 279 = true) := by
-    simpa only [unit278, unit277, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1141
+    simpa [unit278, unit277] using c1141
   have unit228 : (z 228 = true) := by
-    simpa only [unit278, unit226, unit176, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1135
+    simpa [unit278, unit226, unit176] using c1135
   have unit286 : (z 286 = true) := by
-    simpa only [unit287, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1591
+    simpa [unit287, unit288] using c1591
   have unit285 : (z 285 = true) := by
-    simpa only [neg3, unit287, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1543
+    simpa [neg3, unit287, unit235] using c1543
   have unit234 : (z 234 = true) := by
-    simpa only [unit235, unit286, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1539
+    simpa [unit235, unit286, unit236] using c1539
   have unit280 : (z 280 = true) := by
-    simpa only [unit309, unit278, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1193
+    simpa [unit309, unit278, unit228] using c1193
   have unit229 : (z 229 = true) := by
-    simpa only [unit228, unit279, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1190
+    simpa [unit228, unit279, unit227] using c1190
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit309, unit234, unit286, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1496
+    simpa [unit309, unit234, unit286] using c1496
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [neg3, unit229, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1246
+    simpa [neg3, unit229, unit279] using c1246
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [unit284, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1442
+    simpa [unit284, unit285] using c1442
   have unit282 : ¬ (z 282 = true) := by
-    simpa only [unit281, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
-  simpa only [unit282, unit281, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1341
+    simpa [unit281, unit280] using c1292
+  simpa [unit282, unit281, unit283] using c1341
 
 theorem derive51_3295 (z : ℕ → Bool)
     (c2234 : (z 249 = true) ∨ ¬ (z 248 = true) ∨ ¬ (z 250 = true))
@@ -4464,8 +4464,8 @@ theorem derive51_3295 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2234
-  simpa only [unit248, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2183
+    simpa [neg0, neg2] using c2234
+  simpa [unit248, neg1, neg0] using c2183
 
 theorem derive51_3296 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -4505,68 +4505,68 @@ theorem derive51_3296 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit250 : (z 250 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg3] using c3290
   have unit249 : (z 249 = true) := by
-    simpa only [neg2, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3295
+    simpa [neg2, unit250] using c3295
   have unit300 : ¬ (z 300 = true) := by
-    simpa only [unit249, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3294
+    simpa [unit249, neg2, neg3] using c3294
   have unit302 : (z 302 = true) := by
-    simpa only [neg3, unit300, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg3, unit300, unit250] using c2293
   have unit301 : (z 301 = true) := by
-    simpa only [unit300, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3116
+    simpa [unit300, unit308] using c3116
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit301, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2290
+    simpa [unit250, unit301, unit249] using c2290
   have unit252 : (z 252 = true) := by
-    simpa only [unit251, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit251, unit302, unit250] using c2340
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit309, unit252, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2396
+    simpa [unit309, unit252, unit302] using c2396
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit308, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, unit308, unit301] using c2348
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [unit252, unit303, unit251] using c2390
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg3, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg3, unit253, unit303] using c2446
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit200 : (z 200 = true) := by
-    simpa only [neg0, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
+    simpa [neg0, unit250, neg1] using c2282
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, unit251, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2332
+    simpa [unit200, unit251, neg0] using c2332
   have unit202 : (z 202 = true) := by
-    simpa only [unit201, unit252, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2382
+    simpa [unit201, unit252, unit200] using c2382
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, unit253, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2432
+    simpa [unit202, unit253, unit201] using c2432
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit304, unit202, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, unit202, unit252] using c2438
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit305, unit203, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2488
+    simpa [unit305, unit203, unit253] using c2488
   have unit205 : (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit254] using c2533
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg3, unit205, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg3, unit205, unit306] using c42
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit257, unit205, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c86
+    simpa [unit257, unit205, unit207] using c86
   have unit154 : (z 154 = true) := by
-    simpa only [unit255, unit205, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c32
+    simpa [unit255, unit205, unit206] using c32
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit155, unit154, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c28
-  simpa only [unit204, unit203, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2526
+    simpa [unit155, unit154, unit205] using c28
+  simpa [unit204, unit203, unit154] using c2526
 
 theorem derive51_3297 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -4599,54 +4599,54 @@ theorem derive51_3297 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit250 : (z 250 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg2] using c3290
   have unit249 : (z 249 = true) := by
-    simpa only [neg1, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3295
+    simpa [neg1, unit250] using c3295
   have unit300 : ¬ (z 300 = true) := by
-    simpa only [unit249, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3294
+    simpa [unit249, neg1, neg2] using c3294
   have unit302 : (z 302 = true) := by
-    simpa only [neg2, unit300, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg2, unit300, unit250] using c2293
   have unit301 : (z 301 = true) := by
-    simpa only [unit300, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3116
+    simpa [unit300, unit308] using c3116
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit301, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2290
+    simpa [unit250, unit301, unit249] using c2290
   have unit252 : (z 252 = true) := by
-    simpa only [unit251, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit251, unit302, unit250] using c2340
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit309, unit252, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2396
+    simpa [unit309, unit252, unit302] using c2396
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit308, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, unit308, unit301] using c2348
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [unit252, unit303, unit251] using c2390
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg2, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg2, unit253, unit303] using c2446
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3296
+    simpa [neg0, neg1, neg2] using c3296
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit199, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2276
+    simpa [unit199, neg0] using c2276
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit199] using c2325
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit200, unit201, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2381
+    simpa [unit200, unit201, unit252] using c2381
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [unit202, unit201] using c2426
   have unit254 : (z 254 = true) := by
-    simpa only [unit202, unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2437
+    simpa [unit202, unit253, unit252] using c2437
   have unit255 : (z 255 = true) := by
-    simpa only [unit203, unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2487
+    simpa [unit203, unit254, unit253] using c2487
   have unit256 : (z 256 = true) := by
-    simpa only [unit309, unit305, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2543
+    simpa [unit309, unit305, unit255] using c2543
   have unit205 : (z 205 = true) := by
-    simpa only [unit255, unit306, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2540
+    simpa [unit255, unit306, unit254] using c2540
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
-  simpa only [neg2, unit205, unit306, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [unit256] using c3112
+  simpa [neg2, unit205, unit306, unit257] using c42
 
 theorem derive51_3298 (z : ℕ → Bool)
     (c3290 : (z 250 = true) ∨ (z 307 = true))
@@ -4799,294 +4799,294 @@ theorem derive51_3298 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit250 : (z 250 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg1] using c3290
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg1] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit249 : (z 249 = true) := by
-    simpa only [neg0, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3295
+    simpa [neg0, unit250] using c3295
   have unit300 : ¬ (z 300 = true) := by
-    simpa only [unit249, neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3294
+    simpa [unit249, neg0, neg1] using c3294
   have unit302 : (z 302 = true) := by
-    simpa only [neg1, unit300, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg1, unit300, unit250] using c2293
   have unit301 : (z 301 = true) := by
-    simpa only [unit300, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3116
+    simpa [unit300, unit308] using c3116
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit300, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2242
+    simpa [unit300, unit301] using c2242
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit308, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, unit308, unit301] using c2348
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit301, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2290
+    simpa [unit250, unit301, unit249] using c2290
   have unit298 : (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2191
+    simpa [unit299, unit300] using c2191
   have unit252 : (z 252 = true) := by
-    simpa only [unit251, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit251, unit302, unit250] using c2340
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [neg0, unit299, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2145
+    simpa [neg0, unit299, unit298] using c2145
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [unit252, unit303, unit251] using c2390
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit309, unit252, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2396
+    simpa [unit309, unit252, unit302] using c2396
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit297, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2092
+    simpa [unit297, unit298] using c2092
   have unit295 : (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2041
+    simpa [unit296, unit297] using c2041
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg1, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg1, unit253, unit303] using c2446
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3297
+    simpa [neg0, neg1] using c3297
   have unit248 : (z 248 = true) := by
-    simpa only [unit198, unit249, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2236
+    simpa [unit198, unit249, unit250] using c2236
   have unit197 : (z 197 = true) := by
-    simpa only [neg0, unit248, unit249, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2186
+    simpa [neg0, unit248, unit249] using c2186
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [neg0, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [neg0, unit248] using c2134
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit198, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2226
+    simpa [unit198, unit197] using c2226
   have unit196 : ¬ (z 196 = true) := by
-    simpa only [unit198, unit197, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2182
+    simpa [unit198, unit197, unit248] using c2182
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, neg0] using c2083
   have unit200 : (z 200 = true) := by
-    simpa only [unit199, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2275
+    simpa [unit199, unit198] using c2275
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2126
+    simpa [unit196, unit197] using c2126
   have unit194 : (z 194 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3292
+    simpa [unit196, unit197] using c3292
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit199, unit200, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2331
+    simpa [unit199, unit200, unit251] using c2331
   have unit193 : ¬ (z 193 = true) := by
-    simpa only [unit195, unit194, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2032
+    simpa [unit195, unit194, unit245] using c2032
   have unit244 : (z 244 = true) := by
-    simpa only [unit296, unit246, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2035
+    simpa [unit296, unit246, unit194] using c2035
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit201, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2376
+    simpa [unit201, unit200] using c2376
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit193, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1976
+    simpa [unit193, unit194] using c1976
   have unit294 : (z 294 = true) := by
-    simpa only [neg1, unit296, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1993
+    simpa [neg1, unit296, unit244] using c1993
   have unit243 : (z 243 = true) := by
-    simpa only [unit193, unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1986
+    simpa [unit193, unit244, unit245] using c1986
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2425
+    simpa [unit202, unit201] using c2425
   have unit254 : (z 254 = true) := by
-    simpa only [unit202, unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2437
+    simpa [unit202, unit253, unit252] using c2437
   have unit191 : (z 191 = true) := by
-    simpa only [unit192, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1925
+    simpa [unit192, unit193] using c1925
   have unit242 : (z 242 = true) := by
-    simpa only [unit243, unit294, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2897
+    simpa [unit243, unit294, unit245] using c2897
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit309, unit243, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1946
+    simpa [unit309, unit243, unit295] using c1946
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit305, unit203, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2488
+    simpa [unit305, unit203, unit253] using c2488
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit202, unit203, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2481
+    simpa [unit202, unit203, unit254] using c2481
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit293, unit191, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1888
+    simpa [unit293, unit191, unit243] using c1888
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit192, unit191, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1882
+    simpa [unit192, unit191, unit242] using c1882
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit154 : ¬ (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2526
+    simpa [unit204, unit203] using c2526
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit190, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1826
+    simpa [unit190, unit191] using c1826
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit155 : (z 155 = true) := by
-    simpa only [unit154, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c21
+    simpa [unit154, unit204] using c21
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit240, unit292, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1795
+    simpa [unit240, unit292, unit291] using c1795
   have unit188 : (z 188 = true) := by
-    simpa only [unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1775
+    simpa [unit189, unit190] using c1775
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit189, unit188, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1732
+    simpa [unit189, unit188, unit239] using c1732
   have unit209 : (z 209 = true) := by
-    simpa only [unit206, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [unit206, unit259] using c3059
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit156 : ¬ (z 156 = true) := by
-    simpa only [unit154, unit155, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c79
+    simpa [unit154, unit155, unit206] using c79
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit238 : (z 238 = true) := by
-    simpa only [unit290, unit240, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1735
+    simpa [unit290, unit240, unit188] using c1735
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1676
+    simpa [unit187, unit188] using c1676
   have unit237 : (z 237 = true) := by
-    simpa only [unit187, unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1686
+    simpa [unit187, unit238, unit239] using c1686
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg1, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg1, unit208, unit258] using c196
   have unit157 : ¬ (z 157 = true) := by
-    simpa only [unit156, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c126
+    simpa [unit156, unit155] using c126
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1691
+    simpa [unit289, unit290] using c1691
   have unit236 : (z 236 = true) := by
-    simpa only [unit186, unit239, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2819
+    simpa [unit186, unit239, unit187] using c2819
   have unit185 : (z 185 = true) := by
-    simpa only [unit186, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1625
+    simpa [unit186, unit187] using c1625
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [unit186, unit185, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1582
+    simpa [unit186, unit185, unit236] using c1582
   have unit287 : (z 287 = true) := by
-    simpa only [unit309, unit289, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1643
+    simpa [unit309, unit289, unit237] using c1643
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c175
+    simpa [unit157, unit156] using c175
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit157, unit158, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c231
+    simpa [unit157, unit158, unit209] using c231
   have unit235 : (z 235 = true) := by
-    simpa only [unit236, unit287, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1589
+    simpa [unit236, unit287, unit237] using c1589
   have unit183 : ¬ (z 183 = true) := by
-    simpa only [unit184, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1526
+    simpa [unit184, unit185] using c1526
   have unit286 : (z 286 = true) := by
-    simpa only [unit287, unit308, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1597
+    simpa [unit287, unit308, unit288] using c1597
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit161 : (z 161 = true) := by
-    simpa only [unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2737
+    simpa [unit159, unit158] using c2737
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c276
+    simpa [unit159, unit158] using c276
   have unit285 : ¬ (z 285 = true) := by
-    simpa only [neg1, unit235, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1546
+    simpa [neg1, unit235, unit287] using c1546
   have unit234 : (z 234 = true) := by
-    simpa only [unit235, unit286, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1539
+    simpa [unit235, unit286, unit236] using c1539
   have unit233 : (z 233 = true) := by
-    simpa only [unit183, unit234, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1486
+    simpa [unit183, unit234, unit235] using c1486
   have unit182 : (z 182 = true) := by
-    simpa only [unit183, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1475
+    simpa [unit183, unit184] using c1475
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [unit183, unit182, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1432
+    simpa [unit183, unit182, unit233] using c1432
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c284
+    simpa [unit210, unit209] using c284
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit285, unit286, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1492
+    simpa [unit285, unit286] using c1492
   have unit232 : ¬ (z 232 = true) := by
-    simpa only [unit284, unit182, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1438
+    simpa [unit284, unit182, unit234] using c1438
   have unit180 : ¬ (z 180 = true) := by
-    simpa only [unit181, unit182, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1376
+    simpa [unit181, unit182] using c1376
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit283 : (z 283 = true) := by
-    simpa only [unit284, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1441
+    simpa [unit284, unit285] using c1441
   have unit282 : ¬ (z 282 = true) := by
-    simpa only [unit232, unit284, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1395
+    simpa [unit232, unit284, unit283] using c1395
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit232, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [unit232, unit233] using c1384
   have unit230 : (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1333
+    simpa [unit231, unit232] using c1333
   have unit179 : (z 179 = true) := by
-    simpa only [unit180, unit181, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1325
+    simpa [unit180, unit181] using c1325
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit213 : (z 213 = true) := by
-    simpa only [unit263, unit211, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c385
+    simpa [unit263, unit211, unit161] using c385
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit160, unit161, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c381
+    simpa [unit160, unit161, unit212] using c381
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit282, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1342
+    simpa [unit282, unit283] using c1342
   have unit229 : (z 229 = true) := by
-    simpa only [unit281, unit231, unit179, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1285
+    simpa [unit281, unit231, unit179] using c1285
   have unit178 : ¬ (z 178 = true) := by
-    simpa only [unit180, unit179, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1282
+    simpa [unit180, unit179, unit230] using c1282
   have unit177 : ¬ (z 177 = true) := by
-    simpa only [unit178, unit179, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1226
+    simpa [unit178, unit179] using c1226
   have unit214 : (z 214 = true) := by
-    simpa only [unit162, unit213, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c437
+    simpa [unit162, unit213, unit212] using c437
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit162, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c426
+    simpa [unit162, unit161] using c426
   have unit280 : (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1291
+    simpa [unit281, unit282] using c1291
   have unit279 : (z 279 = true) := by
-    simpa only [neg1, unit281, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1243
+    simpa [neg1, unit281, unit229] using c1243
   have unit228 : (z 228 = true) := by
-    simpa only [unit229, unit280, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1239
+    simpa [unit229, unit280, unit230] using c1239
   have unit227 : (z 227 = true) := by
-    simpa only [unit177, unit228, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1186
+    simpa [unit177, unit228, unit229] using c1186
   have unit176 : (z 176 = true) := by
-    simpa only [unit177, unit178, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1175
+    simpa [unit177, unit178] using c1175
   have unit215 : (z 215 = true) := by
-    simpa only [unit210, unit214, unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2747
+    simpa [unit210, unit214, unit208, unit259] using c2747
   have unit266 : (z 266 = true) := by
-    simpa only [neg1, unit264, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c493
+    simpa [neg1, unit264, unit214] using c493
   have unit164 : (z 164 = true) := by
-    simpa only [unit163, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c475
+    simpa [unit163, unit162] using c475
   have unit278 : ¬ (z 278 = true) := by
-    simpa only [unit309, unit228, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1196
+    simpa [unit309, unit228, unit280] using c1196
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [unit278, unit176, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1138
+    simpa [unit278, unit176, unit228] using c1138
   have unit175 : ¬ (z 175 = true) := by
-    simpa only [unit177, unit176, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1132
+    simpa [unit177, unit176, unit227] using c1132
   have unit165 : ¬ (z 165 = true) := by
-    simpa only [unit163, unit164, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c531
+    simpa [unit163, unit164, unit215] using c531
   have unit216 : (z 216 = true) := by
-    simpa only [unit215, unit266, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c540
+    simpa [unit215, unit266, unit214] using c540
   have unit267 : (z 267 = true) := by
-    simpa only [unit266, unit308, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c548
+    simpa [unit266, unit308, unit265] using c548
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit278, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [unit278, unit279] using c1142
   have unit276 : (z 276 = true) := by
-    simpa only [unit277, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1091
+    simpa [unit277, unit278] using c1091
   have unit225 : ¬ (z 225 = true) := by
-    simpa only [unit226, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1084
+    simpa [unit226, unit227] using c1084
   have unit174 : ¬ (z 174 = true) := by
-    simpa only [unit175, unit176, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1076
+    simpa [unit175, unit176] using c1076
   have unit217 : (z 217 = true) := by
-    simpa only [unit165, unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c587
+    simpa [unit165, unit216, unit215] using c587
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit165, unit164, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c576
+    simpa [unit165, unit164] using c576
   have unit224 : (z 224 = true) := by
-    simpa only [unit225, unit226, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1033
+    simpa [unit225, unit226] using c1033
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [unit225, unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1045
+    simpa [unit225, unit277, unit276] using c1045
   have unit173 : (z 173 = true) := by
-    simpa only [unit174, unit175, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1025
+    simpa [unit174, unit175] using c1025
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [neg1, unit217, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c646
+    simpa [neg1, unit217, unit267] using c646
   have unit167 : (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c625
+    simpa [unit166, unit165] using c625
   have unit274 : ¬ (z 274 = true) := by
-    simpa only [unit275, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c992
+    simpa [unit275, unit276] using c992
   have unit223 : (z 223 = true) := by
-    simpa only [unit275, unit225, unit173, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c985
+    simpa [unit275, unit225, unit173] using c985
   have unit172 : ¬ (z 172 = true) := by
-    simpa only [unit174, unit173, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c982
+    simpa [unit174, unit173, unit224] using c982
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit269, unit167, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c688
+    simpa [unit269, unit167, unit217] using c688
   have unit222 : (z 222 = true) := by
-    simpa only [unit172, unit223, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c936
+    simpa [unit172, unit223, unit224] using c936
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [unit220, unit221, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c839
-  simpa only [unit309, unit272, unit274, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c893
+    simpa [unit220, unit221, unit222] using c839
+  simpa [unit309, unit272, unit274, unit222] using c893
 
 theorem derive51_3299 (z : ℕ → Bool)
     (c3298 : (z 247 = true) ∨ (z 307 = true))
@@ -5104,24 +5104,24 @@ theorem derive51_3299 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit247 : (z 247 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg4] using c3298
   have unit250 : (z 250 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg4] using c3290
   have unit308 : (z 308 = true) := by
-    simpa only [neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg4] using c3104
   have unit302 : (z 302 = true) := by
-    simpa only [neg0, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [neg0, unit250, neg1] using c2338
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [neg2, unit250, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2281
+    simpa [neg2, unit250, neg0] using c2281
   have unit301 : (z 301 = true) := by
-    simpa only [unit302, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3115
+    simpa [unit302, unit308] using c3115
   have unit300 : ¬ (z 300 = true) := by
-    simpa only [neg4, unit250, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg4, unit250, unit302] using c2296
   have unit197 : (z 197 = true) := by
-    simpa only [neg2, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2225
+    simpa [neg2, unit199] using c2225
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit300, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2242
-  simpa only [unit299, unit197, unit247, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2188
+    simpa [unit300, unit301] using c2242
+  simpa [unit299, unit197, unit247, neg3] using c2188
 
 theorem derive51_3300 (z : ℕ → Bool)
     (c275 : (z 159 = true) ∨ (z 158 = true) ∨ (z 160 = true))
@@ -5246,238 +5246,238 @@ theorem derive51_3300 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7, neg8, neg9, neg10, neg11, neg12, neg13⟩
   have unit160 : (z 160 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c275
+    simpa [neg1, neg2] using c275
   have unit193 : (z 193 = true) := by
-    simpa only [neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [neg5, neg6] using c2025
   have unit247 : (z 247 = true) := by
-    simpa only [neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg13] using c3298
   have unit297 : (z 297 = true) := by
-    simpa only [neg13, neg7, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2143
+    simpa [neg13, neg7, unit247] using c2143
   have unit250 : (z 250 = true) := by
-    simpa only [neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg13] using c3290
   have unit208 : (z 208 = true) := by
-    simpa only [neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg13] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg13] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg13, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg13, unit308] using c46
   have unit302 : (z 302 = true) := by
-    simpa only [neg13, neg0, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg13, neg0, unit250] using c2293
   have unit298 : (z 298 = true) := by
-    simpa only [neg7, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2191
+    simpa [neg7, neg0] using c2191
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit309, neg11, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2396
+    simpa [unit309, neg11, unit302] using c2396
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit308, neg10, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2348
+    simpa [unit302, unit308, neg10] using c2348
   have unit246 : (z 246 = true) := by
-    simpa only [unit247, unit298, neg12, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2139
+    simpa [unit247, unit298, neg12] using c2139
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit304, neg9, neg11, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2438
+    simpa [unit304, neg9, neg11] using c2438
   have unit245 : (z 245 = true) := by
-    simpa only [neg6, unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2086
+    simpa [neg6, unit246, unit247] using c2086
   have unit296 : ¬ (z 296 = true) := by
-    simpa only [unit309, unit246, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2096
+    simpa [unit309, unit246, unit298] using c2096
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit254, neg8, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2484
+    simpa [unit254, neg8] using c2484
   have unit244 : (z 244 = true) := by
-    simpa only [neg5, unit245, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2036
+    simpa [neg5, unit245, unit246] using c2036
   have unit295 : ¬ (z 295 = true) := by
-    simpa only [unit296, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2042
+    simpa [unit296, unit297] using c2042
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg13, neg4, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg13, neg4, unit306] using c42
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit206 : (z 206 = true) := by
-    simpa only [unit256, unit255, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c31
+    simpa [unit256, unit255, neg3] using c31
   have unit294 : (z 294 = true) := by
-    simpa only [neg13, unit296, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1993
+    simpa [neg13, unit296, unit244] using c1993
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [neg5, unit193, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1982
+    simpa [neg5, unit193, unit244] using c1982
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit295, unit193, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1988
+    simpa [unit295, unit193, unit245] using c1988
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit209 : (z 209 = true) := by
-    simpa only [unit206, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [unit206, unit259] using c3059
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit192, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1926
+    simpa [unit192, unit193] using c1926
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit243, unit295, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1945
+    simpa [unit243, unit295, unit294] using c1945
   have unit242 : ¬ (z 242 = true) := by
-    simpa only [unit243, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1934
+    simpa [unit243, unit244] using c1934
   have unit241 : (z 241 = true) := by
-    simpa only [unit242, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1883
+    simpa [unit242, unit243] using c1883
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg13, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg13, unit208, unit258] using c196
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit210 : (z 210 = true) := by
-    simpa only [neg2, unit209, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c237
+    simpa [neg2, unit209, unit208] using c237
   have unit190 : (z 190 = true) := by
-    simpa only [unit191, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1875
+    simpa [unit191, unit192] using c1875
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1892
+    simpa [unit293, unit294] using c1892
   have unit291 : (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1841
+    simpa [unit292, unit293] using c1841
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit211 : (z 211 = true) := by
-    simpa only [neg1, unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c287
+    simpa [neg1, unit210, unit209] using c287
   have unit240 : (z 240 = true) := by
-    simpa only [unit292, unit242, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1835
+    simpa [unit292, unit242, unit190] using c1835
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit191, unit190, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1832
+    simpa [unit191, unit190, unit241] using c1832
   have unit263 : (z 263 = true) := by
-    simpa only [neg13, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c343
+    simpa [neg13, unit261, unit211] using c343
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit262, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c340
+    simpa [unit211, unit262, unit210] using c340
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [neg1, unit160, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c331
+    simpa [neg1, unit160, unit211] using c331
   have unit239 : (z 239 = true) := by
-    simpa only [unit240, unit291, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1789
+    simpa [unit240, unit291, unit241] using c1789
   have unit290 : (z 290 = true) := by
-    simpa only [unit309, unit292, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1793
+    simpa [unit309, unit292, unit240] using c1793
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1776
+    simpa [unit189, unit190] using c1776
   have unit264 : (z 264 = true) := by
-    simpa only [unit262, unit309, unit263, unit210, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2863
+    simpa [unit262, unit309, unit263, unit210, unit259] using c2863
   have unit213 : (z 213 = true) := by
-    simpa only [unit212, unit263, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c390
+    simpa [unit212, unit263, unit211] using c390
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit161, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [unit161, unit160] using c376
   have unit289 : (z 289 = true) := by
-    simpa only [unit290, unit308, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1747
+    simpa [unit290, unit308, unit291] using c1747
   have unit238 : (z 238 = true) := by
-    simpa only [unit239, unit290, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1739
+    simpa [unit239, unit290, unit240] using c1739
   have unit187 : (z 187 = true) := by
-    simpa only [unit188, unit189, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1725
+    simpa [unit188, unit189] using c1725
   have unit214 : (z 214 = true) := by
-    simpa only [unit213, unit264, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c440
+    simpa [unit213, unit264, unit212] using c440
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit309, unit213, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c446
+    simpa [unit309, unit213, unit263] using c446
   have unit163 : (z 163 = true) := by
-    simpa only [unit162, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c425
+    simpa [unit162, unit161] using c425
   have unit288 : ¬ (z 288 = true) := by
-    simpa only [neg13, unit238, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1696
+    simpa [neg13, unit238, unit290] using c1696
   have unit237 : (z 237 = true) := by
-    simpa only [unit238, unit289, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1689
+    simpa [unit238, unit289, unit239] using c1689
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit188, unit187, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1682
+    simpa [unit188, unit187, unit238] using c1682
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [neg13, unit214, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c496
+    simpa [neg13, unit214, unit264] using c496
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [unit265, unit163, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c488
+    simpa [unit265, unit163, unit213] using c488
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit162, unit163, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c481
+    simpa [unit162, unit163, unit214] using c481
   have unit165 : ¬ (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c526
+    simpa [unit164, unit163] using c526
   have unit166 : (z 166 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2750
+    simpa [unit164, unit163] using c2750
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit288, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1642
+    simpa [unit288, unit289] using c1642
   have unit185 : ¬ (z 185 = true) := by
-    simpa only [unit186, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1626
+    simpa [unit186, unit187] using c1626
   have unit184 : (z 184 = true) := by
-    simpa only [unit185, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1575
+    simpa [unit185, unit186] using c1575
   have unit236 : (z 236 = true) := by
-    simpa only [unit186, unit237, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1636
+    simpa [unit186, unit237, unit238] using c1636
   have unit267 : (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c541
+    simpa [unit266, unit265] using c541
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit215, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c534
+    simpa [unit215, unit214] using c534
   have unit217 : (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c583
+    simpa [unit216, unit215] using c583
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit165, unit166, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c631
+    simpa [unit165, unit166, unit217] using c631
   have unit286 : (z 286 = true) := by
-    simpa only [unit287, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1591
+    simpa [unit287, unit288] using c1591
   have unit235 : (z 235 = true) := by
-    simpa only [unit185, unit236, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1586
+    simpa [unit185, unit236, unit237] using c1586
   have unit183 : ¬ (z 183 = true) := by
-    simpa only [unit185, unit184, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1532
+    simpa [unit185, unit184, unit235] using c1532
   have unit268 : ¬ (z 268 = true) := by
-    simpa only [unit216, unit266, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c594
+    simpa [unit216, unit266, unit267] using c594
   have unit269 : ¬ (z 269 = true) := by
-    simpa only [neg13, unit217, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c646
+    simpa [neg13, unit217, unit267] using c646
   have unit219 : (z 219 = true) := by
-    simpa only [unit167, unit218, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c687
+    simpa [unit167, unit218, unit217] using c687
   have unit168 : ¬ (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c676
+    simpa [unit167, unit166] using c676
   have unit285 : (z 285 = true) := by
-    simpa only [neg13, unit287, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1543
+    simpa [neg13, unit287, unit235] using c1543
   have unit234 : (z 234 = true) := by
-    simpa only [unit235, unit286, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1539
+    simpa [unit235, unit286, unit236] using c1539
   have unit233 : (z 233 = true) := by
-    simpa only [unit234, unit285, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1489
+    simpa [unit234, unit285, unit235] using c1489
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [unit183, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1476
+    simpa [unit183, unit184] using c1476
   have unit181 : (z 181 = true) := by
-    simpa only [unit182, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1425
+    simpa [unit182, unit183] using c1425
   have unit270 : (z 270 = true) := by
-    simpa only [unit269, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c691
+    simpa [unit269, unit268] using c691
   have unit220 : (z 220 = true) := by
-    simpa only [unit219, unit270, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c740
+    simpa [unit219, unit270, unit218] using c740
   have unit271 : (z 271 = true) := by
-    simpa only [unit309, unit269, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c743
+    simpa [unit309, unit269, unit219] using c743
   have unit169 : (z 169 = true) := by
-    simpa only [unit168, unit167, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c725
+    simpa [unit168, unit167] using c725
   have unit284 : ¬ (z 284 = true) := by
-    simpa only [unit309, unit234, unit286, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1496
+    simpa [unit309, unit234, unit286] using c1496
   have unit232 : (z 232 = true) := by
-    simpa only [unit182, unit233, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1436
+    simpa [unit182, unit233, unit234] using c1436
   have unit180 : ¬ (z 180 = true) := by
-    simpa only [unit182, unit181, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1382
+    simpa [unit182, unit181, unit232] using c1382
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit271, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c790
+    simpa [unit220, unit271, unit219] using c790
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [neg13, unit220, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c796
+    simpa [neg13, unit220, unit270] using c796
   have unit170 : ¬ (z 170 = true) := by
-    simpa only [unit168, unit169, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c781
+    simpa [unit168, unit169, unit220] using c781
   have unit171 : ¬ (z 171 = true) := by
-    simpa only [unit170, unit169, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c826
+    simpa [unit170, unit169] using c826
   have unit283 : ¬ (z 283 = true) := by
-    simpa only [unit284, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1442
+    simpa [unit284, unit285] using c1442
   have unit282 : (z 282 = true) := by
-    simpa only [neg13, unit284, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1393
+    simpa [neg13, unit284, unit232] using c1393
   have unit179 : ¬ (z 179 = true) := by
-    simpa only [unit180, unit181, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1326
+    simpa [unit180, unit181] using c1326
   have unit273 : ¬ (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c842
+    simpa [unit272, unit271] using c842
   have unit222 : (z 222 = true) := by
-    simpa only [unit170, unit221, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c837
+    simpa [unit170, unit221, unit220] using c837
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit283, unit181, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1388
+    simpa [unit283, unit181, unit233] using c1388
   have unit178 : (z 178 = true) := by
-    simpa only [unit179, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1275
+    simpa [unit179, unit180] using c1275
   have unit274 : (z 274 = true) := by
-    simpa only [unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c891
+    simpa [unit273, unit272] using c891
   have unit223 : (z 223 = true) := by
-    simpa only [unit171, unit222, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c887
+    simpa [unit171, unit222, unit221] using c887
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit231, unit283, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1345
+    simpa [unit231, unit283, unit282] using c1345
   have unit230 : ¬ (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1334
+    simpa [unit231, unit232] using c1334
   have unit275 : (z 275 = true) := by
-    simpa only [neg13, unit273, unit223, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c943
+    simpa [neg13, unit273, unit223] using c943
   have unit280 : ¬ (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1292
+    simpa [unit281, unit282] using c1292
   have unit276 : (z 276 = true) := by
-    simpa only [unit275, unit308, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c998
+    simpa [unit275, unit308, unit274] using c998
   have unit228 : (z 228 = true) := by
-    simpa only [unit280, unit230, unit178, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1235
+    simpa [unit280, unit230, unit178] using c1235
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit231, unit232, unit276, unit282, unit283, neg13, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3257
+    simpa [unit231, unit232, unit276, unit282, unit283, neg13] using c3257
   have unit278 : (z 278 = true) := by
-    simpa only [unit309, unit280, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1193
-  simpa only [unit277, unit276, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1092
+    simpa [unit309, unit280, unit228] using c1193
+  simpa [unit277, unit276, unit278] using c1092
 
 theorem derive51_3301 (z : ℕ → Bool)
     (c3298 : (z 247 = true) ∨ (z 307 = true))
@@ -5527,88 +5527,88 @@ theorem derive51_3301 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit247 : (z 247 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg3] using c3298
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [unit247, neg2] using c2184
   have unit250 : (z 250 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg3] using c3290
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2334
+    simpa [unit250, neg0] using c2334
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3299
+    simpa [neg0, neg1, neg2, neg3] using c3299
   have unit199 : (z 199 = true) := by
-    simpa only [neg1, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2275
+    simpa [neg1, unit200] using c2275
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2326
+    simpa [unit200, unit199] using c2326
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [neg1, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2226
+    simpa [neg1, unit199] using c2226
   have unit301 : (z 301 = true) := by
-    simpa only [unit199, neg2, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2288
+    simpa [unit199, neg2, unit251] using c2288
   have unit202 : (z 202 = true) := by
-    simpa only [unit201, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit201, unit200] using c2375
   have unit253 : (z 253 = true) := by
-    simpa only [unit201, neg0, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2387
+    simpa [unit201, neg0, unit251] using c2387
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, neg1] using c2175
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit309, neg2, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2246
+    simpa [unit309, neg2, unit301] using c2246
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit201, unit202, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2431
+    simpa [unit201, unit202, unit253] using c2431
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit197, unit196, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2132
+    simpa [unit197, unit196, unit247] using c2132
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, unit202] using c2476
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit195, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2076
+    simpa [unit195, unit196] using c2076
   have unit205 : (z 205 = true) := by
-    simpa only [unit253, unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3155
+    simpa [unit253, unit204, unit203] using c3155
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [unit204, unit203] using c2525
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit204, unit154, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c27
+    simpa [unit204, unit154, unit205] using c27
   have unit156 : ¬ (z 156 = true) := by
-    simpa only [unit155, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c74
+    simpa [unit155, unit154] using c74
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c125
+    simpa [unit156, unit155] using c125
   have unit158 : ¬ (z 158 = true) := by
-    simpa only [unit156, unit155, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3167
+    simpa [unit156, unit155, unit208] using c3167
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit158, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c226
+    simpa [unit158, unit157] using c226
   have unit300 : (z 300 = true) := by
-    simpa only [unit159, unit158, unit154, unit205, unit194, unit195, unit299, unit253, unit202, unit301, neg0, unit248, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3300
+    simpa [unit159, unit158, unit154, unit205, unit194, unit195, unit299, unit253, unit202, unit301, neg0, unit248, neg3] using c3300
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [neg3, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg3, unit250, unit300] using c2296
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, neg0] using c2393
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2342
+    simpa [unit302, unit301] using c2342
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit304, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2440
+    simpa [unit253, unit304, neg0] using c2440
   have unit305 : (z 305 = true) := by
-    simpa only [neg3, unit303, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2443
+    simpa [neg3, unit303, unit253] using c2443
   have unit255 : (z 255 = true) := by
-    simpa only [unit203, unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2487
+    simpa [unit203, unit254, unit253] using c2487
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit308, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2498
+    simpa [unit305, unit308, unit304] using c2498
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit309, unit255, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2546
+    simpa [unit309, unit255, unit305] using c2546
   have unit206 : ¬ (z 206 = true) := by
-    simpa only [unit256, unit154, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c34
+    simpa [unit256, unit154, unit255] using c34
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg3, unit205, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg3, unit205, unit306] using c42
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit207 : ¬ (z 207 = true) := by
-    simpa only [unit206, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c82
+    simpa [unit206, unit205] using c82
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
-  simpa only [unit207, unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257] using c2693
+  simpa [unit207, unit257, unit258, unit259] using c144
 
 theorem derive51_3302 (z : ℕ → Bool)
     (c3301 : ¬ (z 252 = true) ∨ (z 198 = true) ∨ ¬ (z 249 = true) ∨ (z 307 = true))
@@ -5639,50 +5639,50 @@ theorem derive51_3302 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3301
+    simpa [neg1, neg2, neg3] using c3301
   have unit250 : (z 250 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg3] using c3290
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg0, unit252, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2337
+    simpa [neg0, unit252, unit250] using c2337
   have unit199 : (z 199 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2275
+    simpa [neg1, neg0] using c2275
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit251, unit250, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2290
+    simpa [unit251, unit250, neg2] using c2290
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [neg0, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2326
+    simpa [neg0, unit199] using c2326
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3115
+    simpa [unit301, unit308] using c3115
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit202 : (z 202 = true) := by
-    simpa only [unit201, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit201, neg0] using c2375
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg3, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg3, unit253, unit303] using c2446
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit252, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [unit252, unit302, unit303] using c2394
   have unit254 : (z 254 = true) := by
-    simpa only [unit304, unit252, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2435
+    simpa [unit304, unit252, unit202] using c2435
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit201, unit202, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2431
+    simpa [unit201, unit202, unit253] using c2431
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit255 : (z 255 = true) := by
-    simpa only [unit203, unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2487
+    simpa [unit203, unit254, unit253] using c2487
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, unit202] using c2476
   have unit205 : (z 205 = true) := by
-    simpa only [unit204, unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2537
+    simpa [unit204, unit255, unit254] using c2537
   have unit256 : (z 256 = true) := by
-    simpa only [unit309, unit305, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2543
+    simpa [unit309, unit305, unit255] using c2543
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg3, unit205, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
-  simpa only [unit257, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [neg3, unit205, unit306] using c42
+  simpa [unit257, unit256] using c3112
 
 theorem derive51_3303 (z : ℕ → Bool)
     (c3298 : (z 247 = true) ∨ (z 307 = true))
@@ -5709,42 +5709,42 @@ theorem derive51_3303 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit247 : (z 247 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg2] using c3298
   have unit250 : (z 250 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg2] using c3290
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3301
+    simpa [neg0, neg1, neg2] using c3301
   have unit200 : (z 200 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3302
+    simpa [neg0, neg1, neg2] using c3302
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [neg0, unit250, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2281
+    simpa [neg0, unit250, unit200] using c2281
   have unit251 : (z 251 = true) := by
-    simpa only [unit199, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2287
+    simpa [unit199, unit250, neg1] using c2287
   have unit197 : (z 197 = true) := by
-    simpa only [neg0, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2225
+    simpa [neg0, unit199] using c2225
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, unit251, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit252, unit251, unit250] using c2340
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, unit251] using c2384
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit199, unit200, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2331
+    simpa [unit199, unit200, unit251] using c2331
   have unit299 : (z 299 = true) := by
-    simpa only [unit197, unit247, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2188
+    simpa [unit197, unit247, neg1] using c2188
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg2, unit302, unit250] using c2293
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit201, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2376
+    simpa [unit201, unit200] using c2376
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit309, neg1, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2246
+    simpa [unit309, neg1, unit299] using c2246
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
-  simpa only [unit202, unit201, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2425
+    simpa [unit301, unit254, unit253, unit300, neg2] using c3149
+  simpa [unit202, unit201, unit203] using c2425
 
 theorem derive51_3304 (z : ℕ → Bool)
     (c3165 : (z 208 = true) ∨ (z 307 = true))
@@ -5769,38 +5769,38 @@ theorem derive51_3304 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit208 : (z 208 = true) := by
-    simpa only [neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg6] using c3165
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg0, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2376
+    simpa [neg0, neg4] using c2376
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2425
+    simpa [unit202, neg0] using c2425
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit202, neg5, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2436
+    simpa [unit202, neg5, neg3] using c2436
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [neg2, unit203, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2488
+    simpa [neg2, unit203, neg3] using c2488
   have unit205 : (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit254] using c2533
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, neg2, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, neg2, neg1] using c2544
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg6, unit205, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg6, unit205, neg1] using c42
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, unit259] using c2745
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg6, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg6, unit208, unit258] using c196
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit261 : (z 261 = true) := by
-    simpa only [unit203, unit260, unit209, unit208, unit207, unit205, unit255, unit202, unit206, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2967
-  simpa only [unit260, unit259, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit203, unit260, unit209, unit208, unit207, unit205, unit255, unit202, unit206, unit218] using c2967
+  simpa [unit260, unit259, unit261] using c242
 
 theorem derive51_3305 (z : ℕ → Bool)
     (c2491 : (z 305 = true) ∨ (z 304 = true) ∨ (z 306 = true))
@@ -5828,44 +5828,44 @@ theorem derive51_3305 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit306 : (z 306 = true) := by
-    simpa only [neg2, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [neg2, neg4] using c2491
   have unit201 : (z 201 = true) := by
-    simpa only [unit306, neg2, neg3, neg5, neg6, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3304
+    simpa [unit306, neg2, neg3, neg5, neg6, neg7] using c3304
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [neg0, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2484
+    simpa [neg0, neg3] using c2484
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg4, neg6, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2435
+    simpa [neg4, neg6, neg0] using c2435
   have unit205 : (z 205 = true) := by
-    simpa only [unit255, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, neg0] using c2533
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, neg2, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, neg2, unit306] using c2544
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [unit202, unit201] using c2426
   have unit150 : (z 150 = true) := by
-    simpa only [unit202, unit201, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2379
+    simpa [unit202, unit201, neg5] using c2379
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg7, unit205, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg7, unit205, unit306] using c42
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, unit202] using c2475
   have unit151 : ¬ (z 151 = true) := by
-    simpa only [neg1, unit150, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2373
+    simpa [neg1, unit150, unit201] using c2373
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit151, unit150, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2418
+    simpa [unit151, unit150] using c2418
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit207 : (z 207 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
+    simpa [unit257, unit258, unit259] using c144
   have unit153 : (z 153 = true) := by
-    simpa only [unit152, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2467
+    simpa [unit152, unit151] using c2467
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit257, unit205, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c86
+    simpa [unit257, unit205, unit207] using c86
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit152, unit153, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2523
+    simpa [unit152, unit153, unit204] using c2523
   have unit154 : (z 154 = true) := by
-    simpa only [unit255, unit203, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2527
-  simpa only [unit103, unit155, unit154, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c25
+    simpa [unit255, unit203, unit153] using c2527
+  simpa [unit103, unit155, unit154, unit204] using c25
 
 theorem derive51_3306 (z : ℕ → Bool)
     (c3290 : (z 250 = true) ∨ (z 307 = true))
@@ -5909,76 +5909,76 @@ theorem derive51_3306 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit250 : (z 250 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg3] using c3290
   have unit247 : (z 247 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg3] using c3298
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [unit247, neg2] using c2184
   have unit198 : (z 198 = true) := by
-    simpa only [neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3303
+    simpa [neg2, neg3] using c3303
   have unit300 : (z 300 = true) := by
-    simpa only [unit198, unit248, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2238
+    simpa [unit198, unit248, unit250] using c2238
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [neg3, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg3, unit250, unit300] using c2296
   have unit208 : (z 208 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg3] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg3] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg3, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg3, unit308] using c46
   have unit199 : (z 199 = true) := by
-    simpa only [unit198, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2276
+    simpa [unit198, neg0] using c2276
   have unit197 : (z 197 = true) := by
-    simpa only [unit198, neg2, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2231
+    simpa [unit198, neg2, unit199] using c2231
   have unit299 : (z 299 = true) := by
-    simpa only [unit197, unit247, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2188
+    simpa [unit197, unit247, neg2] using c2188
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit309, neg2, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2246
+    simpa [unit309, neg2, unit299] using c2246
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [unit301, unit199, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2288
+    simpa [unit301, unit199, neg2] using c2288
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [neg1, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [neg1, unit302, unit303] using c2394
   have unit253 : (z 253 = true) := by
-    simpa only [neg1, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [neg1, unit251] using c2383
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit201 : (z 201 = true) := by
-    simpa only [unit306, unit305, unit253, neg0, neg1, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3304
+    simpa [unit306, unit305, unit253, neg0, neg1, neg3] using c3304
   have unit149 : ¬ (z 149 = true) := by
-    simpa only [unit251, unit199, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2330
+    simpa [unit251, unit199, unit201] using c2330
   have unit254 : (z 254 = true) := by
-    simpa only [unit149, unit305, unit253, unit304, neg0, neg1, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3305
+    simpa [unit149, unit305, unit253, unit304, neg0, neg1, neg3] using c3305
   have unit202 : (z 202 = true) := by
-    simpa only [neg1, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2436
+    simpa [neg1, unit253, unit254] using c2436
   have unit150 : ¬ (z 150 = true) := by
-    simpa only [neg1, neg0, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2380
+    simpa [neg1, neg0, unit202] using c2380
   have unit203 : (z 203 = true) := by
-    simpa only [unit202, unit253, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2432
+    simpa [unit202, unit253, unit201] using c2432
   have unit151 : (z 151 = true) := by
-    simpa only [unit150, unit149, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2367
+    simpa [unit150, unit149] using c2367
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit305, unit203, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2488
+    simpa [unit305, unit203, unit253] using c2488
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, unit201, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2732
+    simpa [unit203, unit201, unit254] using c2732
   have unit152 : ¬ (z 152 = true) := by
-    simpa only [unit150, unit151, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2423
+    simpa [unit150, unit151, unit202] using c2423
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit153 : ¬ (z 153 = true) := by
-    simpa only [unit152, unit151, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2468
+    simpa [unit152, unit151] using c2468
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit103 : (z 103 = true) := by
-    simpa only [unit153, unit152, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2517
+    simpa [unit153, unit152] using c2517
   have unit207 : (z 207 = true) := by
-    simpa only [unit206, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit206, unit208] using c134
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit205, unit103, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
-  simpa only [unit155, unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit103, unit204] using c26
+  simpa [unit155, unit205, unit206, unit207] using c84
 
 theorem derive51_3307 (z : ℕ → Bool)
     (c3303 : (z 198 = true) ∨ ¬ (z 249 = true) ∨ (z 307 = true))
@@ -5992,16 +5992,16 @@ theorem derive51_3307 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit198 : (z 198 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3303
+    simpa [neg1, neg2] using c3303
   have unit250 : (z 250 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg2] using c3290
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3306
+    simpa [neg0, neg1, neg2] using c3306
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [unit200, neg0, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2337
+    simpa [unit200, neg0, unit250] using c2337
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit200, unit250, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
-  simpa only [unit199, unit251, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2287
+    simpa [unit200, unit250, unit198] using c2282
+  simpa [unit199, unit251, unit250, neg1] using c2287
 
 theorem derive51_3308 (z : ℕ → Bool)
     (c3307 : (z 252 = true) ∨ ¬ (z 249 = true) ∨ (z 307 = true))
@@ -6033,52 +6033,52 @@ theorem derive51_3308 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit252 : (z 252 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3307
+    simpa [neg1, neg2] using c3307
   have unit250 : (z 250 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg2] using c3290
   have unit247 : (z 247 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg2] using c3298
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [unit247, neg1] using c2184
   have unit198 : (z 198 = true) := by
-    simpa only [neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3303
+    simpa [neg1, neg2] using c3303
   have unit300 : (z 300 = true) := by
-    simpa only [unit198, unit248, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2238
+    simpa [unit198, unit248, unit250] using c2238
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [neg2, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg2, unit250, unit300] using c2296
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, unit250, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [unit302, unit250, unit252] using c2338
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit200, unit250, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
+    simpa [unit200, unit250, unit198] using c2282
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit199] using c2325
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit200, unit201, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2381
+    simpa [unit200, unit201, unit252] using c2381
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [unit202, unit201] using c2426
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, unit202] using c2475
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, unit252] using c2393
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2334
+    simpa [unit250, unit252] using c2334
   have unit303 : (z 303 = true) := by
-    simpa only [unit201, unit251, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2388
+    simpa [unit201, unit251, neg0] using c2388
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg2, neg0, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg2, neg0, unit303] using c2446
   have unit254 : (z 254 = true) := by
-    simpa only [neg0, unit304, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2440
+    simpa [neg0, unit304, unit252] using c2440
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit304] using c2492
   have unit256 : (z 256 = true) := by
-    simpa only [unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2541
+    simpa [unit306, unit305] using c2541
   have unit205 : (z 205 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3107
-  simpa only [unit306, unit204, unit254, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2538
+    simpa [unit256, unit306] using c3107
+  simpa [unit306, unit204, unit254, unit205] using c2538
 
 theorem derive51_3309 (z : ℕ → Bool)
     (c3298 : (z 247 = true) ∨ (z 307 = true))
@@ -6232,296 +6232,296 @@ theorem derive51_3309 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit247 : (z 247 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg1] using c3298
   have unit250 : (z 250 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg1] using c3290
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg1] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit248 : (z 248 = true) := by
-    simpa only [unit247, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2184
+    simpa [unit247, neg0] using c2184
   have unit198 : (z 198 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3303
+    simpa [neg0, neg1] using c3303
   have unit300 : (z 300 = true) := by
-    simpa only [unit198, unit248, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2238
+    simpa [unit198, unit248, unit250] using c2238
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [neg1, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2296
+    simpa [neg1, unit250, unit300] using c2296
   have unit252 : (z 252 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3307
+    simpa [neg0, neg1] using c3307
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2334
+    simpa [unit250, unit252] using c2334
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, unit250, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [unit302, unit250, unit252] using c2338
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, unit252] using c2393
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit200, unit250, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
+    simpa [unit200, unit250, unit198] using c2282
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit199, unit198, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2232
+    simpa [unit199, unit198, neg0] using c2232
   have unit201 : (z 201 = true) := by
-    simpa only [unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2325
+    simpa [unit200, unit199] using c2325
   have unit196 : ¬ (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2176
+    simpa [unit197, unit198] using c2176
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit200, unit201, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2381
+    simpa [unit200, unit201, unit252] using c2381
   have unit246 : (z 246 = true) := by
-    simpa only [unit196, unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2136
+    simpa [unit196, unit247, unit248] using c2136
   have unit195 : (z 195 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2125
+    simpa [unit196, unit197] using c2125
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit202, unit201, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2426
+    simpa [unit202, unit201] using c2426
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit196, unit195, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2082
+    simpa [unit196, unit195, unit246] using c2082
   have unit204 : (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, unit202] using c2475
   have unit193 : ¬ (z 193 = true) := by
-    simpa only [unit194, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2026
+    simpa [unit194, unit195] using c2026
   have unit192 : (z 192 = true) := by
-    simpa only [unit193, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1975
+    simpa [unit193, unit194] using c1975
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3308
+    simpa [neg0, neg1] using c3308
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2434
+    simpa [unit253, unit252] using c2434
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [unit253, unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [unit253, unit252, unit251] using c2390
   have unit255 : (z 255 = true) := by
-    simpa only [unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2483
+    simpa [unit254, unit253] using c2483
   have unit301 : (z 301 = true) := by
-    simpa only [unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit303] using c2341
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit253, unit303, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2444
+    simpa [unit253, unit303, unit304] using c2444
   have unit205 : (z 205 = true) := by
-    simpa only [unit304, unit303, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3110
+    simpa [unit304, unit303, neg1] using c3110
   have unit256 : (z 256 = true) := by
-    simpa only [unit309, unit305, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2543
+    simpa [unit309, unit305, unit255] using c2543
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit256, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c36
+    simpa [unit205, unit256, unit255] using c36
   have unit154 : ¬ (z 154 = true) := by
-    simpa only [unit203, unit204, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2531
+    simpa [unit203, unit204, unit255] using c2531
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit309, neg0, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2246
+    simpa [unit309, neg0, unit301] using c2246
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit256] using c2558
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, unit308, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
+    simpa [unit257, unit308, unit256] using c96
   have unit207 : (z 207 = true) := by
-    simpa only [unit206, unit257, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c88
+    simpa [unit206, unit257, unit205] using c88
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit154, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [unit154, unit204] using c22
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c73
+    simpa [unit155, unit154] using c73
   have unit297 : (z 297 = true) := by
-    simpa only [neg1, unit299, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2143
+    simpa [neg1, unit299, unit247] using c2143
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg1, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg1, unit208, unit258] using c196
   have unit157 : ¬ (z 157 = true) := by
-    simpa only [unit155, unit156, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c131
+    simpa [unit155, unit156, unit207] using c131
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit297, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2089
+    simpa [unit246, unit297, unit247] using c2089
   have unit296 : (z 296 = true) := by
-    simpa only [unit309, unit298, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2093
+    simpa [unit309, unit298, unit246] using c2093
   have unit261 : (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c241
+    simpa [unit260, unit259] using c241
   have unit209 : (z 209 = true) := by
-    simpa only [unit157, unit208, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c187
+    simpa [unit157, unit208, unit207] using c187
   have unit158 : ¬ (z 158 = true) := by
-    simpa only [unit157, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c176
+    simpa [unit157, unit156] using c176
   have unit159 : (z 159 = true) := by
-    simpa only [unit157, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2896
+    simpa [unit157, unit156] using c2896
   have unit244 : (z 244 = true) := by
-    simpa only [unit245, unit296, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2039
+    simpa [unit245, unit296, unit246] using c2039
   have unit295 : (z 295 = true) := by
-    simpa only [unit296, unit308, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2047
+    simpa [unit296, unit308, unit297] using c2047
   have unit210 : (z 210 = true) := by
-    simpa only [unit158, unit209, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c237
+    simpa [unit158, unit209, unit208] using c237
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit158, unit159, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c281
+    simpa [unit158, unit159, unit210] using c281
   have unit294 : ¬ (z 294 = true) := by
-    simpa only [neg1, unit244, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1996
+    simpa [neg1, unit244, unit296] using c1996
   have unit243 : (z 243 = true) := by
-    simpa only [unit193, unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1986
+    simpa [unit193, unit244, unit245] using c1986
   have unit211 : (z 211 = true) := by
-    simpa only [unit210, unit261, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c290
+    simpa [unit210, unit261, unit209] using c290
   have unit262 : (z 262 = true) := by
-    simpa only [unit309, unit260, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c293
+    simpa [unit309, unit260, unit210] using c293
   have unit162 : (z 162 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit159] using c2859
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit160, unit159] using c326
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit294, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1942
+    simpa [unit294, unit295] using c1942
   have unit242 : ¬ (z 242 = true) := by
-    simpa only [unit294, unit192, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1938
+    simpa [unit294, unit192, unit244] using c1938
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit193, unit192, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1932
+    simpa [unit193, unit192, unit243] using c1932
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [neg1, unit211, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c346
+    simpa [neg1, unit211, unit261] using c346
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit262, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c340
+    simpa [unit211, unit262, unit210] using c340
   have unit218 : (z 218 = true) := by
-    simpa only [unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2895
+    simpa [unit262] using c2895
   have unit213 : (z 213 = true) := by
-    simpa only [unit161, unit212, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c387
+    simpa [unit161, unit212, unit211] using c387
   have unit292 : (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1891
+    simpa [unit293, unit294] using c1891
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit242, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1884
+    simpa [unit242, unit243] using c1884
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit191, unit244, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3032
+    simpa [unit191, unit244, unit195] using c3032
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit265 : (z 265 = true) := by
-    simpa only [unit309, unit263, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c443
+    simpa [unit309, unit263, unit213] using c443
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit161, unit162, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c431
+    simpa [unit161, unit162, unit213] using c431
   have unit240 : (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1833
+    simpa [unit241, unit242] using c1833
   have unit291 : ¬ (z 291 = true) := by
-    simpa only [unit241, unit293, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1845
+    simpa [unit241, unit293, unit292] using c1845
   have unit189 : (z 189 = true) := by
-    simpa only [unit190, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1825
+    simpa [unit190, unit191] using c1825
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit163, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c476
+    simpa [unit163, unit162] using c476
   have unit165 : (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c525
+    simpa [unit164, unit163] using c525
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit309, unit240, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1796
+    simpa [unit309, unit240, unit292] using c1796
   have unit239 : (z 239 = true) := by
-    simpa only [unit291, unit241, unit189, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1785
+    simpa [unit291, unit241, unit189] using c1785
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit190, unit189, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1782
+    simpa [unit190, unit189, unit240] using c1782
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c484
+    simpa [unit214, unit213] using c484
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
+    simpa [unit214, unit264, unit265] using c494
   have unit289 : (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1741
+    simpa [unit290, unit291] using c1741
   have unit237 : (z 237 = true) := by
-    simpa only [unit189, unit190, unit240, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2814
+    simpa [unit189, unit190, unit240, unit239] using c2814
   have unit238 : (z 238 = true) := by
-    simpa only [unit188, unit239, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1736
+    simpa [unit188, unit239, unit240] using c1736
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit188, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3028
+    simpa [unit188, unit190] using c3028
   have unit216 : (z 216 = true) := by
-    simpa only [unit215, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c533
+    simpa [unit215, unit214] using c533
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit309, unit237, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1646
+    simpa [unit309, unit237, unit289] using c1646
   have unit288 : (z 288 = true) := by
-    simpa only [neg1, unit290, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1693
+    simpa [neg1, unit290, unit238] using c1693
   have unit186 : (z 186 = true) := by
-    simpa only [unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1675
+    simpa [unit187, unit188] using c1675
   have unit217 : (z 217 = true) := by
-    simpa only [unit216, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c634
+    simpa [unit216, unit218] using c634
   have unit166 : ¬ (z 166 = true) := by
-    simpa only [unit164, unit165, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c581
+    simpa [unit164, unit165, unit216] using c581
   have unit286 : ¬ (z 286 = true) := by
-    simpa only [unit287, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1592
+    simpa [unit287, unit288] using c1592
   have unit285 : (z 285 = true) := by
-    simpa only [unit286, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [unit286, unit287] using c1541
   have unit236 : (z 236 = true) := by
-    simpa only [unit237, unit288, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1639
+    simpa [unit237, unit288, unit238] using c1639
   have unit185 : ¬ (z 185 = true) := by
-    simpa only [unit187, unit186, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1632
+    simpa [unit187, unit186, unit237] using c1632
   have unit184 : ¬ (z 184 = true) := by
-    simpa only [unit185, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1576
+    simpa [unit185, unit186] using c1576
   have unit269 : (z 269 = true) := by
-    simpa only [neg1, unit267, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c643
+    simpa [neg1, unit267, unit217] using c643
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit166, unit165, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c626
+    simpa [unit166, unit165] using c626
   have unit235 : (z 235 = true) := by
-    simpa only [unit185, unit236, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1586
+    simpa [unit185, unit236, unit237] using c1586
   have unit183 : (z 183 = true) := by
-    simpa only [unit184, unit185, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1525
+    simpa [unit184, unit185] using c1525
   have unit219 : (z 219 = true) := by
-    simpa only [unit218, unit269, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c690
+    simpa [unit218, unit269, unit217] using c690
   have unit270 : (z 270 = true) := by
-    simpa only [unit269, unit308, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c698
+    simpa [unit269, unit308, unit268] using c698
   have unit168 : (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c675
+    simpa [unit167, unit166] using c675
   have unit234 : (z 234 = true) := by
-    simpa only [unit184, unit235, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1536
+    simpa [unit184, unit235, unit236] using c1536
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [unit184, unit183, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1482
+    simpa [unit184, unit183, unit234] using c1482
   have unit220 : (z 220 = true) := by
-    simpa only [unit219, unit270, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c740
+    simpa [unit219, unit270, unit218] using c740
   have unit271 : ¬ (z 271 = true) := by
-    simpa only [unit309, unit219, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c746
+    simpa [unit309, unit219, unit269] using c746
   have unit169 : ¬ (z 169 = true) := by
-    simpa only [unit167, unit168, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c731
+    simpa [unit167, unit168, unit219] using c731
   have unit284 : (z 284 = true) := by
-    simpa only [unit309, unit286, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, unit286, unit234] using c1493
   have unit233 : (z 233 = true) := by
-    simpa only [unit234, unit285, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1489
+    simpa [unit234, unit285, unit235] using c1489
   have unit232 : (z 232 = true) := by
-    simpa only [unit182, unit233, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1436
+    simpa [unit182, unit233, unit234] using c1436
   have unit181 : ¬ (z 181 = true) := by
-    simpa only [unit182, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1426
+    simpa [unit182, unit183] using c1426
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [neg1, unit220, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c796
+    simpa [neg1, unit220, unit270] using c796
   have unit221 : (z 221 = true) := by
-    simpa only [unit169, unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c787
+    simpa [unit169, unit220, unit219] using c787
   have unit170 : ¬ (z 170 = true) := by
-    simpa only [unit169, unit168, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c776
+    simpa [unit169, unit168] using c776
   have unit283 : (z 283 = true) := by
-    simpa only [unit284, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [unit284, unit308, unit285] using c1447
   have unit282 : ¬ (z 282 = true) := by
-    simpa only [neg1, unit232, unit284, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1396
+    simpa [neg1, unit232, unit284] using c1396
   have unit231 : (z 231 = true) := by
-    simpa only [unit181, unit232, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1386
+    simpa [unit181, unit232, unit233] using c1386
   have unit180 : (z 180 = true) := by
-    simpa only [unit181, unit182, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1375
+    simpa [unit181, unit182] using c1375
   have unit273 : (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c841
+    simpa [unit272, unit271] using c841
   have unit222 : (z 222 = true) := by
-    simpa only [unit170, unit221, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c837
+    simpa [unit170, unit221, unit220] using c837
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit282, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1342
+    simpa [unit282, unit283] using c1342
   have unit230 : ¬ (z 230 = true) := by
-    simpa only [unit282, unit180, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1338
+    simpa [unit282, unit180, unit232] using c1338
   have unit179 : ¬ (z 179 = true) := by
-    simpa only [unit181, unit180, unit231, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1332
+    simpa [unit181, unit180, unit231] using c1332
   have unit274 : (z 274 = true) := by
-    simpa only [unit309, unit272, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c893
+    simpa [unit309, unit272, unit222] using c893
   have unit223 : (z 223 = true) := by
-    simpa only [unit222, unit273, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c890
+    simpa [unit222, unit273, unit221] using c890
   have unit280 : (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1291
+    simpa [unit281, unit282] using c1291
   have unit229 : ¬ (z 229 = true) := by
-    simpa only [unit230, unit231, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1284
+    simpa [unit230, unit231] using c1284
   have unit228 : (z 228 = true) := by
-    simpa only [unit229, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1233
+    simpa [unit229, unit230] using c1233
   have unit178 : ¬ (z 178 = true) := by
-    simpa only [unit179, unit180, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1276
+    simpa [unit179, unit180] using c1276
   have unit177 : (z 177 = true) := by
-    simpa only [unit178, unit179, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1225
+    simpa [unit178, unit179] using c1225
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [neg1, unit223, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c946
+    simpa [neg1, unit223, unit273] using c946
   have unit279 : ¬ (z 279 = true) := by
-    simpa only [unit229, unit281, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1245
+    simpa [unit229, unit281, unit280] using c1245
   have unit278 : ¬ (z 278 = true) := by
-    simpa only [unit309, unit228, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1196
+    simpa [unit309, unit228, unit280] using c1196
   have unit227 : (z 227 = true) := by
-    simpa only [unit279, unit229, unit177, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1185
+    simpa [unit279, unit229, unit177] using c1185
   have unit176 : ¬ (z 176 = true) := by
-    simpa only [unit178, unit177, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1182
+    simpa [unit178, unit177, unit228] using c1182
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit275, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c992
+    simpa [unit275, unit274] using c992
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [neg1, unit276, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1093
-  simpa only [unit176, unit226, unit227, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1136
+    simpa [neg1, unit276, unit278] using c1093
+  simpa [unit176, unit226, unit227, unit228] using c1136
 
 theorem derive51_3310 (z : ℕ → Bool)
     (c3290 : (z 250 = true) ∨ (z 307 = true))
@@ -6673,292 +6673,292 @@ theorem derive51_3310 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit250 : (z 250 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg1] using c3290
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3309
+    simpa [neg1] using c3309
   have unit248 : ¬ (z 248 = true) := by
-    simpa only [unit249, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2234
+    simpa [unit249, unit250] using c2234
   have unit247 : (z 247 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3298
+    simpa [neg1] using c3298
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg1] using c3165
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit251 : (z 251 = true) := by
-    simpa only [unit250, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2334
+    simpa [unit250, neg0] using c2334
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit250, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2289
+    simpa [unit249, unit250, unit251] using c2289
   have unit199 : (z 199 = true) := by
-    simpa only [unit249, unit250, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2286
+    simpa [unit249, unit250, unit251] using c2286
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit301, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3115
+    simpa [unit301, unit308] using c3115
   have unit300 : (z 300 = true) := by
-    simpa only [unit301, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3116
+    simpa [unit301, unit308] using c3116
   have unit299 : ¬ (z 299 = true) := by
-    simpa only [unit249, unit301, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2245
+    simpa [unit249, unit301, unit300] using c2245
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit200 : ¬ (z 200 = true) := by
-    simpa only [unit302, unit250, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2338
+    simpa [unit302, unit250, neg0] using c2338
   have unit304 : (z 304 = true) := by
-    simpa only [unit309, unit302, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2393
+    simpa [unit309, unit302, neg0] using c2393
   have unit297 : (z 297 = true) := by
-    simpa only [neg1, unit299, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2143
+    simpa [neg1, unit299, unit247] using c2143
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit299, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2192
+    simpa [unit299, unit300] using c2192
   have unit253 : (z 253 = true) := by
-    simpa only [neg0, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2390
+    simpa [neg0, unit303, unit251] using c2390
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit200, unit199, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2282
+    simpa [unit200, unit199, unit250] using c2282
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [unit200, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2326
+    simpa [unit200, unit199] using c2326
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg1, unit253, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2446
+    simpa [neg1, unit253, unit303] using c2446
   have unit197 : ¬ (z 197 = true) := by
-    simpa only [unit198, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2226
+    simpa [unit198, unit199] using c2226
   have unit202 : (z 202 = true) := by
-    simpa only [unit201, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit201, unit200] using c2375
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit304] using c2492
   have unit256 : (z 256 = true) := by
-    simpa only [unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2541
+    simpa [unit306, unit305] using c2541
   have unit196 : (z 196 = true) := by
-    simpa only [unit197, unit198, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2175
+    simpa [unit197, unit198] using c2175
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit201, unit202, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2431
+    simpa [unit201, unit202, unit253] using c2431
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit306, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2561
+    simpa [unit306, unit308] using c2561
   have unit205 : (z 205 = true) := by
-    simpa only [unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3107
+    simpa [unit256, unit306] using c3107
   have unit257 : (z 257 = true) := by
-    simpa only [neg1, unit306, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c39
+    simpa [neg1, unit306, unit205] using c39
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, unit308, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
+    simpa [unit257, unit308, unit256] using c96
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit197, unit196, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2132
+    simpa [unit197, unit196, unit247] using c2132
   have unit246 : (z 246 = true) := by
-    simpa only [unit298, unit248, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2135
+    simpa [unit298, unit248, unit196] using c2135
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [unit203, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2476
+    simpa [unit203, unit202] using c2476
   have unit207 : (z 207 = true) := by
-    simpa only [unit259, unit258, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
+    simpa [unit259, unit258, unit257] using c145
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg1, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg1, unit208, unit258] using c196
   have unit194 : ¬ (z 194 = true) := by
-    simpa only [unit195, unit196, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2076
+    simpa [unit195, unit196] using c2076
   have unit193 : (z 193 = true) := by
-    simpa only [unit194, unit195, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2025
+    simpa [unit194, unit195] using c2025
   have unit245 : (z 245 = true) := by
-    simpa only [unit195, unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2086
+    simpa [unit195, unit246, unit247] using c2086
   have unit296 : (z 296 = true) := by
-    simpa only [unit309, unit298, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2093
+    simpa [unit309, unit298, unit246] using c2093
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [unit204, unit203] using c2525
   have unit261 : (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c241
+    simpa [unit260, unit259] using c241
   have unit244 : (z 244 = true) := by
-    simpa only [unit245, unit296, unit246, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2039
+    simpa [unit245, unit296, unit246] using c2039
   have unit295 : (z 295 = true) := by
-    simpa only [unit296, unit308, unit297, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2047
+    simpa [unit296, unit308, unit297] using c2047
   have unit155 : ¬ (z 155 = true) := by
-    simpa only [unit204, unit154, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c27
+    simpa [unit204, unit154, unit205] using c27
   have unit156 : ¬ (z 156 = true) := by
-    simpa only [unit155, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c74
+    simpa [unit155, unit154] using c74
   have unit294 : ¬ (z 294 = true) := by
-    simpa only [neg1, unit244, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1996
+    simpa [neg1, unit244, unit296] using c1996
   have unit243 : (z 243 = true) := by
-    simpa only [unit244, unit295, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1989
+    simpa [unit244, unit295, unit245] using c1989
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit194, unit193, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1982
+    simpa [unit194, unit193, unit244] using c1982
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c125
+    simpa [unit156, unit155] using c125
   have unit158 : ¬ (z 158 = true) := by
-    simpa only [unit156, unit155, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3167
+    simpa [unit156, unit155, unit208] using c3167
   have unit293 : ¬ (z 293 = true) := by
-    simpa only [unit294, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1942
+    simpa [unit294, unit295] using c1942
   have unit191 : ¬ (z 191 = true) := by
-    simpa only [unit192, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1926
+    simpa [unit192, unit193] using c1926
   have unit242 : (z 242 = true) := by
-    simpa only [unit192, unit243, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1936
+    simpa [unit192, unit243, unit244] using c1936
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit158, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c226
+    simpa [unit158, unit157] using c226
   have unit209 : ¬ (z 209 = true) := by
-    simpa only [unit259, unit157, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c188
+    simpa [unit259, unit157, unit207] using c188
   have unit292 : (z 292 = true) := by
-    simpa only [unit293, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1891
+    simpa [unit293, unit294] using c1891
   have unit190 : (z 190 = true) := by
-    simpa only [unit191, unit192, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1875
+    simpa [unit191, unit192] using c1875
   have unit241 : (z 241 = true) := by
-    simpa only [unit191, unit242, unit243, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1886
+    simpa [unit191, unit242, unit243] using c1886
   have unit160 : (z 160 = true) := by
-    simpa only [unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c275
+    simpa [unit159, unit158] using c275
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit209, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c234
+    simpa [unit209, unit208] using c234
   have unit211 : (z 211 = true) := by
-    simpa only [unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c283
+    simpa [unit210, unit209] using c283
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit191, unit190, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1832
+    simpa [unit191, unit190, unit241] using c1832
   have unit291 : (z 291 = true) := by
-    simpa only [neg1, unit293, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1843
+    simpa [neg1, unit293, unit241] using c1843
   have unit240 : (z 240 = true) := by
-    simpa only [unit241, unit292, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1839
+    simpa [unit241, unit292, unit242] using c1839
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [unit210, unit260, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c294
+    simpa [unit210, unit260, unit261] using c294
   have unit212 : (z 212 = true) := by
-    simpa only [unit262, unit210, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c335
+    simpa [unit262, unit210, unit160] using c335
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [neg1, unit211, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c346
+    simpa [neg1, unit211, unit261] using c346
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit159, unit160, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c331
+    simpa [unit159, unit160, unit211] using c331
   have unit239 : (z 239 = true) := by
-    simpa only [unit189, unit240, unit241, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1786
+    simpa [unit189, unit240, unit241] using c1786
   have unit188 : ¬ (z 188 = true) := by
-    simpa only [unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1776
+    simpa [unit189, unit190] using c1776
   have unit290 : ¬ (z 290 = true) := by
-    simpa only [unit309, unit240, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1796
+    simpa [unit309, unit240, unit292] using c1796
   have unit264 : (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c391
+    simpa [unit263, unit262] using c391
   have unit213 : (z 213 = true) := by
-    simpa only [unit161, unit212, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c387
+    simpa [unit161, unit212, unit211] using c387
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit161, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [unit161, unit160] using c376
   have unit238 : (z 238 = true) := by
-    simpa only [unit188, unit239, unit240, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1736
+    simpa [unit188, unit239, unit240] using c1736
   have unit187 : (z 187 = true) := by
-    simpa only [unit188, unit189, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1725
+    simpa [unit188, unit189] using c1725
   have unit289 : ¬ (z 289 = true) := by
-    simpa only [unit290, unit291, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1742
+    simpa [unit290, unit291] using c1742
   have unit214 : (z 214 = true) := by
-    simpa only [unit213, unit264, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c440
+    simpa [unit213, unit264, unit212] using c440
   have unit265 : (z 265 = true) := by
-    simpa only [unit309, unit263, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c443
+    simpa [unit309, unit263, unit213] using c443
   have unit163 : (z 163 = true) := by
-    simpa only [unit162, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c425
+    simpa [unit162, unit161] using c425
   have unit288 : (z 288 = true) := by
-    simpa only [neg1, unit290, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1693
+    simpa [neg1, unit290, unit238] using c1693
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit188, unit187, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1682
+    simpa [unit188, unit187, unit238] using c1682
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit289, unit187, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1688
+    simpa [unit289, unit187, unit239] using c1688
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit265, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c490
+    simpa [unit214, unit265, unit213] using c490
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [neg1, unit214, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c496
+    simpa [neg1, unit214, unit264] using c496
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit162, unit163, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c481
+    simpa [unit162, unit163, unit214] using c481
   have unit165 : ¬ (z 165 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c526
+    simpa [unit164, unit163] using c526
   have unit166 : (z 166 = true) := by
-    simpa only [unit164, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2750
+    simpa [unit164, unit163] using c2750
   have unit185 : ¬ (z 185 = true) := by
-    simpa only [unit186, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1626
+    simpa [unit186, unit187] using c1626
   have unit184 : (z 184 = true) := by
-    simpa only [unit185, unit186, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1575
+    simpa [unit185, unit186] using c1575
   have unit236 : ¬ (z 236 = true) := by
-    simpa only [unit237, unit238, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1634
+    simpa [unit237, unit238] using c1634
   have unit287 : ¬ (z 287 = true) := by
-    simpa only [unit237, unit289, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1645
+    simpa [unit237, unit289, unit288] using c1645
   have unit216 : (z 216 = true) := by
-    simpa only [unit164, unit215, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c537
+    simpa [unit164, unit215, unit214] using c537
   have unit268 : (z 268 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2867
+    simpa [unit266, unit265] using c2867
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [unit266, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c542
+    simpa [unit266, unit265] using c542
   have unit217 : (z 217 = true) := by
-    simpa only [unit165, unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c587
+    simpa [unit165, unit216, unit215] using c587
   have unit167 : ¬ (z 167 = true) := by
-    simpa only [unit165, unit166, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c631
+    simpa [unit165, unit166, unit217] using c631
   have unit235 : (z 235 = true) := by
-    simpa only [unit236, unit237, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1583
+    simpa [unit236, unit237] using c1583
   have unit286 : ¬ (z 286 = true) := by
-    simpa only [unit287, unit288, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1592
+    simpa [unit287, unit288] using c1592
   have unit285 : (z 285 = true) := by
-    simpa only [unit286, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1541
+    simpa [unit286, unit287] using c1541
   have unit218 : (z 218 = true) := by
-    simpa only [unit217, unit268, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c640
+    simpa [unit217, unit268, unit216] using c640
   have unit269 : (z 269 = true) := by
-    simpa only [neg1, unit267, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c643
+    simpa [neg1, unit267, unit217] using c643
   have unit219 : (z 219 = true) := by
-    simpa only [unit167, unit218, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c687
+    simpa [unit167, unit218, unit217] using c687
   have unit168 : ¬ (z 168 = true) := by
-    simpa only [unit167, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c676
+    simpa [unit167, unit166] using c676
   have unit183 : ¬ (z 183 = true) := by
-    simpa only [unit185, unit184, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1532
+    simpa [unit185, unit184, unit235] using c1532
   have unit234 : (z 234 = true) := by
-    simpa only [unit286, unit236, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1535
+    simpa [unit286, unit236, unit184] using c1535
   have unit270 : (z 270 = true) := by
-    simpa only [unit269, unit308, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c698
+    simpa [unit269, unit308, unit268] using c698
   have unit220 : (z 220 = true) := by
-    simpa only [unit219, unit270, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c740
+    simpa [unit219, unit270, unit218] using c740
   have unit271 : ¬ (z 271 = true) := by
-    simpa only [unit309, unit219, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c746
+    simpa [unit309, unit219, unit269] using c746
   have unit169 : (z 169 = true) := by
-    simpa only [unit168, unit167, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c725
+    simpa [unit168, unit167] using c725
   have unit233 : (z 233 = true) := by
-    simpa only [unit183, unit234, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1486
+    simpa [unit183, unit234, unit235] using c1486
   have unit182 : ¬ (z 182 = true) := by
-    simpa only [unit183, unit184, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1476
+    simpa [unit183, unit184] using c1476
   have unit181 : (z 181 = true) := by
-    simpa only [unit182, unit183, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1425
+    simpa [unit182, unit183] using c1425
   have unit284 : (z 284 = true) := by
-    simpa only [unit309, unit286, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1493
+    simpa [unit309, unit286, unit234] using c1493
   have unit272 : ¬ (z 272 = true) := by
-    simpa only [neg1, unit220, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c796
+    simpa [neg1, unit220, unit270] using c796
   have unit221 : ¬ (z 221 = true) := by
-    simpa only [unit271, unit169, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c788
+    simpa [unit271, unit169, unit219] using c788
   have unit170 : ¬ (z 170 = true) := by
-    simpa only [unit168, unit169, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c781
+    simpa [unit168, unit169, unit220] using c781
   have unit171 : ¬ (z 171 = true) := by
-    simpa only [unit170, unit169, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c826
+    simpa [unit170, unit169] using c826
   have unit232 : (z 232 = true) := by
-    simpa only [unit233, unit284, unit234, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1439
+    simpa [unit233, unit284, unit234] using c1439
   have unit180 : ¬ (z 180 = true) := by
-    simpa only [unit182, unit181, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1382
+    simpa [unit182, unit181, unit232] using c1382
   have unit283 : (z 283 = true) := by
-    simpa only [unit284, unit308, unit285, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1447
+    simpa [unit284, unit308, unit285] using c1447
   have unit273 : (z 273 = true) := by
-    simpa only [unit272, unit271, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c841
+    simpa [unit272, unit271] using c841
   have unit222 : ¬ (z 222 = true) := by
-    simpa only [unit221, unit220, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c834
+    simpa [unit221, unit220] using c834
   have unit172 : (z 172 = true) := by
-    simpa only [unit171, unit170, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c875
+    simpa [unit171, unit170] using c875
   have unit282 : ¬ (z 282 = true) := by
-    simpa only [neg1, unit232, unit284, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1396
+    simpa [neg1, unit232, unit284] using c1396
   have unit179 : ¬ (z 179 = true) := by
-    simpa only [unit180, unit181, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1326
+    simpa [unit180, unit181] using c1326
   have unit281 : ¬ (z 281 = true) := by
-    simpa only [unit282, unit283, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1342
+    simpa [unit282, unit283] using c1342
   have unit231 : (z 231 = true) := by
-    simpa only [unit232, unit283, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1389
+    simpa [unit232, unit283, unit233] using c1389
   have unit274 : ¬ (z 274 = true) := by
-    simpa only [unit222, unit272, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c894
+    simpa [unit222, unit272, unit273] using c894
   have unit223 : (z 223 = true) := by
-    simpa only [unit222, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c883
+    simpa [unit222, unit221] using c883
   have unit224 : (z 224 = true) := by
-    simpa only [unit274, unit222, unit172, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c935
+    simpa [unit274, unit222, unit172] using c935
   have unit280 : (z 280 = true) := by
-    simpa only [unit281, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1291
+    simpa [unit281, unit282] using c1291
   have unit230 : (z 230 = true) := by
-    simpa only [unit180, unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1336
+    simpa [unit180, unit231, unit232] using c1336
   have unit275 : ¬ (z 275 = true) := by
-    simpa only [unit274, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c942
+    simpa [unit274, unit273] using c942
   have unit173 : ¬ (z 173 = true) := by
-    simpa only [unit171, unit172, unit223, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c931
+    simpa [unit171, unit172, unit223] using c931
   have unit229 : (z 229 = true) := by
-    simpa only [unit179, unit230, unit231, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1286
+    simpa [unit179, unit230, unit231] using c1286
   have unit225 : (z 225 = true) := by
-    simpa only [unit173, unit224, unit223, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c987
+    simpa [unit173, unit224, unit223] using c987
   have unit279 : (z 279 = true) := by
-    simpa only [neg1, unit281, unit229, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1243
+    simpa [neg1, unit281, unit229] using c1243
   have unit228 : (z 228 = true) := by
-    simpa only [unit229, unit280, unit230, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1239
+    simpa [unit229, unit280, unit230] using c1239
   have unit277 : (z 277 = true) := by
-    simpa only [unit309, unit275, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1043
+    simpa [unit309, unit275, unit225] using c1043
   have unit278 : ¬ (z 278 = true) := by
-    simpa only [unit309, unit228, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1196
-  simpa only [unit278, unit277, unit279, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1142
+    simpa [unit309, unit228, unit280] using c1196
+  simpa [unit278, unit277, unit279] using c1142
 
 theorem derive51_3311 (z : ℕ → Bool)
     (c3310 : ¬ (z 252 = true) ∨ (z 307 = true))
@@ -7025,122 +7025,122 @@ theorem derive51_3311 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg2] using c3310
   have unit250 : (z 250 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg2] using c3290
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, neg1, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit252, neg1, unit250] using c2340
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3309
+    simpa [neg2] using c3309
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2289
+    simpa [unit249, unit250, neg1] using c2289
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit252, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [unit252, unit302, unit303] using c2394
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, neg1] using c2384
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit300 : (z 300 = true) := by
-    simpa only [neg2, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg2, unit302, unit250] using c2293
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg2] using c3149
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit203, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
+    simpa [unit203, unit253, unit254] using c2486
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit208 : (z 208 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg2] using c3165
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg2, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg2, unit208, unit258] using c196
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit207 : (z 207 = true) := by
-    simpa only [unit206, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit206, unit208] using c134
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit209 : (z 209 = true) := by
-    simpa only [unit206, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [unit206, unit259] using c3059
   have unit200 : (z 200 = true) := by
-    simpa only [unit252, neg1, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2337
+    simpa [unit252, neg1, unit250] using c2337
   have unit202 : (z 202 = true) := by
-    simpa only [unit203, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit203, neg0] using c2475
   have unit154 : (z 154 = true) := by
-    simpa only [neg0, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [neg0, unit203] using c2525
   have unit153 : ¬ (z 153 = true) := by
-    simpa only [unit200, unit252, unit202, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2836
+    simpa [unit200, unit252, unit202, unit203] using c2836
   have unit103 : (z 103 = true) := by
-    simpa only [neg0, unit154, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c24
+    simpa [neg0, unit154, unit155] using c24
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit104 : ¬ (z 104 = true) := by
-    simpa only [unit153, unit103, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c19
+    simpa [unit153, unit103, unit154] using c19
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit105 : ¬ (z 105 = true) := by
-    simpa only [unit104, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c66
+    simpa [unit104, unit103] using c66
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit106 : (z 106 = true) := by
-    simpa only [unit105, unit104, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c117
+    simpa [unit105, unit104] using c117
   have unit107 : ¬ (z 107 = true) := by
-    simpa only [unit105, unit106, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c173
+    simpa [unit105, unit106, unit157] using c173
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit108 : ¬ (z 108 = true) := by
-    simpa only [unit107, unit106, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c218
+    simpa [unit107, unit106] using c218
   have unit109 : (z 109 = true) := by
-    simpa only [unit108, unit107, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c267
+    simpa [unit108, unit107] using c267
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit160 : (z 160 = true) := by
-    simpa only [unit108, unit159, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c279
+    simpa [unit108, unit159, unit158] using c279
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit211, unit109, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c330
+    simpa [unit211, unit109, unit159] using c330
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [unit108, unit109, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c323
+    simpa [unit108, unit109, unit160] using c323
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit161, unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [unit161, unit211, unit212] using c386
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit161, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [unit161, unit160] using c376
   have unit111 : ¬ (z 111 = true) := by
-    simpa only [unit110, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c368
+    simpa [unit110, unit109] using c368
   have unit112 : (z 112 = true) := by
-    simpa only [unit111, unit110, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c417
+    simpa [unit111, unit110] using c417
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit213, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c434
+    simpa [unit213, unit212] using c434
   have unit164 : (z 164 = true) := by
-    simpa only [unit214, unit162, unit112, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c477
+    simpa [unit214, unit162, unit112] using c477
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, unit259, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, unit259, unit211, unit214] using c3096
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
-  simpa only [unit266, unit214, unit216, unit164, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c535
+    simpa [unit214, unit264, unit265] using c494
+  simpa [unit266, unit214, unit216, unit164] using c535
 
 theorem derive51_3312 (z : ℕ → Bool)
     (c3310 : ¬ (z 252 = true) ∨ (z 307 = true))
@@ -7207,122 +7207,122 @@ theorem derive51_3312 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg1] using c3310
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3309
+    simpa [neg1] using c3309
   have unit250 : (z 250 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3290
+    simpa [neg1] using c3290
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg1] using c3165
   have unit302 : ¬ (z 302 = true) := by
-    simpa only [unit252, neg0, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [unit252, neg0, unit250] using c2340
   have unit301 : ¬ (z 301 = true) := by
-    simpa only [unit249, unit250, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2289
+    simpa [unit249, unit250, neg0] using c2289
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit252, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2384
+    simpa [unit252, neg0] using c2384
   have unit300 : (z 300 = true) := by
-    simpa only [neg1, unit302, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2293
+    simpa [neg1, unit302, unit250] using c2293
   have unit303 : (z 303 = true) := by
-    simpa only [unit302, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2341
+    simpa [unit302, unit301] using c2341
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit252, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2433
+    simpa [unit253, unit252] using c2433
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit252, unit302, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2394
+    simpa [unit252, unit302, unit303] using c2394
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit301, unit254, unit253, unit300, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3149
+    simpa [unit301, unit254, unit253, unit300, neg1] using c3149
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit304, unit303, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [unit304, unit303] using c2442
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit203, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2486
+    simpa [unit203, unit253, unit254] using c2486
   have unit306 : (z 306 = true) := by
-    simpa only [unit305, unit304, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
+    simpa [unit305, unit304] using c2491
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit255, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, unit254] using c2534
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit255, unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [unit255, unit305, unit306] using c2544
   have unit206 : (z 206 = true) := by
-    simpa only [unit205, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [unit205, unit255] using c29
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit209 : (z 209 = true) := by
-    simpa only [unit206, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [unit206, unit259] using c3059
   have unit207 : (z 207 = true) := by
-    simpa only [unit206, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit206, unit208] using c134
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg1, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg1, unit208, unit258] using c196
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit259] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit204 : (z 204 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3311
+    simpa [neg0, neg1] using c3311
   have unit154 : (z 154 = true) := by
-    simpa only [unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [unit204, unit155] using c22
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit205, unit204, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
+    simpa [unit205, unit204, unit155] using c26
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit153 : (z 153 = true) := by
-    simpa only [unit203, unit204, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2528
+    simpa [unit203, unit204, unit154] using c2528
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit104 : ¬ (z 104 = true) := by
-    simpa only [unit103, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c14
+    simpa [unit103, unit153] using c14
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit105 : (z 105 = true) := by
-    simpa only [unit104, unit103, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c65
+    simpa [unit104, unit103] using c65
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit106 : ¬ (z 106 = true) := by
-    simpa only [unit104, unit105, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c123
+    simpa [unit104, unit105, unit156] using c123
   have unit107 : ¬ (z 107 = true) := by
-    simpa only [unit106, unit105, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c168
+    simpa [unit106, unit105] using c168
   have unit265 : (z 265 = true) := by
-    simpa only [unit262, unit261, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2757
+    simpa [unit262, unit261, unit211] using c2757
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit108 : (z 108 = true) := by
-    simpa only [unit107, unit106, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c217
+    simpa [unit107, unit106] using c217
   have unit109 : ¬ (z 109 = true) := by
-    simpa only [unit107, unit108, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c273
+    simpa [unit107, unit108, unit159] using c273
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit210, unit108, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c280
+    simpa [unit210, unit108, unit158] using c280
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [unit109, unit108, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c318
+    simpa [unit109, unit108] using c318
   have unit111 : (z 111 = true) := by
-    simpa only [unit110, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c367
+    simpa [unit110, unit109] using c367
   have unit162 : (z 162 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit159] using c2859
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit160, unit159, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit160, unit159] using c326
   have unit112 : ¬ (z 112 = true) := by
-    simpa only [unit110, unit111, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c423
+    simpa [unit110, unit111, unit162] using c423
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit161, unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [unit161, unit211, unit212] using c386
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, unit259, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, unit259, unit211, unit214] using c3096
   have unit266 : ¬ (z 266 = true) := by
-    simpa only [unit214, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c494
+    simpa [unit214, unit264, unit265] using c494
   have unit163 : (z 163 = true) := by
-    simpa only [unit213, unit161, unit111, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c427
+    simpa [unit213, unit161, unit111] using c427
   have unit164 : ¬ (z 164 = true) := by
-    simpa only [unit266, unit214, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c535
-  simpa only [unit112, unit164, unit163, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c479
+    simpa [unit266, unit214, unit216] using c535
+  simpa [unit112, unit164, unit163, unit162] using c479
 
 theorem derive51_3313 (z : ℕ → Bool)
     (c82 : (z 206 = true) ∨ ¬ (z 205 = true) ∨ ¬ (z 207 = true))
@@ -7337,18 +7337,18 @@ theorem derive51_3313 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit206 : (z 206 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c82
+    simpa [neg1, neg0] using c82
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [neg2, neg1, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c35
+    simpa [neg2, neg1, unit206] using c35
   have unit154 : (z 154 = true) := by
-    simpa only [neg2, neg1, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c32
+    simpa [neg2, neg1, unit206] using c32
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit155 : (z 155 = true) := by
-    simpa only [unit154, neg1, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c28
+    simpa [unit154, neg1, neg3] using c28
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg4, neg0, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c146
-  simpa only [unit257, unit155, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c86
+    simpa [neg4, neg0, unit259] using c146
+  simpa [unit257, unit155, neg1, neg0] using c86
 
 theorem derive51_3314 (z : ℕ → Bool)
     (c2558 : ¬ (z 256 = true) ∨ ¬ (z 259 = true))
@@ -7360,12 +7360,12 @@ theorem derive51_3314 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [neg0] using c2558
   have unit257 : (z 257 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [neg0] using c3112
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, neg2, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c96
-  simpa only [neg1, unit259, unit258, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
+    simpa [unit257, neg2, neg0] using c96
+  simpa [neg1, unit259, unit258, unit257] using c145
 
 theorem derive51_3315 (z : ℕ → Bool)
     (c3314 : ¬ (z 256 = true) ∨ (z 207 = true) ∨ ¬ (z 308 = true))
@@ -7378,14 +7378,14 @@ theorem derive51_3315 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3314
+    simpa [neg0, neg1] using c3314
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit257 : (z 257 = true) := by
-    simpa only [neg0, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c144
-  simpa only [unit259, unit257, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3162
+    simpa [neg0, unit258, unit259] using c144
+  simpa [unit259, unit257, neg1] using c3162
 
 theorem derive51_3316 (z : ℕ → Bool)
     (c3310 : ¬ (z 252 = true) ∨ (z 307 = true))
@@ -7402,22 +7402,22 @@ theorem derive51_3316 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg2] using c3310
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3312
+    simpa [neg2] using c3312
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit305 : (z 305 = true) := by
-    simpa only [unit309, neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2543
+    simpa [unit309, neg1, neg0] using c2543
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2484
+    simpa [unit253, neg0] using c2484
   have unit304 : (z 304 = true) := by
-    simpa only [unit305, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3114
-  simpa only [unit252, unit253, unit304, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2439
+    simpa [unit305, unit308] using c3114
+  simpa [unit252, unit253, unit304, unit254] using c2439
 
 theorem derive51_3317 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -7465,84 +7465,84 @@ theorem derive51_3317 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg2] using c3104
   have unit207 : (z 207 = true) := by
-    simpa only [unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit308] using c3315
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg2] using c3310
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3312
+    simpa [neg2] using c3312
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit208 : (z 208 = true) := by
-    simpa only [neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg2] using c3165
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg2, unit308] using c46
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [neg0] using c2558
   have unit258 : (z 258 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [neg0] using c2744
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, neg0] using c2745
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg2, unit208, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c196
+    simpa [neg2, unit208, unit258] using c196
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit260, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, neg0] using c242
   have unit262 : (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c291
+    simpa [unit261, unit260] using c291
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit256, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3316
+    simpa [unit256, neg2] using c3316
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [unit207, unit255, neg1, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3313
+    simpa [unit207, unit255, neg1, unit309] using c3313
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit155 : (z 155 = true) := by
-    simpa only [unit205, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [unit205, unit206, unit207] using c84
   have unit203 : (z 203 = true) := by
-    simpa only [unit255, unit254, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2487
+    simpa [unit255, unit254, unit253] using c2487
   have unit154 : (z 154 = true) := by
-    simpa only [neg1, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [neg1, unit155] using c22
   have unit103 : ¬ (z 103 = true) := by
-    simpa only [unit205, neg1, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c26
+    simpa [unit205, neg1, unit155] using c26
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit153 : ¬ (z 153 = true) := by
-    simpa only [unit255, unit203, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2530
+    simpa [unit255, unit203, unit154] using c2530
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit104 : (z 104 = true) := by
-    simpa only [unit103, unit153, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c13
+    simpa [unit103, unit153] using c13
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit161 : (z 161 = true) := by
-    simpa only [unit104, unit159, unit103, unit155, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2730
+    simpa [unit104, unit159, unit103, unit155, unit158] using c2730
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit260, unit158, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c238
+    simpa [unit260, unit158, unit208] using c238
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit160 : (z 160 = true) := by
-    simpa only [unit159, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit159, unit161] using c326
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [unit211, unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c344
+    simpa [unit211, unit261, unit262] using c344
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit162 : (z 162 = true) := by
-    simpa only [unit161, unit212, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c382
+    simpa [unit161, unit212, unit160] using c382
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit263, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [unit263, unit262] using c392
   have unit213 : (z 213 = true) := by
-    simpa only [unit263, unit211, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c385
+    simpa [unit263, unit211, unit161] using c385
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit264, unit162, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [unit264, unit162, unit212] using c438
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit260, unit209, unit261, neg0, unit211, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit209, unit261, neg0, unit211, unit214] using c3096
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c484
-  simpa only [unit215, unit214, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c533
+    simpa [unit214, unit213] using c484
+  simpa [unit215, unit214, unit216] using c533
 
 theorem derive51_3318 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -7565,34 +7565,34 @@ theorem derive51_3318 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit207 : (z 207 = true) := by
-    simpa only [unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit308] using c3315
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg1] using c3310
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3312
+    simpa [neg1] using c3312
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3317
+    simpa [neg0, neg1] using c3317
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit259] using c2557
   have unit257 : (z 257 = true) := by
-    simpa only [unit309, unit259, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c143
+    simpa [unit309, unit259, unit207] using c143
   have unit206 : (z 206 = true) := by
-    simpa only [unit257, unit207, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3152
+    simpa [unit257, unit207, neg1] using c3152
   have unit205 : (z 205 = true) := by
-    simpa only [unit206, unit257, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [unit206, unit257, unit207] using c87
   have unit255 : (z 255 = true) := by
-    simpa only [unit205, unit256, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c35
+    simpa [unit205, unit256, unit206] using c35
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [neg1, unit205, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg1, unit205, unit257] using c42
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2484
-  simpa only [unit306, neg0, unit254, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2538
+    simpa [unit253, unit255] using c2484
+  simpa [unit306, neg0, unit254, unit205] using c2538
 
 theorem derive51_3319 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -7616,36 +7616,36 @@ theorem derive51_3319 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit207 : (z 207 = true) := by
-    simpa only [unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit308] using c3315
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg1] using c3310
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3312
+    simpa [neg1] using c3312
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg1, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c46
+    simpa [neg1, unit308] using c46
   have unit256 : (z 256 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [neg0] using c2557
   have unit257 : (z 257 = true) := by
-    simpa only [unit309, neg0, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c143
+    simpa [unit309, neg0, unit207] using c143
   have unit206 : (z 206 = true) := by
-    simpa only [unit257, unit207, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3152
+    simpa [unit257, unit207, neg1] using c3152
   have unit205 : (z 205 = true) := by
-    simpa only [unit206, unit257, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [unit206, unit257, unit207] using c87
   have unit255 : (z 255 = true) := by
-    simpa only [unit205, unit256, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c35
+    simpa [unit205, unit256, unit206] using c35
   have unit306 : ¬ (z 306 = true) := by
-    simpa only [neg1, unit205, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c42
+    simpa [neg1, unit205, unit257] using c42
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit309, unit255, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2546
+    simpa [unit309, unit255, unit256] using c2546
   have unit254 : (z 254 = true) := by
-    simpa only [unit253, unit255, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2484
+    simpa [unit253, unit255] using c2484
   have unit304 : (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2491
-  simpa only [unit252, unit253, unit304, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2439
+    simpa [unit305, unit306] using c2491
+  simpa [unit252, unit253, unit304, unit254] using c2439
 
 theorem derive51_3320 (z : ℕ → Bool)
     (c3104 : (z 308 = true) ∨ (z 307 = true))
@@ -7671,40 +7671,40 @@ theorem derive51_3320 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3104
+    simpa [neg1] using c3104
   have unit259 : (z 259 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3319
+    simpa [neg1] using c3319
   have unit306 : (z 306 = true) := by
-    simpa only [unit259, unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2561
+    simpa [unit259, unit308] using c2561
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit259] using c2558
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit256, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3316
+    simpa [unit256, neg1] using c3316
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [unit255, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [unit255, unit256, unit306] using c2545
   have unit304 : ¬ (z 304 = true) := by
-    simpa only [unit305, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2492
+    simpa [unit305, unit306] using c2492
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3165
+    simpa [neg1] using c3165
   have unit207 : (z 207 = true) := by
-    simpa only [unit308, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit308] using c3315
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit206 : (z 206 = true) := by
-    simpa only [unit207, unit258, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c139
+    simpa [unit207, unit258, unit208] using c139
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3318
+    simpa [neg1] using c3318
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [neg1] using c3310
   have unit154 : (z 154 = true) := by
-    simpa only [unit255, neg0, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c32
+    simpa [unit255, neg0, unit206] using c32
   have unit254 : ¬ (z 254 = true) := by
-    simpa only [unit255, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2534
+    simpa [unit255, neg0] using c2534
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [unit204, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2526
+    simpa [unit204, unit154] using c2526
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit304, unit252, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2435
-  simpa only [unit203, unit202, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2475
+    simpa [unit304, unit252, unit254] using c2435
+  simpa [unit203, unit202, unit204] using c2475
 
 theorem derive51_3321 (z : ℕ → Bool)
     (c3310 : ¬ (z 252 = true) ∨ (z 307 = true))
@@ -7722,28 +7722,28 @@ theorem derive51_3321 (z : ℕ → Bool)
     : (z 307 = true) := by
   by_contra negated
   have unit252 : ¬ (z 252 = true) := by
-    simpa only [negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3310
+    simpa [negated] using c3310
   have unit251 : ¬ (z 251 = true) := by
-    simpa only [negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3312
+    simpa [negated] using c3312
   have unit253 : (z 253 = true) := by
-    simpa only [unit252, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [unit252, unit251] using c2383
   have unit204 : ¬ (z 204 = true) := by
-    simpa only [negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3318
+    simpa [negated] using c3318
   have unit259 : (z 259 = true) := by
-    simpa only [negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3319
+    simpa [negated] using c3319
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit259] using c2558
   have unit255 : ¬ (z 255 = true) := by
-    simpa only [unit256, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3316
+    simpa [unit256, negated] using c3316
   have unit205 : ¬ (z 205 = true) := by
-    simpa only [negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3320
+    simpa [negated] using c3320
   have unit203 : (z 203 = true) := by
-    simpa only [unit205, unit253, unit204, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3155
+    simpa [unit205, unit253, unit204] using c3155
   have unit254 : (z 254 = true) := by
-    simpa only [unit255, unit205, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [unit255, unit205] using c2533
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [unit204, unit203, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2482
-  simpa only [unit202, unit252, unit253, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2436
+    simpa [unit204, unit203, unit254] using c2482
+  simpa [unit202, unit252, unit253, unit254] using c2436
 
 theorem derive51_3322 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -7868,232 +7868,232 @@ theorem derive51_3322 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit254 : (z 254 = true) := by
-    simpa only [neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [neg4, neg5] using c2533
   have unit206 : (z 206 = true) := by
-    simpa only [neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [neg5, neg4] using c29
   have unit201 : ¬ (z 201 = true) := by
-    simpa only [neg0, neg1, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2732
+    simpa [neg0, neg1, unit254] using c2732
   have unit202 : ¬ (z 202 = true) := by
-    simpa only [neg1, neg0, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2482
+    simpa [neg1, neg0, unit254] using c2482
   have unit200 : (z 200 = true) := by
-    simpa only [unit201, unit202, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2375
+    simpa [unit201, unit202] using c2375
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit202, neg3, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2436
+    simpa [unit202, neg3, unit254] using c2436
   have unit251 : (z 251 = true) := by
-    simpa only [neg3, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [neg3, unit253] using c2383
   have unit305 : (z 305 = true) := by
-    simpa only [unit253, neg4, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2485
+    simpa [unit253, neg4, neg0] using c2485
   have unit199 : ¬ (z 199 = true) := by
-    simpa only [unit201, unit200, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2332
+    simpa [unit201, unit200, unit251] using c2332
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit305, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3114
+    simpa [unit305, neg2] using c3114
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [neg2, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [neg2, unit305] using c2442
   have unit198 : ¬ (z 198 = true) := by
-    simpa only [unit199, unit200, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2276
+    simpa [unit199, unit200] using c2276
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c98
+    simpa [unit308, unit307] using c98
   have unit306 : (z 306 = true) := by
-    simpa only [unit308, neg2, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2493
+    simpa [unit308, neg2, unit254] using c2493
   have unit301 : (z 301 = true) := by
-    simpa only [unit308, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2343
+    simpa [unit308, unit303, unit251] using c2343
   have unit302 : (z 302 = true) := by
-    simpa only [unit303, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2391
+    simpa [unit303, neg2] using c2391
   have unit197 : (z 197 = true) := by
-    simpa only [unit198, unit199, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2225
+    simpa [unit198, unit199] using c2225
   have unit256 : (z 256 = true) := by
-    simpa only [neg4, unit306, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [neg4, unit306, unit305] using c2545
   have unit300 : (z 300 = true) := by
-    simpa only [unit301, unit307, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2297
+    simpa [unit301, unit307, unit302] using c2297
   have unit250 : ¬ (z 250 = true) := by
-    simpa only [neg3, unit251, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [neg3, unit251, unit302] using c2340
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit256] using c2558
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit258 : ¬ (z 258 = true) := by
-    simpa only [unit308, unit206, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c94
+    simpa [unit308, unit206, unit256] using c94
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [unit250, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [unit250, unit251] using c2284
   have unit207 : ¬ (z 207 = true) := by
-    simpa only [neg5, unit206, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg5, unit206, unit257] using c87
   have unit260 : (z 260 = true) := by
-    simpa only [unit259, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c191
+    simpa [unit259, unit258] using c191
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, unit250] using c2233
   have unit299 : (z 299 = true) := by
-    simpa only [unit249, unit300, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit300, unit301] using c2244
   have unit208 : ¬ (z 208 = true) := by
-    simpa only [unit207, unit206, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit207, unit206] using c134
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c183
+    simpa [unit208, unit207] using c183
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit208, unit209, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c239
+    simpa [unit208, unit209, unit260] using c239
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit308, unit248, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2196
+    simpa [unit308, unit248, unit300] using c2196
   have unit196 : ¬ (z 196 = true) := by
-    simpa only [unit198, unit197, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2182
+    simpa [unit198, unit197, unit248] using c2182
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit299, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3273
+    simpa [unit299, unit250, unit300] using c3273
   have unit261 : (z 261 = true) := by
-    simpa only [unit308, unit259, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c243
+    simpa [unit308, unit259, unit209] using c243
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c284
+    simpa [unit210, unit209] using c284
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2142
+    simpa [unit298, unit299] using c2142
   have unit195 : ¬ (z 195 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2126
+    simpa [unit196, unit197] using c2126
   have unit194 : (z 194 = true) := by
-    simpa only [unit196, unit197, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3292
+    simpa [unit196, unit197] using c3292
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit262 : (z 262 = true) := by
-    simpa only [unit210, unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c295
+    simpa [unit210, unit261, unit260] using c295
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit263 : (z 263 = true) := by
-    simpa only [unit211, unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c345
+    simpa [unit211, unit262, unit261] using c345
   have unit296 : (z 296 = true) := by
-    simpa only [unit297, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2091
+    simpa [unit297, unit298] using c2091
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit218 : (z 218 = true) := by
-    simpa only [unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2895
+    simpa [unit262] using c2895
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit211, unit212, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c389
+    simpa [unit211, unit212, unit263] using c389
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit308, unit212, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c396
+    simpa [unit308, unit212, unit262] using c396
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit246, unit245, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2040
+    simpa [unit246, unit245, unit296] using c2040
   have unit295 : (z 295 = true) := by
-    simpa only [unit308, unit297, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2043
+    simpa [unit308, unit297, unit245] using c2043
   have unit193 : ¬ (z 193 = true) := by
-    simpa only [unit195, unit194, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2032
+    simpa [unit195, unit194, unit245] using c2032
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit213, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c434
+    simpa [unit213, unit212] using c434
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit264, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c442
+    simpa [unit264, unit263] using c442
   have unit266 : (z 266 = true) := by
-    simpa only [unit265, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [unit265, unit264] using c491
   have unit294 : (z 294 = true) := by
-    simpa only [unit244, unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1994
+    simpa [unit244, unit295, unit296] using c1994
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1984
+    simpa [unit244, unit245] using c1984
   have unit192 : ¬ (z 192 = true) := by
-    simpa only [unit193, unit194, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1976
+    simpa [unit193, unit194] using c1976
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit214, unit215, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c539
+    simpa [unit214, unit215, unit266] using c539
   have unit267 : (z 267 = true) := by
-    simpa only [unit308, unit265, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c543
+    simpa [unit308, unit265, unit215] using c543
   have unit293 : (z 293 = true) := by
-    simpa only [unit243, unit294, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1944
+    simpa [unit243, unit294, unit295] using c1944
   have unit242 : (z 242 = true) := by
-    simpa only [unit243, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1933
+    simpa [unit243, unit244] using c1933
   have unit191 : (z 191 = true) := by
-    simpa only [unit192, unit193, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1925
+    simpa [unit192, unit193] using c1925
   have unit268 : (z 268 = true) := by
-    simpa only [unit216, unit267, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c595
+    simpa [unit216, unit267, unit266] using c595
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit243, unit242, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1890
+    simpa [unit243, unit242, unit293] using c1890
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit308, unit242, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1896
+    simpa [unit308, unit242, unit294] using c1896
   have unit190 : ¬ (z 190 = true) := by
-    simpa only [unit192, unit191, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1882
+    simpa [unit192, unit191, unit242] using c1882
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit308, unit218, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c696
+    simpa [unit308, unit218, unit268] using c696
   have unit269 : (z 269 = true) := by
-    simpa only [unit268, unit307, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c648
+    simpa [unit268, unit307, unit267] using c648
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit291 : ¬ (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1842
+    simpa [unit292, unit293] using c1842
   have unit189 : ¬ (z 189 = true) := by
-    simpa only [unit190, unit191, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1826
+    simpa [unit190, unit191] using c1826
   have unit271 : ¬ (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c742
+    simpa [unit270, unit269] using c742
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit217, unit218, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c689
+    simpa [unit217, unit218, unit269] using c689
   have unit289 : (z 289 = true) := by
-    simpa only [unit308, unit291, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1743
+    simpa [unit308, unit291, unit239] using c1743
   have unit290 : (z 290 = true) := by
-    simpa only [unit291, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1791
+    simpa [unit291, unit292] using c1791
   have unit188 : (z 188 = true) := by
-    simpa only [unit189, unit190, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1775
+    simpa [unit189, unit190] using c1775
   have unit187 : ¬ (z 187 = true) := by
-    simpa only [unit189, unit188, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1732
+    simpa [unit189, unit188, unit239] using c1732
   have unit272 : (z 272 = true) := by
-    simpa only [unit271, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c791
+    simpa [unit271, unit270] using c791
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit307, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1697
+    simpa [unit289, unit307, unit290] using c1697
   have unit238 : ¬ (z 238 = true) := by
-    simpa only [unit240, unit239, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1740
+    simpa [unit240, unit239, unit290] using c1740
   have unit186 : ¬ (z 186 = true) := by
-    simpa only [unit187, unit188, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1676
+    simpa [unit187, unit188] using c1676
   have unit222 : ¬ (z 222 = true) := by
-    simpa only [unit220, unit221, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c839
+    simpa [unit220, unit221, unit272] using c839
   have unit273 : (z 273 = true) := by
-    simpa only [unit308, unit271, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c843
+    simpa [unit308, unit271, unit221] using c843
   have unit283 : (z 283 = true) := by
-    simpa only [unit289, unit240, unit288, unit239, unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2806
+    simpa [unit289, unit240, unit288, unit239, unit308, unit307] using c2806
   have unit282 : (z 282 = true) := by
-    simpa only [unit240, unit288, unit239, unit242, unit300, unit309, unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2810
+    simpa [unit240, unit288, unit239, unit242, unit300, unit309, unit308, unit307] using c2810
   have unit237 : ¬ (z 237 = true) := by
-    simpa only [unit238, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1684
+    simpa [unit238, unit239] using c1684
   have unit236 : (z 236 = true) := by
-    simpa only [unit186, unit239, unit187, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2819
+    simpa [unit186, unit239, unit187] using c2819
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit222, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c884
+    simpa [unit222, unit221] using c884
   have unit274 : (z 274 = true) := by
-    simpa only [unit222, unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c895
+    simpa [unit222, unit273, unit272] using c895
   have unit284 : (z 284 = true) := by
-    simpa only [unit283, unit307, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1398
+    simpa [unit283, unit307, unit282] using c1398
   have unit287 : (z 287 = true) := by
-    simpa only [unit237, unit288, unit289, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1644
+    simpa [unit237, unit288, unit289] using c1644
   have unit224 : (z 224 = true) := by
-    simpa only [unit223, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c933
+    simpa [unit223, unit222] using c933
   have unit275 : (z 275 = true) := by
-    simpa only [unit274, unit307, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c948
+    simpa [unit274, unit307, unit273] using c948
   have unit235 : ¬ (z 235 = true) := by
-    simpa only [unit237, unit236, unit287, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1590
+    simpa [unit237, unit236, unit287] using c1590
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit308, unit224, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c996
+    simpa [unit308, unit224, unit274] using c996
   have unit225 : ¬ (z 225 = true) := by
-    simpa only [unit223, unit224, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c989
+    simpa [unit223, unit224, unit275] using c989
   have unit234 : ¬ (z 234 = true) := by
-    simpa only [unit235, unit236, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1534
+    simpa [unit235, unit236] using c1534
   have unit233 : (z 233 = true) := by
-    simpa only [unit234, unit235, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1483
+    simpa [unit234, unit235] using c1483
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit276, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1042
+    simpa [unit276, unit275] using c1042
   have unit278 : (z 278 = true) := by
-    simpa only [unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1091
+    simpa [unit277, unit276] using c1091
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [unit225, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1034
+    simpa [unit225, unit224] using c1034
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1083
+    simpa [unit226, unit225] using c1083
   have unit232 : ¬ (z 232 = true) := by
-    simpa only [unit234, unit233, unit284, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1440
+    simpa [unit234, unit233, unit284] using c1440
   have unit228 : ¬ (z 228 = true) := by
-    simpa only [unit226, unit227, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1139
+    simpa [unit226, unit227, unit278] using c1139
   have unit279 : (z 279 = true) := by
-    simpa only [unit308, unit277, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1143
+    simpa [unit308, unit277, unit227] using c1143
   have unit231 : ¬ (z 231 = true) := by
-    simpa only [unit232, unit233, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1384
+    simpa [unit232, unit233] using c1384
   have unit230 : (z 230 = true) := by
-    simpa only [unit231, unit232, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1333
+    simpa [unit231, unit232] using c1333
   have unit280 : (z 280 = true) := by
-    simpa only [unit228, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
-  simpa only [unit308, unit230, unit280, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1296
+    simpa [unit228, unit279, unit278] using c1195
+  simpa [unit308, unit230, unit280, unit282] using c1296
 
 theorem derive51_3323 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8186,168 +8186,168 @@ theorem derive51_3323 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit208 : ¬ (z 208 = true) := by
-    simpa only [neg0, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [neg0, neg6] using c134
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c183
+    simpa [unit208, neg0] using c183
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [neg0] using c3315
   have unit257 : (z 257 = true) := by
-    simpa only [neg7, unit208, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3156
+    simpa [neg7, unit208, neg2] using c3156
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c98
+    simpa [unit308, unit307] using c98
   have unit306 : (z 306 = true) := by
-    simpa only [unit308, neg3, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2493
+    simpa [unit308, neg3, neg5] using c2493
   have unit256 : (z 256 = true) := by
-    simpa only [unit306, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c38
+    simpa [unit306, unit257] using c38
   have unit305 : (z 305 = true) := by
-    simpa only [neg7, unit306, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [neg7, unit306, unit256] using c2544
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2558
+    simpa [unit256] using c2558
   have unit258 : ¬ (z 258 = true) := by
-    simpa only [unit308, neg6, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c94
+    simpa [unit308, neg6, unit256] using c94
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [neg3, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [neg3, unit305] using c2442
   have unit261 : (z 261 = true) := by
-    simpa only [unit308, unit259, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c243
+    simpa [unit308, unit259, unit209] using c243
   have unit260 : (z 260 = true) := by
-    simpa only [unit259, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c191
+    simpa [unit259, unit258] using c191
   have unit301 : (z 301 = true) := by
-    simpa only [unit308, unit303, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2343
+    simpa [unit308, unit303, neg1] using c2343
   have unit302 : (z 302 = true) := by
-    simpa only [unit303, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2391
+    simpa [unit303, neg3] using c2391
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit208, unit209, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c239
+    simpa [unit208, unit209, unit260] using c239
   have unit300 : (z 300 = true) := by
-    simpa only [unit301, unit307, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2297
+    simpa [unit301, unit307, unit302] using c2297
   have unit250 : ¬ (z 250 = true) := by
-    simpa only [neg4, neg1, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [neg4, neg1, unit302] using c2340
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c284
+    simpa [unit210, unit209] using c284
   have unit262 : (z 262 = true) := by
-    simpa only [unit210, unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c295
+    simpa [unit210, unit261, unit260] using c295
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [unit250, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [unit250, neg1] using c2284
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [unit211, unit210] using c333
   have unit263 : (z 263 = true) := by
-    simpa only [unit211, unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c345
+    simpa [unit211, unit262, unit261] using c345
   have unit218 : (z 218 = true) := by
-    simpa only [unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2895
+    simpa [unit262] using c2895
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, unit250] using c2233
   have unit299 : (z 299 = true) := by
-    simpa only [unit249, unit300, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit300, unit301] using c2244
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit211, unit212, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c389
+    simpa [unit211, unit212, unit263] using c389
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit308, unit212, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c396
+    simpa [unit308, unit212, unit262] using c396
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit308, unit248, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2196
+    simpa [unit308, unit248, unit300] using c2196
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit299, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3273
+    simpa [unit299, unit250, unit300] using c3273
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit213, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c434
+    simpa [unit213, unit212] using c434
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit264, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c442
+    simpa [unit264, unit263] using c442
   have unit266 : (z 266 = true) := by
-    simpa only [unit265, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [unit265, unit264] using c491
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2142
+    simpa [unit298, unit299] using c2142
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit214, unit215, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c539
+    simpa [unit214, unit215, unit266] using c539
   have unit267 : (z 267 = true) := by
-    simpa only [unit308, unit265, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c543
+    simpa [unit308, unit265, unit215] using c543
   have unit296 : (z 296 = true) := by
-    simpa only [unit297, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2091
+    simpa [unit297, unit298] using c2091
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit268 : (z 268 = true) := by
-    simpa only [unit216, unit267, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c595
+    simpa [unit216, unit267, unit266] using c595
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit246, unit245, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2040
+    simpa [unit246, unit245, unit296] using c2040
   have unit295 : (z 295 = true) := by
-    simpa only [unit308, unit297, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2043
+    simpa [unit308, unit297, unit245] using c2043
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit308, unit218, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c696
+    simpa [unit308, unit218, unit268] using c696
   have unit269 : (z 269 = true) := by
-    simpa only [unit268, unit307, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c648
+    simpa [unit268, unit307, unit267] using c648
   have unit294 : (z 294 = true) := by
-    simpa only [unit244, unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1994
+    simpa [unit244, unit295, unit296] using c1994
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1984
+    simpa [unit244, unit245] using c1984
   have unit271 : ¬ (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c742
+    simpa [unit270, unit269] using c742
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit217, unit218, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c689
+    simpa [unit217, unit218, unit269] using c689
   have unit293 : (z 293 = true) := by
-    simpa only [unit243, unit294, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1944
+    simpa [unit243, unit294, unit295] using c1944
   have unit242 : (z 242 = true) := by
-    simpa only [unit243, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1933
+    simpa [unit243, unit244] using c1933
   have unit272 : (z 272 = true) := by
-    simpa only [unit271, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c791
+    simpa [unit271, unit270] using c791
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit243, unit242, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1890
+    simpa [unit243, unit242, unit293] using c1890
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit308, unit242, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1896
+    simpa [unit308, unit242, unit294] using c1896
   have unit222 : ¬ (z 222 = true) := by
-    simpa only [unit220, unit221, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c839
+    simpa [unit220, unit221, unit272] using c839
   have unit273 : (z 273 = true) := by
-    simpa only [unit308, unit271, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c843
+    simpa [unit308, unit271, unit221] using c843
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit291 : ¬ (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1842
+    simpa [unit292, unit293] using c1842
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit222, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c884
+    simpa [unit222, unit221] using c884
   have unit274 : (z 274 = true) := by
-    simpa only [unit222, unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c895
+    simpa [unit222, unit273, unit272] using c895
   have unit289 : (z 289 = true) := by
-    simpa only [unit308, unit291, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1743
+    simpa [unit308, unit291, unit239] using c1743
   have unit290 : (z 290 = true) := by
-    simpa only [unit291, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1791
+    simpa [unit291, unit292] using c1791
   have unit224 : (z 224 = true) := by
-    simpa only [unit223, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c933
+    simpa [unit223, unit222] using c933
   have unit275 : (z 275 = true) := by
-    simpa only [unit274, unit307, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c948
+    simpa [unit274, unit307, unit273] using c948
   have unit288 : (z 288 = true) := by
-    simpa only [unit289, unit307, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1697
+    simpa [unit289, unit307, unit290] using c1697
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit308, unit224, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c996
+    simpa [unit308, unit224, unit274] using c996
   have unit225 : ¬ (z 225 = true) := by
-    simpa only [unit223, unit224, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c989
+    simpa [unit223, unit224, unit275] using c989
   have unit282 : (z 282 = true) := by
-    simpa only [unit240, unit288, unit239, unit242, unit300, unit309, unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2810
+    simpa [unit240, unit288, unit239, unit242, unit300, unit309, unit308, unit307] using c2810
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit276, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1042
+    simpa [unit276, unit275] using c1042
   have unit278 : (z 278 = true) := by
-    simpa only [unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1091
+    simpa [unit277, unit276] using c1091
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [unit225, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1034
+    simpa [unit225, unit224] using c1034
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1083
+    simpa [unit226, unit225] using c1083
   have unit228 : ¬ (z 228 = true) := by
-    simpa only [unit226, unit227, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1139
+    simpa [unit226, unit227, unit278] using c1139
   have unit279 : (z 279 = true) := by
-    simpa only [unit308, unit277, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1143
+    simpa [unit308, unit277, unit227] using c1143
   have unit229 : ¬ (z 229 = true) := by
-    simpa only [unit228, unit226, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2612
+    simpa [unit228, unit226] using c2612
   have unit280 : (z 280 = true) := by
-    simpa only [unit228, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit228, unit279, unit278] using c1195
   have unit230 : (z 230 = true) := by
-    simpa only [unit229, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1233
-  simpa only [unit308, unit230, unit280, unit282, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1296
+    simpa [unit229, unit228] using c1233
+  simpa [unit308, unit230, unit280, unit282] using c1296
 
 theorem derive51_3324 (z : ℕ → Bool)
     (c484 : (z 214 = true) ∨ ¬ (z 213 = true) ∨ ¬ (z 215 = true))
@@ -8357,8 +8357,8 @@ theorem derive51_3324 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c484
-  simpa only [unit215, neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c533
+    simpa [neg0, neg2] using c484
+  simpa [unit215, neg0, neg1] using c533
 
 theorem derive51_3325 (z : ℕ → Bool)
     (c383 : (z 212 = true) ∨ (z 211 = true) ∨ (z 213 = true))
@@ -8382,36 +8382,36 @@ theorem derive51_3325 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit213 : (z 213 = true) := by
-    simpa only [neg2, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c383
+    simpa [neg2, neg4] using c383
   have unit214 : (z 214 = true) := by
-    simpa only [neg0, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3324
+    simpa [neg0, unit213] using c3324
   have unit162 : (z 162 = true) := by
-    simpa only [neg2, unit213, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c436
+    simpa [neg2, unit213, unit214] using c436
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [neg0, neg1, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c540
+    simpa [neg0, neg1, unit214] using c540
   have unit161 : (z 161 = true) := by
-    simpa only [neg3, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [neg3, unit162] using c376
   have unit110 : ¬ (z 110 = true) := by
-    simpa only [neg2, neg3, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c380
+    simpa [neg2, neg3, unit162] using c380
   have unit217 : (z 217 = true) := by
-    simpa only [neg0, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c583
+    simpa [neg0, unit215] using c583
   have unit163 : (z 163 = true) := by
-    simpa only [unit215, unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c487
+    simpa [unit215, unit214, unit213] using c487
   have unit109 : ¬ (z 109 = true) := by
-    simpa only [neg4, neg5, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c330
+    simpa [neg4, neg5, unit161] using c330
   have unit111 : (z 111 = true) := by
-    simpa only [unit110, unit109, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c367
+    simpa [unit110, unit109] using c367
   have unit166 : (z 166 = true) := by
-    simpa only [neg0, unit217, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c636
+    simpa [neg0, unit217, neg6] using c636
   have unit164 : (z 164 = true) := by
-    simpa only [unit163, unit214, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c482
+    simpa [unit163, unit214, unit162] using c482
   have unit112 : ¬ (z 112 = true) := by
-    simpa only [unit110, unit111, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c423
+    simpa [unit110, unit111, unit162] using c423
   have unit114 : ¬ (z 114 = true) := by
-    simpa only [neg0, unit164, unit166, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c580
+    simpa [neg0, unit164, unit166] using c580
   have unit113 : ¬ (z 113 = true) := by
-    simpa only [unit112, unit111, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c468
-  simpa only [unit113, unit112, unit114, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c517
+    simpa [unit112, unit111] using c468
+  simpa [unit113, unit112, unit114] using c517
 
 theorem derive51_3326 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8465,90 +8465,90 @@ theorem derive51_3326 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit254 : (z 254 = true) := by
-    simpa only [neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [neg3, neg4] using c2533
   have unit206 : (z 206 = true) := by
-    simpa only [neg4, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [neg4, neg3] using c29
   have unit203 : ¬ (z 203 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3322
+    simpa [neg0, neg1, neg2, neg3, neg4] using c3322
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [unit203, neg3, unit254, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2487
+    simpa [unit203, neg3, unit254] using c2487
   have unit154 : (z 154 = true) := by
-    simpa only [neg0, unit203, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2525
+    simpa [neg0, unit203] using c2525
   have unit251 : (z 251 = true) := by
-    simpa only [neg2, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [neg2, unit253] using c2383
   have unit207 : (z 207 = true) := by
-    simpa only [unit251, unit154, neg1, neg2, unit254, unit206, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3323
+    simpa [unit251, unit154, neg1, neg2, unit254, unit206, neg3] using c3323
   have unit155 : (z 155 = true) := by
-    simpa only [neg4, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [neg4, unit206, unit207] using c84
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg4, unit206, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg4, unit206, unit207] using c87
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, unit206, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, unit206, unit154] using c80
   have unit258 : (z 258 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2693
+    simpa [unit257] using c2693
   have unit256 : ¬ (z 256 = true) := by
-    simpa only [unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit257] using c3112
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c37
+    simpa [unit256, unit257] using c37
   have unit208 : (z 208 = true) := by
-    simpa only [unit257, neg3, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3156
+    simpa [unit257, neg3, unit154] using c3156
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit259 : (z 259 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit256] using c2557
   have unit305 : ¬ (z 305 = true) := by
-    simpa only [neg3, unit256, unit306, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2545
+    simpa [neg3, unit256, unit306] using c2545
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c147
+    simpa [unit257, unit258, unit259] using c147
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2745
+    simpa [unit208, unit259] using c2745
   have unit260 : (z 260 = true) := by
-    simpa only [unit259, unit307, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c198
+    simpa [unit259, unit307, unit258] using c198
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit305, unit309, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2503
+    simpa [unit305, unit309, unit307] using c2503
   have unit159 : (z 159 = true) := by
-    simpa only [unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit158, unit209, unit157] using c232
   have unit210 : (z 210 = true) := by
-    simpa only [unit209, unit260, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c240
+    simpa [unit209, unit260, unit208] using c240
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit308, unit209, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c246
+    simpa [unit308, unit209, unit259] using c246
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit261, unit159, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
+    simpa [unit261, unit159, unit209] using c288
   have unit160 : (z 160 = true) := by
-    simpa only [unit159, unit210, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c282
+    simpa [unit159, unit210, unit158] using c282
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [unit309, unit210, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c296
+    simpa [unit309, unit210, unit260] using c296
   have unit212 : ¬ (z 212 = true) := by
-    simpa only [unit211, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c334
+    simpa [unit211, unit210] using c334
   have unit263 : (z 263 = true) := by
-    simpa only [unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c341
+    simpa [unit262, unit261] using c341
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit212, unit262, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c394
+    simpa [unit212, unit262, unit263] using c394
   have unit213 : (z 213 = true) := by
-    simpa only [unit212, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c383
+    simpa [unit212, unit211] using c383
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit264, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c442
+    simpa [unit264, unit263] using c442
   have unit266 : (z 266 = true) := by
-    simpa only [unit265, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [unit265, unit264] using c491
   have unit216 : (z 216 = true) := by
-    simpa only [unit266, unit212, unit160, unit211, unit159, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3325
+    simpa [unit266, unit212, unit160, unit211, unit159, unit218] using c3325
   have unit268 : ¬ (z 268 = true) := by
-    simpa only [unit309, unit216, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c596
+    simpa [unit309, unit216, unit266] using c596
   have unit215 : (z 215 = true) := by
-    simpa only [unit216, unit218, unit268, unit264, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2627
+    simpa [unit216, unit218, unit268, unit264, unit212] using c2627
   have unit214 : (z 214 = true) := by
-    simpa only [unit213, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c484
+    simpa [unit213, unit215] using c484
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit265, unit213, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c488
+    simpa [unit265, unit213, unit215] using c488
   have unit162 : (z 162 = true) := by
-    simpa only [unit212, unit213, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c436
+    simpa [unit212, unit213, unit214] using c436
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit163, unit162, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c432
-  simpa only [unit161, unit160, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [unit163, unit162, unit213] using c432
+  simpa [unit161, unit160, unit162] using c376
 
 theorem derive51_3327 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8580,46 +8580,46 @@ theorem derive51_3327 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit258 : (z 258 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [neg0] using c2744
   have unit209 : (z 209 = true) := by
-    simpa only [neg7, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [neg7, neg0] using c3059
   have unit260 : (z 260 = true) := by
-    simpa only [neg0, unit307, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c198
+    simpa [neg0, unit307, unit258] using c198
   have unit208 : (z 208 = true) := by
-    simpa only [neg2, unit209, neg0, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2724
+    simpa [neg2, unit209, neg0, unit258] using c2724
   have unit207 : (z 207 = true) := by
-    simpa only [unit208, neg0, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c189
+    simpa [unit208, neg0, unit209] using c189
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [neg3, neg2, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c290
+    simpa [neg3, neg2, unit209] using c290
   have unit159 : (z 159 = true) := by
-    simpa only [neg3, neg2, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c287
+    simpa [neg3, neg2, unit209] using c287
   have unit155 : (z 155 = true) := by
-    simpa only [neg8, neg7, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [neg8, neg7, unit207] using c84
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg8, neg7, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg8, neg7, unit207] using c87
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c292
+    simpa [unit261, unit260] using c292
   have unit154 : (z 154 = true) := by
-    simpa only [neg6, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [neg6, unit155] using c22
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, neg7, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, neg7, unit154] using c80
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit257, unit258, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c147
+    simpa [unit257, unit258, neg0] using c147
   have unit263 : (z 263 = true) := by
-    simpa only [unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c341
+    simpa [unit262, unit261] using c341
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit309, neg5, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c446
+    simpa [unit309, neg5, unit263] using c446
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit163 : ¬ (z 163 = true) := by
-    simpa only [unit265, neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c488
+    simpa [unit265, neg5, neg4] using c488
   have unit160 : (z 160 = true) := by
-    simpa only [unit159, neg2, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c282
+    simpa [unit159, neg2, unit158] using c282
   have unit161 : ¬ (z 161 = true) := by
-    simpa only [unit163, neg1, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c432
-  simpa only [unit161, unit160, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c376
+    simpa [unit163, neg1, neg5] using c432
+  simpa [unit161, unit160, neg1] using c376
 
 theorem derive51_3328 (z : ℕ → Bool)
     (c3327 : ¬ (z 259 = true) ∨ ¬ (z 162 = true) ∨ ¬ (z 210 = true) ∨ (z 211 = true) ∨ ¬ (z 215 = true) ∨ ¬ (z 213 = true) ∨ ¬ (z 204 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -8636,22 +8636,22 @@ theorem derive51_3328 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg5, neg6, neg7, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3327
+    simpa [neg0, neg1, neg3, neg4, neg5, neg6, neg7, neg2] using c3327
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit259] using c2557
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit207 : ¬ (z 207 = true) := by
-    simpa only [neg2, neg7, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg2, neg7, unit257] using c87
   have unit208 : ¬ (z 208 = true) := by
-    simpa only [unit207, neg7, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit207, neg7] using c134
   have unit209 : (z 209 = true) := by
-    simpa only [unit208, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c183
+    simpa [unit208, unit207] using c183
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit207] using c3315
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [neg3, neg1, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c290
-  simpa only [unit308, unit259, unit261, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c243
+    simpa [neg3, neg1, unit209] using c290
+  simpa [unit308, unit259, unit261, unit209] using c243
 
 theorem derive51_3329 (z : ℕ → Bool)
     (c333 : (z 211 = true) ∨ (z 210 = true) ∨ (z 212 = true))
@@ -8662,10 +8662,10 @@ theorem derive51_3329 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6, neg7⟩
   have unit210 : (z 210 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [neg1, neg0] using c333
   have unit162 : (z 162 = true) := by
-    simpa only [neg0, neg4, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c436
-  simpa only [unit162, unit210, neg7, neg1, neg2, neg4, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3328
+    simpa [neg0, neg4, neg3] using c436
+  simpa [unit162, unit210, neg7, neg1, neg2, neg4, neg5, neg6] using c3328
 
 theorem derive51_3330 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8688,28 +8688,28 @@ theorem derive51_3330 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit264 : (z 264 = true) := by
-    simpa only [neg0, neg4, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c438
+    simpa [neg0, neg4, neg6] using c438
   have unit163 : (z 163 = true) := by
-    simpa only [neg0, neg7, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c432
+    simpa [neg0, neg7, neg1] using c432
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [neg2, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
+    simpa [neg2, unit264] using c392
   have unit265 : (z 265 = true) := by
-    simpa only [unit163, neg7, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c488
+    simpa [unit163, neg7, neg5] using c488
   have unit261 : (z 261 = true) := by
-    simpa only [unit262, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c341
+    simpa [unit262, neg2] using c341
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [neg2, unit264, unit265, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c447
+    simpa [neg2, unit264, unit265] using c447
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg3, unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c295
+    simpa [neg3, unit262, unit261] using c295
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit309, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c150
+    simpa [unit309, unit307] using c150
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit260, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c242
+    simpa [unit260, unit261] using c242
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c191
+    simpa [unit259, unit260] using c191
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
-  simpa only [unit308, neg8, unit256, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c94
+    simpa [unit259] using c2557
+  simpa [unit308, neg8, unit256, unit258] using c94
 
 theorem derive51_3331 (z : ℕ → Bool)
     (c3329 : (z 212 = true) ∨ (z 211 = true) ∨ ¬ (z 215 = true) ∨ ¬ (z 214 = true) ∨ ¬ (z 213 = true) ∨ ¬ (z 204 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -8731,32 +8731,32 @@ theorem derive51_3331 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4, neg5, neg6⟩
   have unit212 : (z 212 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg5, neg6, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3329
+    simpa [neg0, neg1, neg3, neg4, neg5, neg6, neg2] using c3329
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [neg0, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c334
+    simpa [neg0, unit212] using c334
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [neg0, unit212, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c389
+    simpa [neg0, unit212, neg4] using c389
   have unit161 : (z 161 = true) := by
-    simpa only [neg0, unit212, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c386
+    simpa [neg0, unit212, neg4] using c386
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c283
+    simpa [unit210, neg0] using c283
   have unit162 : ¬ (z 162 = true) := by
-    simpa only [unit161, unit263, unit210, unit212, neg1, neg3, neg4, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3330
+    simpa [unit161, unit263, unit210, unit212, neg1, neg3, neg4, neg6] using c3330
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit162, unit161, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c382
+    simpa [unit162, unit161, unit212] using c382
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit160, unit162, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2859
+    simpa [unit160, unit162] using c2859
   have unit158 : (z 158 = true) := by
-    simpa only [unit159, unit160, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c275
+    simpa [unit159, unit160] using c275
   have unit157 : ¬ (z 157 = true) := by
-    simpa only [unit159, unit158, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit159, unit158, unit209] using c232
   have unit156 : ¬ (z 156 = true) := by
-    simpa only [unit157, unit158, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c176
+    simpa [unit157, unit158] using c176
   have unit155 : (z 155 = true) := by
-    simpa only [unit156, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c125
+    simpa [unit156, unit157] using c125
   have unit154 : (z 154 = true) := by
-    simpa only [neg5, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
-  simpa only [unit156, unit155, neg6, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [neg5, unit155] using c22
+  simpa [unit156, unit155, neg6, unit154] using c80
 
 theorem derive51_3332 (z : ℕ → Bool)
     (c284 : (z 210 = true) ∨ ¬ (z 209 = true) ∨ ¬ (z 211 = true))
@@ -8771,18 +8771,18 @@ theorem derive51_3332 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit209 : ¬ (z 209 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c284
+    simpa [neg0, neg1] using c284
   have unit208 : (z 208 = true) := by
-    simpa only [unit209, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c233
+    simpa [unit209, neg0] using c233
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [unit209, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [unit209, neg2] using c3059
   have unit207 : (z 207 = true) := by
-    simpa only [neg2, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [neg2, unit208] using c134
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit259] using c2557
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg3, neg2, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
-  simpa only [unit257, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [neg3, neg2, unit207] using c87
+  simpa [unit257, unit256] using c3112
 
 theorem derive51_3333 (z : ℕ → Bool)
     (c3059 : (z 209 = true) ∨ ¬ (z 206 = true) ∨ ¬ (z 259 = true))
@@ -8796,16 +8796,16 @@ theorem derive51_3333 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [neg0, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3059
+    simpa [neg0, neg2] using c3059
   have unit208 : ¬ (z 208 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c234
+    simpa [neg0, neg1] using c234
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit259] using c2557
   have unit207 : (z 207 = true) := by
-    simpa only [unit208, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c183
+    simpa [unit208, neg0] using c183
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
-  simpa only [neg3, neg2, unit257, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [unit256] using c3112
+  simpa [neg3, neg2, unit257, unit207] using c87
 
 theorem derive51_3334 (z : ℕ → Bool)
     (c3333 : (z 209 = true) ∨ ¬ (z 210 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -8821,20 +8821,20 @@ theorem derive51_3334 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit209 : (z 209 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3333
+    simpa [neg1, neg2, neg3] using c3333
   have unit256 : (z 256 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [neg0] using c2557
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit207 : ¬ (z 207 = true) := by
-    simpa only [neg3, neg2, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg3, neg2, unit257] using c87
   have unit208 : ¬ (z 208 = true) := by
-    simpa only [unit207, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c134
+    simpa [unit207, neg2] using c134
   have unit258 : ¬ (z 258 = true) := by
-    simpa only [unit207, neg0, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c145
+    simpa [unit207, neg0, unit257] using c145
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [unit208, unit209, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c239
-  simpa only [neg0, unit258, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c191
+    simpa [unit208, unit209, neg1] using c239
+  simpa [neg0, unit258, unit260] using c191
 
 theorem derive51_3335 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8862,38 +8862,38 @@ theorem derive51_3335 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit210 : (z 210 = true) := by
-    simpa only [neg0, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3332
+    simpa [neg0, neg2, neg3] using c3332
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3333
+    simpa [unit210, neg2, neg3] using c3333
   have unit259 : (z 259 = true) := by
-    simpa only [unit210, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3334
+    simpa [unit210, neg2, neg3] using c3334
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit208 : (z 208 = true) := by
-    simpa only [unit210, unit209, unit259, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2724
+    simpa [unit210, unit209, unit259, unit258] using c2724
   have unit207 : (z 207 = true) := by
-    simpa only [unit208, unit259, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c189
+    simpa [unit208, unit259, unit209] using c189
   have unit155 : (z 155 = true) := by
-    simpa only [neg3, neg2, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c84
+    simpa [neg3, neg2, unit207] using c84
   have unit257 : ¬ (z 257 = true) := by
-    simpa only [neg3, neg2, unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg3, neg2, unit207] using c87
   have unit154 : (z 154 = true) := by
-    simpa only [neg1, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c22
+    simpa [neg1, unit155] using c22
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit257, unit258, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c147
+    simpa [unit257, unit258, unit259] using c147
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit257, unit309, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c101
+    simpa [unit257, unit309, unit307] using c101
   have unit156 : (z 156 = true) := by
-    simpa only [unit155, neg2, unit154, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c80
+    simpa [unit155, neg2, unit154] using c80
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit308, unit209, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c246
+    simpa [unit308, unit209, unit259] using c246
   have unit157 : (z 157 = true) := by
-    simpa only [unit156, unit207, unit155, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c132
+    simpa [unit156, unit207, unit155] using c132
   have unit158 : (z 158 = true) := by
-    simpa only [unit157, unit208, unit156, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c182
+    simpa [unit157, unit208, unit156] using c182
   have unit159 : ¬ (z 159 = true) := by
-    simpa only [unit261, unit209, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c288
-  simpa only [unit159, unit158, unit209, unit157, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c232
+    simpa [unit261, unit209, neg0] using c288
+  simpa [unit159, unit158, unit209, unit157] using c232
 
 theorem derive51_3336 (z : ℕ → Bool)
     (c3335 : ¬ (z 211 = true) ∨ ¬ (z 204 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -8904,10 +8904,10 @@ theorem derive51_3336 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [neg2, neg3, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3335
+    simpa [neg2, neg3, neg4] using c3335
   have unit214 : (z 214 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c484
-  simpa only [unit211, neg0, neg4, unit214, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3331
+    simpa [neg1, neg0] using c484
+  simpa [unit211, neg0, neg4, unit214, neg1, neg2, neg3] using c3331
 
 theorem derive51_3337 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8936,40 +8936,40 @@ theorem derive51_3337 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit210 : (z 210 = true) := by
-    simpa only [neg4, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [neg4, neg0] using c333
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3333
+    simpa [unit210, neg5, neg6] using c3333
   have unit259 : (z 259 = true) := by
-    simpa only [unit210, neg5, neg6, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3334
+    simpa [unit210, neg5, neg6] using c3334
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [neg4, unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c290
+    simpa [neg4, unit210, unit209] using c290
   have unit258 : (z 258 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [unit259] using c2744
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit260 : (z 260 = true) := by
-    simpa only [unit259, unit307, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c198
+    simpa [unit259, unit307, unit258] using c198
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [unit261, unit260, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c292
+    simpa [unit261, unit260] using c292
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit261, unit260, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c248
+    simpa [unit261, unit260, unit259] using c248
   have unit263 : (z 263 = true) := by
-    simpa only [unit262, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c341
+    simpa [unit262, unit261] using c341
   have unit217 : (z 217 = true) := by
-    simpa only [neg1, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c634
+    simpa [neg1, unit218] using c634
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c98
+    simpa [unit308, unit307] using c98
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [unit309, neg3, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c446
+    simpa [unit309, neg3, unit263] using c446
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [neg0, unit262, unit263, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c394
+    simpa [neg0, unit262, unit263] using c394
   have unit267 : ¬ (z 267 = true) := by
-    simpa only [neg2, neg1, unit217, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c589
+    simpa [neg2, neg1, unit217] using c589
   have unit266 : (z 266 = true) := by
-    simpa only [unit265, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [unit265, unit264] using c491
   have unit268 : (z 268 = true) := by
-    simpa only [neg1, unit218, neg2, unit264, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2627
-  simpa only [unit267, unit266, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c592
+    simpa [neg1, unit218, neg2, unit264, neg0] using c2627
+  simpa [unit267, unit266, unit268] using c592
 
 theorem derive51_3338 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -8991,26 +8991,26 @@ theorem derive51_3338 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c534
+    simpa [neg1, neg0] using c534
   have unit212 : (z 212 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3337
+    simpa [neg0, neg1, neg2, neg3, neg4, neg5] using c3337
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [neg3, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c334
+    simpa [neg3, unit212] using c334
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [neg3, unit212, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c389
+    simpa [neg3, unit212, neg2] using c389
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit214, neg2, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c440
+    simpa [unit214, neg2, unit212] using c440
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c283
+    simpa [unit210, neg3] using c283
   have unit262 : (z 262 = true) := by
-    simpa only [unit263, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c391
+    simpa [unit263, unit264] using c391
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [unit263, unit262, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c348
+    simpa [unit263, unit262, unit307] using c348
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [unit261, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c292
+    simpa [unit261, unit262] using c292
   have unit259 : (z 259 = true) := by
-    simpa only [unit260, unit261, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c241
-  simpa only [unit260, unit209, unit261, unit259, neg3, unit214, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3096
+    simpa [unit260, unit261] using c241
+  simpa [unit260, unit209, unit261, unit259, neg3, unit214, neg0] using c3096
 
 theorem derive51_3339 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9023,8 +9023,8 @@ theorem derive51_3339 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit308 : (z 308 = true) := by
-    simpa only [neg1, unit307, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c353
-  simpa only [unit307, unit308, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2562
+    simpa [neg1, unit307, neg0] using c353
+  simpa [unit307, unit308, neg0] using c2562
 
 theorem derive51_3340 (z : ℕ → Bool)
     (c441 : (z 264 = true) ∨ (z 263 = true) ∨ (z 265 = true))
@@ -9036,12 +9036,12 @@ theorem derive51_3340 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2⟩
   have unit264 : (z 264 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c441
+    simpa [neg0, neg1] using c441
   have unit309 : (z 309 = true) := by
-    simpa only [neg0, neg1, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c443
+    simpa [neg0, neg1, neg2] using c443
   have unit262 : ¬ (z 262 = true) := by
-    simpa only [neg0, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c392
-  simpa only [unit309, unit262, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3339
+    simpa [neg0, unit264] using c392
+  simpa [unit309, unit262] using c3339
 
 theorem derive51_3341 (z : ℕ → Bool)
     (c3338 : ¬ (z 216 = true) ∨ (z 215 = true) ∨ ¬ (z 213 = true) ∨ (z 211 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -9066,38 +9066,38 @@ theorem derive51_3341 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3338
+    simpa [neg0, neg1, neg3, neg4, neg2] using c3338
   have unit214 : (z 214 = true) := by
-    simpa only [neg0, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c533
+    simpa [neg0, unit216] using c533
   have unit265 : ¬ (z 265 = true) := by
-    simpa only [neg0, unit214, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c490
+    simpa [neg0, unit214, neg1] using c490
   have unit163 : (z 163 = true) := by
-    simpa only [neg0, unit214, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c487
+    simpa [neg0, unit214, neg1] using c487
   have unit263 : (z 263 = true) := by
-    simpa only [unit265, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3340
+    simpa [unit265, neg1] using c3340
   have unit212 : ¬ (z 212 = true) := by
-    simpa only [neg3, unit263, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c389
+    simpa [neg3, unit263, neg1] using c389
   have unit210 : (z 210 = true) := by
-    simpa only [neg3, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c333
+    simpa [neg3, unit212] using c333
   have unit264 : ¬ (z 264 = true) := by
-    simpa only [unit212, neg1, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c439
+    simpa [unit212, neg1, unit214] using c439
   have unit162 : (z 162 = true) := by
-    simpa only [unit212, neg1, unit214, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c436
+    simpa [unit212, neg1, unit214] using c436
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3333
+    simpa [unit210, neg4, neg2] using c3333
   have unit259 : (z 259 = true) := by
-    simpa only [unit210, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3334
+    simpa [unit210, neg4, neg2] using c3334
   have unit266 : (z 266 = true) := by
-    simpa only [unit265, unit264, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [unit265, unit264] using c491
   have unit161 : (z 161 = true) := by
-    simpa only [unit162, neg1, unit163, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c431
+    simpa [unit162, neg1, unit163] using c431
   have unit159 : (z 159 = true) := by
-    simpa only [neg3, unit210, unit209, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c287
+    simpa [neg3, unit210, unit209] using c287
   have unit218 : (z 218 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2890
+    simpa [unit259] using c2890
   have unit160 : ¬ (z 160 = true) := by
-    simpa only [unit216, unit266, unit212, neg3, unit159, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3325
-  simpa only [unit160, unit159, unit161, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c326
+    simpa [unit216, unit266, unit212, neg3, unit159, unit218] using c3325
+  simpa [unit160, unit159, unit161] using c326
 
 theorem derive51_3342 (z : ℕ → Bool)
     (c3335 : ¬ (z 211 = true) ∨ ¬ (z 204 = true) ∨ ¬ (z 206 = true) ∨ (z 205 = true))
@@ -9108,10 +9108,10 @@ theorem derive51_3342 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3⟩
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3335
+    simpa [neg1, neg2, neg3] using c3335
   have unit215 : ¬ (z 215 = true) := by
-    simpa only [neg0, neg1, neg2, neg3, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3336
-  simpa only [unit215, neg0, neg3, unit211, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3341
+    simpa [neg0, neg1, neg2, neg3] using c3336
+  simpa [unit215, neg0, neg3, unit211, neg2] using c3341
 
 theorem derive51_3343 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9126,12 +9126,12 @@ theorem derive51_3343 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit258 : (z 258 = true) := by
-    simpa only [neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [neg0] using c2744
   have unit208 : (z 208 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2886
+    simpa [neg1, neg0] using c2886
   have unit260 : (z 260 = true) := by
-    simpa only [neg0, unit307, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c198
-  simpa only [neg3, neg2, unit260, unit208, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c240
+    simpa [neg0, unit307, unit258] using c198
+  simpa [neg3, neg2, unit260, unit208] using c240
 
 theorem derive51_3344 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9222,164 +9222,164 @@ theorem derive51_3344 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit206 : (z 206 = true) := by
-    simpa only [neg5, neg4, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c29
+    simpa [neg5, neg4] using c29
   have unit204 : (z 204 = true) := by
-    simpa only [neg2, neg3, neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3326
+    simpa [neg2, neg3, neg4, neg5] using c3326
   have unit213 : ¬ (z 213 = true) := by
-    simpa only [unit204, unit206, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3342
+    simpa [unit204, unit206, neg5] using c3342
   have unit211 : ¬ (z 211 = true) := by
-    simpa only [unit204, unit206, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3335
+    simpa [unit204, unit206, neg5] using c3335
   have unit212 : (z 212 = true) := by
-    simpa only [unit211, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c383
+    simpa [unit211, unit213] using c383
   have unit214 : ¬ (z 214 = true) := by
-    simpa only [unit213, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c434
+    simpa [unit213, unit212] using c434
   have unit215 : (z 215 = true) := by
-    simpa only [unit214, unit213, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c483
+    simpa [unit214, unit213] using c483
   have unit210 : ¬ (z 210 = true) := by
-    simpa only [unit211, unit212, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c334
+    simpa [unit211, unit212] using c334
   have unit209 : (z 209 = true) := by
-    simpa only [unit210, unit211, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c283
+    simpa [unit210, unit211] using c283
   have unit254 : (z 254 = true) := by
-    simpa only [neg4, neg5, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2533
+    simpa [neg4, neg5] using c2533
   have unit266 : (z 266 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c491
+    simpa [neg0, neg1] using c491
   have unit216 : ¬ (z 216 = true) := by
-    simpa only [unit214, unit215, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c539
+    simpa [unit214, unit215, unit266] using c539
   have unit217 : ¬ (z 217 = true) := by
-    simpa only [unit216, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c584
+    simpa [unit216, unit215] using c584
   have unit218 : (z 218 = true) := by
-    simpa only [unit217, unit216, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c633
+    simpa [unit217, unit216] using c633
   have unit259 : ¬ (z 259 = true) := by
-    simpa only [neg0, unit209, unit210, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3343
+    simpa [neg0, unit209, unit210] using c3343
   have unit256 : (z 256 = true) := by
-    simpa only [unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2557
+    simpa [unit259] using c2557
   have unit257 : (z 257 = true) := by
-    simpa only [unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3112
+    simpa [unit256] using c3112
   have unit306 : (z 306 = true) := by
-    simpa only [unit256, unit307, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c43
+    simpa [unit256, unit307, unit257] using c43
   have unit207 : ¬ (z 207 = true) := by
-    simpa only [neg5, unit206, unit257, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c87
+    simpa [neg5, unit206, unit257] using c87
   have unit305 : (z 305 = true) := by
-    simpa only [neg4, unit306, unit256, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2544
+    simpa [neg4, unit306, unit256] using c2544
   have unit308 : ¬ (z 308 = true) := by
-    simpa only [unit207, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3315
+    simpa [unit207] using c3315
   have unit303 : ¬ (z 303 = true) := by
-    simpa only [neg2, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2442
+    simpa [neg2, unit305] using c2442
   have unit253 : ¬ (z 253 = true) := by
-    simpa only [neg4, unit254, unit305, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2490
+    simpa [neg4, unit254, unit305] using c2490
   have unit309 : ¬ (z 309 = true) := by
-    simpa only [unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c98
+    simpa [unit308, unit307] using c98
   have unit267 : (z 267 = true) := by
-    simpa only [unit308, neg0, unit215, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c543
+    simpa [unit308, neg0, unit215] using c543
   have unit302 : (z 302 = true) := by
-    simpa only [unit303, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2391
+    simpa [unit303, neg2] using c2391
   have unit251 : (z 251 = true) := by
-    simpa only [neg3, unit253, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2383
+    simpa [neg3, unit253] using c2383
   have unit268 : (z 268 = true) := by
-    simpa only [unit216, unit267, unit266, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c595
+    simpa [unit216, unit267, unit266] using c595
   have unit269 : (z 269 = true) := by
-    simpa only [unit217, unit268, unit267, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c645
+    simpa [unit217, unit268, unit267] using c645
   have unit250 : ¬ (z 250 = true) := by
-    simpa only [neg3, unit251, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2340
+    simpa [neg3, unit251, unit302] using c2340
   have unit301 : (z 301 = true) := by
-    simpa only [unit308, unit303, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2343
+    simpa [unit308, unit303, unit251] using c2343
   have unit270 : ¬ (z 270 = true) := by
-    simpa only [unit308, unit218, unit268, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c696
+    simpa [unit308, unit218, unit268] using c696
   have unit219 : ¬ (z 219 = true) := by
-    simpa only [unit217, unit218, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c689
+    simpa [unit217, unit218, unit269] using c689
   have unit249 : ¬ (z 249 = true) := by
-    simpa only [unit250, unit251, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2284
+    simpa [unit250, unit251] using c2284
   have unit300 : (z 300 = true) := by
-    simpa only [unit250, unit301, unit302, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2294
+    simpa [unit250, unit301, unit302] using c2294
   have unit271 : ¬ (z 271 = true) := by
-    simpa only [unit270, unit269, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c742
+    simpa [unit270, unit269] using c742
   have unit220 : ¬ (z 220 = true) := by
-    simpa only [unit219, unit218, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c734
+    simpa [unit219, unit218] using c734
   have unit221 : (z 221 = true) := by
-    simpa only [unit220, unit219, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c783
+    simpa [unit220, unit219] using c783
   have unit248 : (z 248 = true) := by
-    simpa only [unit249, unit250, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2233
+    simpa [unit249, unit250] using c2233
   have unit299 : (z 299 = true) := by
-    simpa only [unit249, unit300, unit301, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2244
+    simpa [unit249, unit300, unit301] using c2244
   have unit272 : (z 272 = true) := by
-    simpa only [unit271, unit270, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c791
+    simpa [unit271, unit270] using c791
   have unit273 : (z 273 = true) := by
-    simpa only [unit308, unit271, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c843
+    simpa [unit308, unit271, unit221] using c843
   have unit298 : ¬ (z 298 = true) := by
-    simpa only [unit308, unit248, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2196
+    simpa [unit308, unit248, unit300] using c2196
   have unit247 : ¬ (z 247 = true) := by
-    simpa only [unit299, unit250, unit300, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3273
+    simpa [unit299, unit250, unit300] using c3273
   have unit222 : ¬ (z 222 = true) := by
-    simpa only [unit220, unit221, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c839
+    simpa [unit220, unit221, unit272] using c839
   have unit297 : ¬ (z 297 = true) := by
-    simpa only [unit298, unit299, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2142
+    simpa [unit298, unit299] using c2142
   have unit246 : ¬ (z 246 = true) := by
-    simpa only [unit247, unit248, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2134
+    simpa [unit247, unit248] using c2134
   have unit223 : ¬ (z 223 = true) := by
-    simpa only [unit222, unit221, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c884
+    simpa [unit222, unit221] using c884
   have unit274 : (z 274 = true) := by
-    simpa only [unit222, unit273, unit272, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c895
+    simpa [unit222, unit273, unit272] using c895
   have unit296 : (z 296 = true) := by
-    simpa only [unit297, unit298, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2091
+    simpa [unit297, unit298] using c2091
   have unit245 : (z 245 = true) := by
-    simpa only [unit246, unit247, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2083
+    simpa [unit246, unit247] using c2083
   have unit224 : (z 224 = true) := by
-    simpa only [unit223, unit222, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c933
+    simpa [unit223, unit222] using c933
   have unit275 : (z 275 = true) := by
-    simpa only [unit274, unit307, unit273, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c948
+    simpa [unit274, unit307, unit273] using c948
   have unit244 : ¬ (z 244 = true) := by
-    simpa only [unit246, unit245, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2040
+    simpa [unit246, unit245, unit296] using c2040
   have unit295 : (z 295 = true) := by
-    simpa only [unit308, unit297, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2043
+    simpa [unit308, unit297, unit245] using c2043
   have unit276 : ¬ (z 276 = true) := by
-    simpa only [unit308, unit224, unit274, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c996
+    simpa [unit308, unit224, unit274] using c996
   have unit225 : ¬ (z 225 = true) := by
-    simpa only [unit223, unit224, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c989
+    simpa [unit223, unit224, unit275] using c989
   have unit294 : (z 294 = true) := by
-    simpa only [unit244, unit295, unit296, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1994
+    simpa [unit244, unit295, unit296] using c1994
   have unit243 : ¬ (z 243 = true) := by
-    simpa only [unit244, unit245, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1984
+    simpa [unit244, unit245] using c1984
   have unit277 : ¬ (z 277 = true) := by
-    simpa only [unit276, unit275, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1042
+    simpa [unit276, unit275] using c1042
   have unit278 : (z 278 = true) := by
-    simpa only [unit277, unit276, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1091
+    simpa [unit277, unit276] using c1091
   have unit226 : ¬ (z 226 = true) := by
-    simpa only [unit225, unit224, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1034
+    simpa [unit225, unit224] using c1034
   have unit227 : (z 227 = true) := by
-    simpa only [unit226, unit225, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1083
+    simpa [unit226, unit225] using c1083
   have unit293 : (z 293 = true) := by
-    simpa only [unit243, unit294, unit295, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1944
+    simpa [unit243, unit294, unit295] using c1944
   have unit242 : (z 242 = true) := by
-    simpa only [unit243, unit244, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1933
+    simpa [unit243, unit244] using c1933
   have unit228 : ¬ (z 228 = true) := by
-    simpa only [unit226, unit227, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1139
+    simpa [unit226, unit227, unit278] using c1139
   have unit279 : (z 279 = true) := by
-    simpa only [unit308, unit277, unit227, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1143
+    simpa [unit308, unit277, unit227] using c1143
   have unit241 : ¬ (z 241 = true) := by
-    simpa only [unit243, unit242, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1890
+    simpa [unit243, unit242, unit293] using c1890
   have unit292 : ¬ (z 292 = true) := by
-    simpa only [unit308, unit242, unit294, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1896
+    simpa [unit308, unit242, unit294] using c1896
   have unit229 : ¬ (z 229 = true) := by
-    simpa only [unit228, unit226, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2612
+    simpa [unit228, unit226] using c2612
   have unit280 : (z 280 = true) := by
-    simpa only [unit228, unit279, unit278, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1195
+    simpa [unit228, unit279, unit278] using c1195
   have unit230 : (z 230 = true) := by
-    simpa only [unit229, unit228, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1233
+    simpa [unit229, unit228] using c1233
   have unit240 : ¬ (z 240 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1834
+    simpa [unit241, unit242] using c1834
   have unit239 : (z 239 = true) := by
-    simpa only [unit241, unit242, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2762
+    simpa [unit241, unit242] using c2762
   have unit291 : ¬ (z 291 = true) := by
-    simpa only [unit292, unit293, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1842
+    simpa [unit292, unit293] using c1842
   have unit282 : ¬ (z 282 = true) := by
-    simpa only [unit308, unit230, unit280, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1296
+    simpa [unit308, unit230, unit280] using c1296
   have unit289 : (z 289 = true) := by
-    simpa only [unit308, unit291, unit239, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1743
+    simpa [unit308, unit291, unit239] using c1743
   have unit290 : (z 290 = true) := by
-    simpa only [unit291, unit292, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1791
+    simpa [unit291, unit292] using c1791
   have unit288 : ¬ (z 288 = true) := by
-    simpa only [unit240, unit239, unit282, unit242, unit300, unit309, unit308, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2810
-  simpa only [unit288, unit289, unit307, unit290, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c1697
+    simpa [unit240, unit239, unit282, unit242, unit300, unit309, unit308, unit307] using c2810
+  simpa [unit288, unit289, unit307, unit290] using c1697
 
 theorem derive51_3345 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9392,8 +9392,8 @@ theorem derive51_3345 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit258 : ¬ (z 258 = true) := by
-    simpa only [neg0, neg1, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c198
-  simpa only [neg1, unit258, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2744
+    simpa [neg0, neg1, unit307] using c198
+  simpa [neg1, unit258] using c2744
 
 theorem derive51_3346 (z : ℕ → Bool)
     (c241 : (z 260 = true) ∨ (z 259 = true) ∨ (z 261 = true))
@@ -9403,8 +9403,8 @@ theorem derive51_3346 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit259 : (z 259 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c241
-  simpa only [neg0, unit259, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3345
+    simpa [neg0, neg1] using c241
+  simpa [neg0, unit259] using c3345
 
 theorem derive51_3347 (z : ℕ → Bool)
     (c292 : (z 261 = true) ∨ ¬ (z 260 = true) ∨ ¬ (z 262 = true))
@@ -9414,8 +9414,8 @@ theorem derive51_3347 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit260 : ¬ (z 260 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c292
-  simpa only [unit260, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3346
+    simpa [neg0, neg1] using c292
+  simpa [unit260, neg0] using c3346
 
 theorem derive51_3348 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9428,8 +9428,8 @@ theorem derive51_3348 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit261 : ¬ (z 261 = true) := by
-    simpa only [neg1, neg0, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c348
-  simpa only [unit261, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3347
+    simpa [neg1, neg0, unit307] using c348
+  simpa [unit261, neg0] using c3347
 
 theorem derive51_3349 (z : ℕ → Bool)
     (c391 : (z 263 = true) ∨ (z 262 = true) ∨ (z 264 = true))
@@ -9439,8 +9439,8 @@ theorem derive51_3349 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit262 : (z 262 = true) := by
-    simpa only [neg0, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c391
-  simpa only [unit262, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3348
+    simpa [neg0, neg1] using c391
+  simpa [unit262, neg0] using c3348
 
 theorem derive51_3350 (z : ℕ → Bool)
     (c442 : (z 264 = true) ∨ ¬ (z 263 = true) ∨ ¬ (z 265 = true))
@@ -9450,8 +9450,8 @@ theorem derive51_3350 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1⟩
   have unit263 : ¬ (z 263 = true) := by
-    simpa only [neg1, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c442
-  simpa only [unit263, neg1, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3349
+    simpa [neg1, neg0] using c442
+  simpa [unit263, neg1] using c3349
 
 theorem derive51_3351 (z : ℕ → Bool)
     (c3344 : (z 265 = true) ∨ (z 264 = true) ∨ (z 304 = true) ∨ (z 252 = true) ∨ (z 255 = true) ∨ (z 205 = true))
@@ -9461,8 +9461,8 @@ theorem derive51_3351 (z : ℕ → Bool)
   simp only [not_or, not_not] at negated
   rcases negated with ⟨neg0, neg1, neg2, neg3, neg4⟩
   have unit265 : (z 265 = true) := by
-    simpa only [neg0, neg1, neg3, neg4, neg2, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3344
-  simpa only [unit265, neg0, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3350
+    simpa [neg0, neg1, neg3, neg4, neg2] using c3344
+  simpa [unit265, neg0] using c3350
 
 theorem derive51_3352 (z : ℕ → Bool)
     (c3321 : (z 307 = true))
@@ -9474,8 +9474,8 @@ theorem derive51_3352 (z : ℕ → Bool)
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
   have unit309 : (z 309 = true) := by
-    simpa only [negated, unit307, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c150
-  simpa only [unit307, negated, unit309, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c2562
+    simpa [negated, unit307] using c150
+  simpa [unit307, negated, unit309] using c2562
 
 theorem derive51_3353 (z : ℕ → Bool)
     (c3352 : ¬ (z 308 = true))
@@ -9488,4 +9488,4 @@ theorem derive51_3353 (z : ℕ → Bool)
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3352
   have unit307 : (z 307 = true) := by
     simpa only [Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c3321
-  simpa only [unit308, unit307, negated, Bool.false_eq_true, not_true_eq_false, not_false_eq_true, false_or, or_false] using c98
+  simpa [unit308, unit307, negated] using c98
